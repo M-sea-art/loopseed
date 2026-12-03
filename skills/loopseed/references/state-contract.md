@@ -4,7 +4,7 @@ LoopSeed keeps state only when durable relay is useful. State is a control signa
 
 ## Vision
 
-Use `.loopseed.md` at the project root for a vision that should survive the current session. Save it early enough that an interruption leaves useful context. Keep the user's actual authorization, the latest direct observation and what is still worth finding out in ordinary prose. When useful, include the current accepted working direction separately from the original authorization; replace stale notes rather than accumulating prompts or a second state authority. For example:
+Use `.loopseed.md` at the project root for a vision that should survive the current session. Save it early enough that an interruption leaves useful context. Keep the user's actual authorization, the latest direct observation and what is still worth finding out in ordinary prose. When useful, include the core quality, current accepted working direction and the latest evidence that changed (or reaffirmed) the working quality judgment, separately from the original authorization. Keep it compact; replace stale notes rather than accumulating expert menus, prompt histories or a second state authority. On resume, inspect new reality before rebuilding any geometry. For example:
 
 ````markdown
 # LoopSeed

@@ -1,6 +1,6 @@
 ---
 loopseed_version: "0.9.0"
-last_updated: "2026-11-25"
+last_updated: "2026-12-03"
 update_policy: "required-on-every-version-upgrade"
 ---
 
@@ -23,6 +23,16 @@ $loopseed 让玩家打完第一局，就想再开一局。
 模型从实际项目发现机会、说明价值和可观察的进展依据，再将选中的方向去重综合为一条指令。仅请求建议时不执行；要持续创造，再明确授权 `$loopseed <综合后的愿景>`。已授权的愿景无需每轮生成选项，依据真实成果自主调整工作方向。
 
 [Elevate](../skills/loopseed-elevate/SKILL.md) 按需采用 Reframe、Sharpen 和创意发散，而非固定流程。原有三个独立调用仍兼容且只返回建议。严格交付的锁定合同不变。
+
+### 递归雄心几何与品质认知
+
+`$loopseed 运用递归雄心几何，以核心品质为向心力，在创造中不断发现并实现<愿景>的更高可能性。`
+
+完整探索以核心品质为中心，动态选择十个互补认知维度，每个探索十种雄心可能性，先综合为十条专业 Loop，再跨维度融合为一条综合指令（1 → 10 → 100 → 10 → 1）。这是认知结构，不是十个常驻智能体或一百个任务。明确要求完整探索时遵循规模；普通工作按需选择。
+
+每轮实质性进展后，以真实成果重审方向，保留验证有效的成果，视新证据延续、局部更新或完整重构。既提升作品，也用更强的可检查标杆、专业实践和实际实验修正模型对卓越的理解。用户的品质雄心、模型的暂定判断和实际成果是三件不同的事；不以自评宣称 AAA，也不擅自移动 One-Shotted 已锁定的验收标杆。只请求探索或综合时不自动执行。
+
+[递归雄心几何方法](../skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) · [品质认知校准](../skills/loopseed/references/quality-methods.md#quality-calibration-for-open-visions)
 
 ## 持续与恢复
 

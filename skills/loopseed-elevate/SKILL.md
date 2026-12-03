@@ -25,6 +25,21 @@ If options are useful or requested, give outcome-oriented candidates, each with 
 
 Synthesize the selected or delegated directions into **one concise outcome-led instruction**; resolve overlap and tensions rather than concatenate workflows. In an authorized vision, use the strongest direction in actual work and retain, revise or discard it when observations warrant. Prefer tangible progress to another round of prompt writing. Relay through the existing vision note only when needed.
 
+## Recursive Ambition Geometry (optional)
+
+Treat the inferred core quality as the center of an evolving possibility space: what experience, engineering property or other excellence is worth realizing? Keep it anchored to the original seed and identity, not a feature list or invented metric.
+
+For an explicit full geometry request (including "Recursive Ambition Geometry" / "递归雄心几何"), begin with **1 → 10 → 100 → 10 → 1** unless the user chooses another scale or resources require a disclosed reduction:
+
+- Discover ten complementary, project-specific expert perspectives from the current work and its unmet opportunities. Each explores ten distinct ambitious possibilities, including unexpected mechanisms, counterexamples and cross-domain methods. Ground them in evidence where available; distinguish hypotheses and avoid cosmetic variants or quota padding.
+- Synthesize each perspective into a professional Loop instruction that can guide exploration, action and validation. Explore interactions between perspectives: combinations, conflicts, dependencies and possibilities no individual perspective supplied. Resolve them against the core quality into one concise, coherent ambition instruction, with a valuable next experiment or action when execution is authorized.
+
+These are perspectives and candidate instructions, not ten running Goals or one hundred assigned tasks. Use real specialists or independent subagents only when available and useful; never claim independent expert work that did not occur. For ordinary vision work, use only the dimensions and depth that pay off. Respect explicit selection checkpoints and requested scale.
+
+Do not mistake your current interpretation of "AAA" or excellence for the attainable frontier. [Calibrate the working quality judgment](../loopseed/references/quality-methods.md#quality-calibration-for-open-visions): seek stronger inspectable references, counterexamples, methods or experiments that expose blind spots. Let reality improve the artifact, the working quality judgment and the approach together; do not claim a capability or grade from confidence alone.
+
+After each meaningful progress round, inspect the new reality: preserve verified gains, reconsider what excellence means in practice, and retain, locally update or rebuild the geometry according to changed opportunities or evidence. A milestone, disproven route, new quality insight or major opportunity can justify a full fresh 10×10 exploration. Honor an explicitly requested full round cadence within authority and budget. Do not reset the project, repeat unchanged menus, or spend more on prompt churn than on useful work. Carry only the compact current direction and evidence into the existing vision note when relay is useful. The existing LoopSeed vision is the sole execution loop; a finished, blocked or stopped run is not restarted by this method.
+
 ## Creative divergence (optional)
 
 For originality, explore structurally different concepts, not just polished templates. Identify the distinctive mechanism and test its effect through a feasible small prototype or counterfactual removal. Preserve load-bearing creative commitments; borrow craft, not identity. Use a real/synthetic Bar or other [quality methods](../loopseed/references/quality-methods.md) when relevant. No mandatory concept count, ablation or new gate.

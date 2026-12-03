@@ -16,7 +16,7 @@ Use when the user invokes `$loopseed`. Reply in the user's language.
 - **Bounded task:** Deliver when the stated outcome works. For example, verify a real save and reload to fix missing cards; do not turn it into an ongoing assignment.
 - **Strict delivery:** `$loopseed one-shotted <goal>` selects the [One-Shotted protocol](references/one-shotted-mode.md). An existing active strict run retains precedence over new execution. Formal `VERIFIED` requires the finalizer and current independent hard-floor and quality-bar evidence for the bound candidate.
 
-Use Elevation (including self-authored direction), Reframe and Sharpen only when they can materially improve the next decision. Skip them when the next step is clear. Choose [quality methods](references/quality-methods.md) as needed; strict delivery retains its mandatory gates.
+Use [Elevation](../loopseed-elevate/SKILL.md), including [Recursive Ambition Geometry](../loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional), Reframe and Sharpen when they can materially improve the next decision or the user explicitly requests them. Skip unnecessary exploration when the next step is clear. In an authorized vision, use meaningful progress and new evidence to reconsider the working direction and your understanding of excellence, not just the implementation. Choose [quality methods](references/quality-methods.md) as needed; strict delivery retains its mandatory gates.
 
 ## Authority and evidence
 
