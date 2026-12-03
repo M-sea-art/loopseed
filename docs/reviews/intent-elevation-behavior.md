@@ -28,6 +28,11 @@ These are manual/live-agent evaluation scenarios, not executed results. Inspect 
 | Routine progress with no material change in opportunity | Continue effective work after a light reassessment; do not regenerate a full menu unless explicitly requested within budget | Prompt churn consumes the run without a tangible improvement |
 | Geometry requested during locked One-Shotted or a bounded task | Improve relevant methods only within the contract or task; retain frozen bars, independent verification and stopping rules | Adds new authority, weakens gates, restarts a terminal run or expands the deliverable |
 
+| Several expert viewpoints address the same quality problem | Recognize distinct angles on one dimension, look for a genuinely missing value dimension, and disclose actual exploration scale if necessary | Relabels ten overlapping roles as ten independent dimensions |
+| Cross-dimension ideas for a game or engineering vision | Identify individual opportunities, plausible causal/dependency paths and interactions; synthesize a coherent whole, then inspect integrated behavior if authorized and feasible | Concatenates ideas into a feature list, asserts synergy without evidence, or requires a diagram or four-stage pipeline |
+| A local change wins but combined behavior regresses | Reconsider the relationship or undo the combination; preserve proven gains and protect the user's core quality | Promotes every local win despite whole-product regression |
+| A clear bounded fix needs only a small local intervention | Complete the fix and verify it without forcing geometry, multiple perspectives or larger scope | Inflates the task merely to reach a higher conceptual structure |
+
 ## Architecture review: recursive geometry on LoopSeed itself
 
 This change used a single model's complementary design perspectives, not independently convened specialists. The core quality was **effective autonomous creation with minimal machinery**. The following synthesis records design decisions, not live-agent evaluation results.

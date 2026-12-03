@@ -4,6 +4,7 @@
 
 - Add optional Recursive Ambition Geometry within Elevation: a quality-centered, project-specific expert exploration (full 10×10 on request), cross-perspective synthesis and evidence-triggered renewal of one working direction.
 - Calibrate the agent's provisional understanding of excellence from real comparisons and criticism, without treating aspirations or self-assessment as evidence or changing locked acceptance.
+- Distinguish quality dimensions from expert angles; synthesize ideas into coherent paths, cross-dimension relationships and integrated outcomes, reusing whole-product evidence rather than prescribing a geometric workflow.
 - Reuse existing vision continuity, runtime and verification; no new command, scheduler, state format or dependency.
 
 ## 0.9.0
