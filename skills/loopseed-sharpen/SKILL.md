@@ -17,6 +17,6 @@ Have the rewritten prompt ask the agent to prototype any choice an experiment ca
 
 ## LoopSeed integration
 
-In standalone use, return the rewritten prompt and the four findings in the user's language; do not execute the task. Preserve the user's constraints, permissions, budget, and intended scope. Distinguish a feasible experiment from a proposed one; do not claim any experiment ran. When LoopSeed reads this method during an authorized run, it may apply only the useful parts and perform affordable, reversible experiments within the original authorization. An open vision can delegate design judgment; do not assume a bounded task delegates unrelated product decisions. Leave choices outside the delegated authority to the user. A suggested check is not acceptance evidence, and this method cannot change a bound One-Shotted contract.
+Follow [LoopSeed's authority and evidence rules](../loopseed/SKILL.md#authority-and-evidence). Standalone: return the four findings and rewritten request in the user's language; do not execute. In authorized work, use the useful parts and affordable, reversible experiments; delegated design judgment may resolve preferences within scope. Leave decisions outside authority to the user.
 
 Derived from [pstack](https://github.com/cursor/plugins/tree/main/pstack), by Lauren Tan. See [MIT notice](../../licenses/pstack-MIT.txt).

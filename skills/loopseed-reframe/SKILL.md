@@ -17,6 +17,6 @@ Open every link and confirm it uses the term that way. Cut any citation you can'
 
 ## LoopSeed integration
 
-In standalone use, return the vocabulary, analogies, overlooked considerations, and rewritten description in the user's language; do not implement it. Preserve the user's original goal, identity-critical constraints, and authority. Label uncertain interpretations as hypotheses. If source access is unavailable, say so; omit unverifiable citations, never manufacture examples, and give fewer terms rather than padding. When LoopSeed reads this method during an authorized run, it may use only the investigation that resolves the current question and carry the resulting insight into the work. It need not produce the standalone report unless the user requests it. Do not expand a bounded request into a continuing vision.
+Follow [LoopSeed's authority and evidence rules](../loopseed/SKILL.md#authority-and-evidence). Standalone: return the vocabulary, analogies, overlooked considerations and rewritten description in the user's language; do not implement. Mark hypotheses, omit unverifiable sources, and give fewer terms rather than padding. During authorized work, use only the investigation that resolves the current question.
 
 Derived from [pstack](https://github.com/cursor/plugins/tree/main/pstack), by Lauren Tan. See [MIT notice](../../licenses/pstack-MIT.txt).

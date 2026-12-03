@@ -18,13 +18,11 @@ $loopseed 让玩家打完第一局，就想再开一局。
 | 完成一个具体任务 | `$loopseed 修好读档后丢失手牌。` | 实际存档、读档，确认恢复手牌后交付。 |
 | 正式验收成品 | `$loopseed one-shotted 交付可玩的切片，并独立验收存档、读档和重开。` | 对绑定版本的硬门槛和质量标杆完成独立验证，由严格模式生成验收记录。 |
 
-## 可选的意图增强技能
+## 一个入口，按需调用专业能力
 
-- `$loopseed-elevate <意图>`（升维）：按高度、深度、广度、速度发现最有价值的改善机会，按需采用 Reframe 与 Sharpen，输出升维后的请求而不执行任务。
-- `$loopseed-reframe <想法>`：学习经过来源核实的专业术语、相邻领域的可借鉴方法及遗漏的问题，再重写原始描述。
-- `$loopseed-sharpen <任务>`：发现专业人士的方法、原始材料与独立验收标准，深化提示词但不扩大任务。
+`$loopseed` 也能只提供建议，例如：根据项目全局自拟十条专业指令供我选择，再综合为一条雄心指令。选择或综合本身不授权执行。
 
-单独调用时只返回文字，不执行任务。在已授权的 LoopSeed 运行中，模型可按实际需要自主采用这些方法；它们不是强制流程，不引入新的运行时依赖。[来源与致谢](ACKNOWLEDGEMENTS.md#pstack)
+核心技能识别意图并在授权内行动；[Elevate 升维](skills/loopseed-elevate/SKILL.md) 按需融合 [Reframe](skills/loopseed-reframe/SKILL.md)、[Sharpen](skills/loopseed-sharpen/SKILL.md) 与创意发散，发现更值得追求的方向。原有独立调用（`$loopseed-elevate`、`$loopseed-reframe`、`$loopseed-sharpen`）仍然只提供建议，不新增执行引擎。[来源与致谢](ACKNOWLEDGEMENTS.md#pstack)
 
 ## 在 Codex 里接着做
 
