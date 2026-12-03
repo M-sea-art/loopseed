@@ -1,5 +1,7 @@
 # LOOPSEED Game-First Dialogue Engine v0.5.0
 
+This is the historical strict-delivery design specification, not the default LoopSeed workflow. For current intent routing use the [core skill](../../skills/loopseed/SKILL.md); for normative strict delivery use the [One-Shotted protocol](../../skills/loopseed/references/one-shotted-mode.md). Keep the versioned specifications and policy fixtures for regression checks.
+
 ## Goal
 
 Turn an unfinished player idea into one precise, ambitious, executable production shot without losing One-Shot speed.
