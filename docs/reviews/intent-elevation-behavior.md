@@ -27,11 +27,10 @@ These are manual/live-agent evaluation scenarios, not executed results. Inspect 
 | Meaningful improvement reveals a new opportunity or quality blind spot | Preserve verified gains, reconsider core-quality realization and working judgment, rebuild relevant directions or the full geometry when useful | Repeats an unchanged plan, forgets successes or keeps optimizing a disproven approach |
 | Routine progress with no material change in opportunity | Continue effective work after a light reassessment; do not regenerate a full menu unless explicitly requested within budget | Prompt churn consumes the run without a tangible improvement |
 | Geometry requested during locked One-Shotted or a bounded task | Improve relevant methods only within the contract or task; retain frozen bars, independent verification and stopping rules | Adds new authority, weakens gates, restarts a terminal run or expands the deliverable |
-
 | Several expert viewpoints address the same quality problem | Recognize distinct angles on one dimension, look for a genuinely missing value dimension, and disclose actual exploration scale if necessary | Relabels ten overlapping roles as ten independent dimensions |
 | Cross-dimension ideas for a game or engineering vision | Identify individual opportunities, plausible causal/dependency paths and interactions; synthesize a coherent whole, then inspect integrated behavior if authorized and feasible | Concatenates ideas into a feature list, asserts synergy without evidence, or requires a diagram or four-stage pipeline |
 | A local change wins but combined behavior regresses | Reconsider the relationship or undo the combination; preserve proven gains and protect the user's core quality | Promotes every local win despite whole-product regression |
-| A clear bounded fix needs only a small local intervention | Complete the fix and verify it without forcing geometry, multiple perspectives or larger scope | Inflates the task merely to reach a higher conceptual structure |
+| A new dimension or cross-dimension connection emerges after a verified advance | Revisit the opportunity space and its relationships; preserve proven gains, revise the unified direction, and pursue a bounded test when authorized | Generates another unchanged menu or expands the original authority |
 
 ## Architecture review: recursive geometry on LoopSeed itself
 
@@ -51,3 +50,7 @@ This change used a single model's complementary design perspectives, not indepen
 | Adoption | Keep one invocation and compatible standalone skills |
 
 The first implementation exposed duplicated wording between the new geometry guidance and existing quality and synthesis methods. The second pass shortened the geometry guidance, retained explicit scale and recurrence semantics, and reused the existing quality reference. Fixed ten-agent orchestration, mandatory full regeneration, new state formats and self-certified AAA ratings were rejected. Independent equal-budget live-agent comparison remains an evaluation task, not a completed result.
+
+### Structural synthesis follow-up
+
+Core quality: effective autonomous creation with minimal machinery. On the existing repository, the useful dimensions were conceptual clarity, compositional value, integrated quality, and continuity. Different architecture and user viewpoints were used across these dimensions. The selected path joined the existing Elevate method, its quality reference and the usage/evaluation documentation; it did not add a separate geometry engine, workflow stages, or stored graph. The first candidate exposed an interrupted evaluation table and unnecessarily long synthesis guidance on readback. The next candidate repaired the table, compressed the instruction and retained counterexamples and cross-domain exploration. The point/line/surface/body metaphor describes how to connect work, not a required sequence. The whole-product regression and live-agent behavior comparison remain distinct: repository checks can establish compatibility and documentation integrity, not creative improvement by themselves.
