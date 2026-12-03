@@ -2,13 +2,52 @@
 
 [简体中文](README.zh-CN.md)
 
-Give Codex a vision for the experience you want. LoopSeed v0.9.0 lets the agent discover what to improve, change the product and reconsider its own ideas in light of what actually happens.
+**One Seed · One Loop · An Evolving Frontier**
+
+LoopSeed is an ambition-driven agent framework for creative and engineering work. Give an agent a vision, not a task list. It discovers the core quality worth pursuing, explores complementary dimensions through expert perspectives, connects possibilities into coherent outcomes, and lets real work reshape its understanding of excellence.
+
+A deep exploration can expand one seed into ten dimensions and up to one hundred distinct possibilities, synthesize ten professional Loop instructions into one direction, and revisit that direction after meaningful progress. Ordinary tasks stay light. The existing evidence-backed One-Shotted protocol remains available for strict delivery.
 
 ```text
 $loopseed Give players a reason to start another voyage after their first trip to port.
 ```
 
 > Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
+
+## Install or update with your agent
+
+Copy this instruction into your coding agent. Install for the current project unless you request user-wide installation.
+
+```text
+Install or update LoopSeed from https://github.com/M-sea-art/loopseed (main).
+Read README.md and the full skills/loopseed/SKILL.md, then inspect the
+manifest and bundled skills, references, scripts and hooks before installing.
+Choose the supported installation method for this host and project.
+Keep all four skill directories intact and adjacent; do not flatten them.
+Preserve existing user configuration and local changes. Do not approve hooks,
+start a Goal, modify the target product or launch an autonomous loop as part
+of installation. Verify discovery of loopseed, loopseed-elevate,
+loopseed-reframe and loopseed-sharpen, and report the installed source commit,
+paths and any unsupported capabilities. Installation alone is not execution
+authorization.
+```
+
+### Codex plugin (supported local marketplace)
+
+In a terminal with a recent Codex CLI:
+
+```sh
+codex plugin marketplace add M-sea-art/loopseed --ref main
+codex plugin marketplace list
+```
+
+Then open the Codex plugin browser (`/plugins` where available), or the local marketplace in the ChatGPT desktop plugin directory, select **LoopSeed** and install. Review bundled hooks separately if the host offers them. Start a new session and confirm the skill is discoverable. For updates, use `codex plugin marketplace upgrade loopseed` and refresh/reinstall the installed plugin if necessary; verify the new content rather than assuming a refresh succeeded. This repository marketplace is not a public-directory listing.
+
+### Skill-only installation (other compatible agents)
+
+Clone the full source from main, inspect it, and use the host's skill installation mechanism. For manual setup, copy the four complete, sibling directories under `skills/` into the host's project skills directory (Codex: `.agents/skills/`; Claude Code: `.claude/skills/`). Keep the checkout as a source for documentation and licenses. Preserve existing files; update only the installed LoopSeed directories after checking local changes. On hosts without a skill loader, explicitly read the core skill and its referenced files instead; do not claim installation.
+
+Skill-only setup does not install plugin lifecycle hooks, and native Goal, subagents, tools and shell access depend on the host. For strict delivery, use the bundled Python CLI with the actual checkout/plugin root in place of `<PLUGIN_ROOT>`; Git and Python 3.11 are the tested prerequisites. See [installation conventions](https://developers.openai.com/api/reference/cli) and [Codex marketplace documentation](https://developers.openai.com/plugins/build/plugins).
 
 ## Choosing an invocation
 

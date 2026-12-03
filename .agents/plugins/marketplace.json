@@ -1,0 +1,21 @@
+{
+  "name": "loopseed",
+  "interface": {
+    "displayName": "LoopSeed"
+  },
+  "plugins": [
+    {
+      "name": "loopseed",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/M-sea-art/loopseed.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
