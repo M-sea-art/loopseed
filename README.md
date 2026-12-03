@@ -2,13 +2,38 @@
 
 [简体中文](README.zh-CN.md)
 
-Give Codex a vision for the experience you want. LoopSeed v0.9.0 lets the agent discover what to improve, change the product and reconsider its own ideas in light of what actually happens.
+**One Seed. One Loop. An Evolving Frontier.**
+
+LoopSeed is an ambition-driven agent skill and Codex plugin for autonomous creative and engineering work. Give it a vision; it discovers worthwhile possibilities around a core quality, connects ideas into coherent outcomes, acts on the real project, and improves both the work and its understanding of excellence through evidence. Recursive Ambition Geometry expands the search without adding another execution engine. Choose One-Shotted when delivery requires independently verified acceptance. The current main builds on v0.9.0 with unreleased skill improvements.
 
 ```text
 $loopseed Give players a reason to start another voyage after their first trip to port.
 ```
 
 > Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
+
+## Install or update with your Agent
+
+Copy this instruction into Codex or another coding agent with local filesystem and Git access:
+
+```text
+Install or update LoopSeed from https://github.com/M-sea-art/loopseed (main).
+Inspect the repository README, .codex-plugin/plugin.json and skills/loopseed/SKILL.md.
+Use your host's supported plugin or skill installation method; preserve the full
+repository layout and relative references. For an existing install, check its
+origin and local changes before updating. Do not overwrite unrelated settings.
+Enable hooks only through supported, trusted host configuration. Verify the
+installed skill, report its commit and available runtime features, and explain
+any unsupported features. Do not start a project Goal or modify my project yet.
+```
+
+For a source checkout (not by itself an installation):
+
+```bash
+git clone --branch main https://github.com/M-sea-art/loopseed.git
+```
+
+For an existing clean LoopSeed source checkout, use `git pull --ff-only origin main` from that checkout, then refresh the host's registered plugin or skills if needed. The full plugin requires a compatible host and Python 3.11+ for its tested runtime. On other agents, use the skill instructions and only the runtime features the host actually supports; native Goal, hooks and independent subagents are not guaranteed. Reload the host if required, verify skill discovery, then invoke `$loopseed` explicitly (or reference the installed skill in natural language on hosts without that syntax).
 
 ## Choosing an invocation
 

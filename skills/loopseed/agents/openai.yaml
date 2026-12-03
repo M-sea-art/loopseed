@@ -1,6 +1,6 @@
 interface:
   display_name: "LoopSeed"
-  short_description: "Let a project vision guide what to improve next"
+  short_description: "Explore ambition and improve real work through evidence"
   default_prompt: "$loopseed 让玩家打完第一局，就想再开一局。"
 policy:
   allow_implicit_invocation: false
