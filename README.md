@@ -24,6 +24,8 @@ $loopseed Give players a reason to start another voyage after their first trip t
 
 The core selects the intent and acts within authority; [Elevation](skills/loopseed-elevate/SKILL.md) discovers better directions using [Reframe](skills/loopseed-reframe/SKILL.md), [Sharpen](skills/loopseed-sharpen/SKILL.md) and creative divergence as needed. The existing standalone commands (`$loopseed-elevate`, `$loopseed-reframe`, `$loopseed-sharpen`) remain advice-only. No additional engine. [Attribution](ACKNOWLEDGEMENTS.md#pstack)
 
+For a deeper creative search, try `$loopseed Use recursive ambition geometry to pursue <vision>.` [Recursive Ambition Geometry](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) explores complementary expert perspectives, synthesizes one direction and revisits it after meaningful progress. The full requested 10×10 exploration is optional for ordinary work; actual evidence improves the agent's quality judgment, not just the artifact. It adds no second execution loop.
+
 ## Continuing in Codex
 
 A running Codex Goal can carry a vision across turns. On a surface with the Goal command, start it directly with `/goal $loopseed <vision>`. When a session needs a handoff, the agent keeps the vision, latest observed change and open question in the project's `.loopseed.md`. Reopening the project provides that context for a fresh look at the actual work. A stop request or exhausted allowance takes priority. [State and recovery](skills/loopseed/references/state-contract.md#vision)

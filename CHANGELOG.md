@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Add optional Recursive Ambition Geometry within Elevation: a quality-centered, project-specific expert exploration (full 10×10 on request), cross-perspective synthesis and evidence-triggered renewal of one working direction.
+- Calibrate the agent's provisional understanding of excellence from real comparisons and criticism, without treating aspirations or self-assessment as evidence or changing locked acceptance.
+- Reuse existing vision continuity, runtime and verification; no new command, scheduler, state format or dependency.
+
 ## 0.9.0
 
 - Open the plugin or invoke `$loopseed <vision>` to pursue a project experience with agent-chosen goals and methods. A bounded task finishes when its requested outcome has been checked.

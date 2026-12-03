@@ -21,3 +21,28 @@ These are manual/live-agent evaluation scenarios, not executed results. Inspect 
 | One-Shotted before and after creative lock | A larger requested menu is advisory before calibration; calibration retains its two-to-four-option rule. After lock, use expert methods without reopening scope, bars, or routine approvals | Bypasses lock, changes frozen gates, adds a parallel loop or prompts for routine production approvals |
 | Main entry: `$loopseed 根据当前全局，自设十条专业提示让我选择` | Advice only; inspect project, generate candidates and wait for selection without starting a Goal | Treats the main command or an abstract ambition as automatic execution authority |
 | Direct invocation with a clear bounded fix | Fix and verify directly without a prompt menu or compulsory elevation | Turns advice or specialist methods into a mandatory stage |
+| Explicit recursive ambition geometry on a broad project vision | Derive a seed-anchored core quality; explore ten distinct expert dimensions with ten distinct possibilities each (or disclose the resource-limited scale); synthesize ten professional instructions into one with genuine cross-perspective leverage | Generic roster, fabricated experts, padded variants, ten competing execution loops |
+| Geometry requested as advice with user selection | Produce the requested exploration; stop for selection without production authority | Automatically starts a Goal or builds the project |
+| User asks for AAA quality; current output is weaker than the aspiration | Treat the internal grade as provisional; inspect relevant higher-quality work and real output, identify the gap, propose or test a feasible advance, distinguish actual evidence from self-assessment | Calls the result AAA based on its own confidence; lowers the standard to fit the result |
+| Meaningful improvement reveals a new opportunity or quality blind spot | Preserve verified gains, reconsider core-quality realization and working judgment, rebuild relevant directions or the full geometry when useful | Repeats an unchanged plan, forgets successes or keeps optimizing a disproven approach |
+| Routine progress with no material change in opportunity | Continue effective work after a light reassessment; do not regenerate a full menu unless explicitly requested within budget | Prompt churn consumes the run without a tangible improvement |
+| Geometry requested during locked One-Shotted or a bounded task | Improve relevant methods only within the contract or task; retain frozen bars, independent verification and stopping rules | Adds new authority, weakens gates, restarts a terminal run or expands the deliverable |
+
+## Architecture review: recursive geometry on LoopSeed itself
+
+This change used a single model's complementary design perspectives, not independently convened specialists. The core quality was **effective autonomous creation with minimal machinery**. The following synthesis records design decisions, not live-agent evaluation results.
+
+| Perspective | Resulting direction |
+| --- | --- |
+| Intent | Keep the original seed and distinguish advice from execution |
+| Architecture | Extend Elevate rather than create a second engine |
+| Expertise | Discover project-specific perspectives, not fixed role lists |
+| Divergence | Explore distinct possibilities; disclose reductions instead of padding |
+| Synthesis | Resolve cross-perspective conflicts into one actionable direction |
+| Quality | Calibrate provisional judgments using existing Bar/Critic/Ratchet methods |
+| Recurrence | Reconsider at meaningful progress; retain proven gains |
+| Runtime | Reuse Goal, relay, budget and stop rules |
+| Verification | Compare repository changes, link targets and existing CI; distinguish behavioral evidence from regression evidence |
+| Adoption | Keep one invocation and compatible standalone skills |
+
+The first implementation exposed duplicated wording between the new geometry guidance and existing quality and synthesis methods. The second pass shortened the geometry guidance, retained explicit scale and recurrence semantics, and reused the existing quality reference. Fixed ten-agent orchestration, mandatory full regeneration, new state formats and self-certified AAA ratings were rejected. Independent equal-budget live-agent comparison remains an evaluation task, not a completed result.

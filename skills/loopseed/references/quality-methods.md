@@ -2,6 +2,12 @@
 
 For an open vision, use a method when it answers a real question about the work. The following requirements apply when the owner selects One-Shotted delivery.
 
+## Quality calibration for open visions
+
+Separate the user's quality ambition, the agent's provisional quality judgment and the observed quality of the actual result. Labels such as AAA are aspirations, not universal measurements or proof of achievement. Discover what excellent work actually does through relevant stronger references, first-hand inspection, professional methods and independent criticism where available. Look for a meaningful gap that your previous judgment missed, including the possibility that a reference is a craft baseline rather than a creative ceiling.
+
+Use a feasible experiment or equivalent comparison to test a promising advance; keep its comparison conditions fixed for that candidate. New evidence may improve the working quality judgment and guide a stronger next comparison in an authorized vision, while preserving prior gains and the original intent. Report limits or inconclusive evidence rather than self-certifying. This is an optional learning method, not a new acceptance gate or license to alter any locked One-Shotted contract, Bar or receipt.
+
 ## Seed Kernel
 
 The Seed Kernel owns product-quality convergence. Keep it cognitively small.

@@ -24,6 +24,8 @@ $loopseed 让玩家打完第一局，就想再开一局。
 
 核心技能识别意图并在授权内行动；[Elevate 升维](skills/loopseed-elevate/SKILL.md) 按需融合 [Reframe](skills/loopseed-reframe/SKILL.md)、[Sharpen](skills/loopseed-sharpen/SKILL.md) 与创意发散，发现更值得追求的方向。原有独立调用（`$loopseed-elevate`、`$loopseed-reframe`、`$loopseed-sharpen`）仍然只提供建议，不新增执行引擎。[来源与致谢](ACKNOWLEDGEMENTS.md#pstack)
 
+深度创作时，可输入 `$loopseed 运用递归雄心几何，持续追求<愿景>。` [递归雄心几何](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) 以核心品质为中心，从互补的专家维度发散并综合为一条方向，在实质性进展后重审可能性，同时用真实证据校准模型对卓越的理解。完整十乘十探索按需启用，不产生第二套执行循环。
+
 ## 在 Codex 里接着做
 
 运行中的 Codex Goal 可以承载跨轮工作。支持 Goal 命令时，可用 `/goal $loopseed <愿景>` 直接启动。需要跨会话时，模型在项目的 `.loopseed.md` 留下愿景、已经观察到的变化和仍值得探索的问题。下次打开时从实际作品接着判断。用户叫停或额度用尽时让出控制权。[状态和恢复约定](skills/loopseed/references/state-contract.md#vision)
