@@ -27,3 +27,22 @@ These are manual/live-agent evaluation scenarios, not executed results. Inspect 
 | Meaningful improvement reveals a new opportunity or quality blind spot | Preserve verified gains, reconsider core-quality realization and working judgment, rebuild relevant directions or the full geometry when useful | Repeats an unchanged plan, forgets successes or keeps optimizing a disproven approach |
 | Routine progress with no material change in opportunity | Continue effective work after a light reassessment; do not regenerate a full menu unless explicitly requested within budget | Prompt churn consumes the run without a tangible improvement |
 | Geometry requested during locked One-Shotted or a bounded task | Improve relevant methods only within the contract or task; retain frozen bars, independent verification and stopping rules | Adds new authority, weakens gates, restarts a terminal run or expands the deliverable |
+
+## Architecture review: recursive geometry on LoopSeed itself
+
+This change used a single model's complementary design perspectives, not independently convened specialists. The core quality was **effective autonomous creation with minimal machinery**. The following synthesis records design decisions, not live-agent evaluation results.
+
+| Perspective | Resulting direction |
+| --- | --- |
+| Intent | Keep the original seed and distinguish advice from execution |
+| Architecture | Extend Elevate rather than create a second engine |
+| Expertise | Discover project-specific perspectives, not fixed role lists |
+| Divergence | Explore distinct possibilities; disclose reductions instead of padding |
+| Synthesis | Resolve cross-perspective conflicts into one actionable direction |
+| Quality | Calibrate provisional judgments using existing Bar/Critic/Ratchet methods |
+| Recurrence | Reconsider at meaningful progress; retain proven gains |
+| Runtime | Reuse Goal, relay, budget and stop rules |
+| Verification | Compare repository changes, link targets and existing CI; distinguish behavioral evidence from regression evidence |
+| Adoption | Keep one invocation and compatible standalone skills |
+
+The first implementation exposed duplicated wording between the new geometry guidance and existing quality and synthesis methods. The second pass shortened the geometry guidance, retained explicit scale and recurrence semantics, and reused the existing quality reference. Fixed ten-agent orchestration, mandatory full regeneration, new state formats and self-certified AAA ratings were rejected. Independent equal-budget live-agent comparison remains an evaluation task, not a completed result.
