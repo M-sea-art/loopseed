@@ -1,7 +1,7 @@
 {
   "name": "loopseed",
   "version": "0.9.0",
-  "description": "Let a project vision guide autonomous work, or choose independently verified One-Shotted delivery.",
+  "description": "Ambition-driven agent skills: discover possibilities, create, verify and evolve quality through real feedback.",
   "author": {
     "name": "M-sea-art",
     "url": "https://github.com/M-sea-art"
@@ -22,14 +22,17 @@
     "parallel-scheduler",
     "verification",
     "production-runtime",
-    "skill"
+    "skill",
+    "ambition-geometry",
+    "creative-synthesis",
+    "agent-skills"
   ],
   "skills": "./skills/",
   "hooks": "./hooks/hooks.json",
   "interface": {
     "displayName": "LoopSeed",
-    "shortDescription": "Give Codex a vision or a concrete outcome to deliver.",
-    "longDescription": "LoopSeed lets the agent discover what to improve, try it in the real product and revise its judgment from experience. A continuing vision can resume in Codex. A bounded request ends when the outcome works. Choose One-Shotted when the deliverable needs a formal evidence-backed receipt.",
+    "shortDescription": "Turn a vision into evidence-guided autonomous creation.",
+    "longDescription": "LoopSeed discovers the core quality of a human ambition, explores complementary dimensions through expert perspectives, synthesizes coherent directions, and evolves both the work and its quality judgment from evidence. Ordinary tasks stay lightweight; choose One-Shotted for independently verified delivery. Continuing work respects the host and the user's authorization.",
     "developerName": "M-sea-art",
     "category": "Productivity",
     "capabilities": [
@@ -39,7 +42,7 @@
     "websiteURL": "https://github.com/M-sea-art/loopseed",
     "defaultPrompt": [
       "$loopseed 让玩家打完第一局，就想再开一局。",
-      "$loopseed Fix the hand disappearing after a saved game is loaded.",
+      "$loopseed 运用递归雄心几何，持续探索并实现项目的核心品质。",
       "$loopseed one-shotted Deliver a playable slice with independently verified acceptance."
     ]
   }

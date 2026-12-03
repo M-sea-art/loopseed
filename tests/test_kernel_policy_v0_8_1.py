@@ -40,6 +40,21 @@ class RuntimeObservationKernelTests(unittest.TestCase):
         self.assertTrue(any(p.startswith("$loopseed one-shotted ") for p in interface["defaultPrompt"]))
         self.assertIn("allow_implicit_invocation: false", agent)
 
+    def test_marketplace_points_to_the_existing_plugin_and_skills(self) -> None:
+        manifest = json.loads(self.read(".codex-plugin/plugin.json"))
+        marketplace = json.loads(self.read(".agents/plugins/marketplace.json"))
+        self.assertEqual(marketplace["name"], "loopseed")
+        self.assertEqual(len(marketplace["plugins"]), 1)
+        entry = marketplace["plugins"][0]
+        self.assertEqual(entry["name"], manifest["name"])
+        self.assertEqual(entry["source"]["source"], "url")
+        self.assertEqual(entry["source"]["url"], manifest["repository"] + ".git")
+        self.assertEqual(entry["source"]["ref"], "main")
+        self.assertEqual(entry["policy"]["installation"], "AVAILABLE")
+        for name in ("loopseed", "loopseed-elevate", "loopseed-reframe", "loopseed-sharpen"):
+            self.assertTrue((REPO_ROOT / manifest["skills"] / name / "SKILL.md").is_file())
+        self.assertTrue((REPO_ROOT / manifest["hooks"]).is_file())
+
     def test_seed_kernel_requires_motion_evidence_when_motion_matters(self) -> None:
         methods = self.read("skills/loopseed/references/quality-methods.md")
         critic = self.read("docs/oneshot-spec-compiler/critic-loop.yaml")

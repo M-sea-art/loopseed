@@ -2,13 +2,48 @@
 
 [English](README.md)
 
-给 Codex 一句你希望玩家获得的体验。LoopSeed v0.9.0 让模型自己发现什么值得改，动手改变作品，再用实际表现和使用者反馈修正判断。
+**一个种子，一个循环，一个不断演化的可能性边界。**
+
+LoopSeed 是面向创意与工程的雄心驱动智能体框架。给模型一个愿景，而不是一张任务清单。它提炼值得追求的核心品质，借助互补的认知维度与专家角度探索可能性，将点状创意连接成路径、协同关系与整体成果，并让真实成果不断修正自己对卓越的理解。
+
+深度探索可将一个种子扩展为十个认知维度、至多一百种不同可能性，再将十条专业 Loop 综合为一条创造方向，并在实质性进展后重新审视。普通任务保持轻量，严格交付仍由 One-Shotted 的证据机制负责。
 
 ```text
 $loopseed 让玩家打完第一局，就想再开一局。
 ```
 
 > 在授权范围内，把这个作品当作你负责的项目，主动发现并实现最值得追求的体验，让作品的实际表现和使用者的反馈帮助你重新审视任何既有判断，包括我和你自己的判断，并决定下一步往哪里走。
+
+## 让 Agent 安装或更新
+
+将以下指令直接交给你的编程智能体；除非另有要求，默认安装到当前项目。
+
+```text
+请从 https://github.com/M-sea-art/loopseed 的 main 主线安装或更新 LoopSeed。
+先阅读 README.zh-CN.md 和完整的 skills/loopseed/SKILL.md，并检查插件清单、
+全部技能、引用文件、脚本与 Hooks。根据当前宿主及项目选择受支持的安装方式。
+完整保留四个并列的技能目录，不要只复制一个提示词。保留现有用户配置及本地修改。
+安装阶段不得自动信任 Hooks、启动 Goal、修改目标作品或运行自主循环。
+验证 loopseed、loopseed-elevate、loopseed-reframe、loopseed-sharpen 可被发现，
+报告实际安装的源提交、路径及不支持的能力。安装本身不等于执行授权。
+```
+
+### Codex 插件（支持本地 marketplace 的版本）
+
+在装有较新 Codex CLI 的终端执行：
+
+```sh
+codex plugin marketplace add M-sea-art/loopseed --ref main
+codex plugin marketplace list
+```
+
+在 Codex 插件浏览器（支持时使用 `/plugins`）或 ChatGPT 桌面端的本地插件市场中选择 **LoopSeed** 并安装。宿主提供 Hooks 时，单独检查并授权信任；开启新会话，确认技能可被发现。更新时使用 `codex plugin marketplace upgrade loopseed`，必要时刷新或重新安装插件，检查已安装内容是否确实更新。此仓库市场不代表已上架官方公共插件目录。
+
+### 其他兼容 Agent（仅安装技能）
+
+克隆并检查完整 main 源码，使用宿主的技能安装方式。手动安装时，将 `skills/` 下四个完整并列目录复制到项目的技能目录（Codex：`.agents/skills/`；Claude Code：`.claude/skills/`）。保留源码供查阅文档和许可证；更新前检查本地修改，只更新 LoopSeed 自身的安装目录。没有技能加载器时，显式阅读核心技能及引用文件，不要声称已经安装。
+
+仅安装技能不会自动安装插件 Hooks；原生 Goal、子智能体、工具及终端能力取决于宿主。严格交付需使用随附 Python CLI，将文档中的 `<PLUGIN_ROOT>` 替换为实际源码或插件根目录；Git 和 Python 3.11 是已测试的前置条件。[技能安装目录参考](https://developers.openai.com/api/reference/cli) · [Codex marketplace 官方说明](https://developers.openai.com/plugins/build/plugins)
 
 ## 三种委托
 
