@@ -1,7 +1,7 @@
 {
   "name": "loopseed",
   "version": "0.9.0",
-  "description": "Let a project vision guide autonomous work, or choose independently verified One-Shotted delivery.",
+  "description": "Ambition-driven autonomous creation with recursive geometry, evidence-led quality calibration, and verified delivery.",
   "author": {
     "name": "M-sea-art",
     "url": "https://github.com/M-sea-art"
@@ -22,14 +22,16 @@
     "parallel-scheduler",
     "verification",
     "production-runtime",
-    "skill"
+    "skill",
+    "ambition-geometry",
+    "creative-synthesis"
   ],
   "skills": "./skills/",
   "hooks": "./hooks/hooks.json",
   "interface": {
     "displayName": "LoopSeed",
-    "shortDescription": "Give Codex a vision or a concrete outcome to deliver.",
-    "longDescription": "LoopSeed lets the agent discover what to improve, try it in the real product and revise its judgment from experience. A continuing vision can resume in Codex. A bounded request ends when the outcome works. Choose One-Shotted when the deliverable needs a formal evidence-backed receipt.",
+    "shortDescription": "Turn a vision into evolving, evidence-led creation.",
+    "longDescription": "LoopSeed explores possibilities around a core quality, synthesizes coherent directions, and improves the real project and its quality judgment through evidence. Recursive Ambition Geometry is optional; one execution loop remains. Use a bounded task for a specific outcome or One-Shotted for independent acceptance.",
     "developerName": "M-sea-art",
     "category": "Productivity",
     "capabilities": [
