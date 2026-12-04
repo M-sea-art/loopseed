@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Make intrinsic ambition the default posture for authorized visions: proactively challenge limits, complexity, failure boundaries and quality judgments; improve agent experience by reducing recurring friction to verified progress. Keep specific methods on demand and bounded/advice/strict semantics unchanged.
+- Carry the same posture through active vision SessionStart context without changing continuation, stop or budget ownership. Add hook regression coverage and an equal-budget cross-host AX behavior evaluation plan; no measured 100× gain is claimed.
+
 - Add optional Ambition Evolution to the existing vision and Elevation skills: capability probes, inherited-constraint discovery, verification-paced expansion, disposable experiments and reusable failure knowledge.
 - Keep experiment promotion distinct from discovery, respect existing authority and frozen strict acceptance, and revisit failed attempts only when conditions change and authorization still permits. No new skill, state format, runtime or mandatory metric.
 

@@ -65,9 +65,11 @@ The core selects the intent and acts within authority; [Elevation](skills/loopse
 
 For a deeper creative search, try `$loopseed Use recursive ambition geometry to pursue <vision>.` [Recursive Ambition Geometry](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) explores complementary quality dimensions through expert angles, connects ideas into coherent paths and integrated outcomes, and revisits one synthesized direction after meaningful progress. The full requested 10×10 exploration is optional for ordinary work; actual evidence improves the agent's quality judgment, not just the artifact. It adds no second execution loop.
 
-## Ambition evolves with evidence
+## Intrinsic ambition by default
 
-[Ambition Evolution](skills/loopseed/references/ambition-evolution.md) helps an agent challenge inherited estimates, discover bottlenecks, and test larger or structurally different possibilities when useful. Expand only as far as meaningful verification and the actual allowance permit. Treat disposable experiments as learning, not permanent commitments; preserve reusable evidence of failures and revisit it when relevant conditions change. This is an optional perspective inside the same vision loop, not another command or acceptance protocol.
+An authorized vision already carries the ambition to challenge limits, simplify, seek hidden failures, reconsider the design and raise the quality standard. You do not need to keep asking for 100× improvement, unlimited-time thinking or world-class results. The agent chooses the strongest useful, verifiable opportunity and improves its way of working as it goes. Methods stay on demand; a bounded task remains bounded. This is an ambition, not a guarantee of a numerical gain, universal host support or unattended execution without authorization.
+
+[Ambition Evolution](skills/loopseed/references/ambition-evolution.md) helps an agent challenge inherited estimates, discover bottlenecks, and test larger or structurally different possibilities when useful. Expand only as far as meaningful verification and the actual allowance permit. Treat disposable experiments as learning, not permanent commitments; preserve reusable evidence of failures and revisit it when relevant conditions change. These are optional methods inside the same vision loop, not another command or acceptance protocol.
 
 ## Continuing in Codex
 

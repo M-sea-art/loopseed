@@ -32,7 +32,7 @@
   "interface": {
     "displayName": "LoopSeed",
     "shortDescription": "Turn a vision into evidence-guided autonomous creation.",
-    "longDescription": "LoopSeed discovers the core quality of a human ambition, explores complementary dimensions through expert perspectives, synthesizes coherent directions, and evolves both the work and its quality judgment from evidence. Ordinary tasks stay lightweight; choose One-Shotted for independently verified delivery. Continuing work respects the host and the user's authorization.",
+    "longDescription": "LoopSeed gives an authorized vision intrinsic ambition: discover better possibilities, challenge inherited limits, improve the work and the way of working, and evolve quality through real evidence without routine prompting. Methods stay on demand; bounded tasks stay lightweight and One-Shotted retains independently verified delivery. Continuing work respects host capabilities and user authorization.",
     "developerName": "M-sea-art",
     "category": "Productivity",
     "capabilities": [
