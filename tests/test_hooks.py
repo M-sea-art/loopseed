@@ -135,6 +135,21 @@ class HookTests(unittest.TestCase):
             self.assertFalse(report["resume_candidate"])
             self.assertIsNone(run_hook("session_start.py", root))
 
+    def test_malformed_active_strict_phase_fails_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_vision(root)
+            for phase in ("", "UNSUPPORTED", None, [], {}):
+                with self.subTest(phase=phase):
+                    write_one_shotted(root, phase=phase)
+                    report = run_portable_status(root)
+                    self.assertEqual(report["status"], "UNKNOWN")
+                    self.assertFalse(report["resume_candidate"])
+                    self.assertIsNone(run_hook("session_start.py", root))
+                    self.assertIsNone(run_hook("stop_continue.py", root))
+            write_one_shotted(root, "VERIFIED", phase=[])
+            self.assertEqual(run_portable_status(root)["reason"], "terminal_state")
+
     def test_linked_strict_state_never_wakes_vision(self):
         with tempfile.TemporaryDirectory() as tmp:
             base = Path(tmp)

@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 from typing import Any
 
+from one_shotted_types import VALID_PHASES
+
 RELAY_FILENAME = ".loopseed.md"
 STATE_FENCE = "loopseed-state"
 ONE_SHOTTED_STATE = Path(".loopseed") / "one-shotted" / "state.json"
@@ -85,6 +87,11 @@ def read_project_state(root: Path) -> tuple[Path | None, dict[str, Any], str]:
             value = {}
         strict_state = value if isinstance(value, dict) else {}
         if state_status(strict_state) not in TERMINAL_STATES:
+            phase = strict_state.get("phase")
+            if state_status(strict_state) == "ACTIVE" and (
+                not isinstance(phase, str) or phase not in VALID_PHASES
+            ):
+                return strict, {}, "one-shotted"
             return strict, strict_state, "one-shotted"
 
     relay = root / RELAY_FILENAME
@@ -128,10 +135,9 @@ def project_status(root: Path) -> dict[str, Any]:
         "execution_authorized": False,
         "completion_verified": False,
     }
-    if mode == "one-shotted" and state.get("phase") in {
-        "CALIBRATE", "BIND", "PLAN", "IMPLEMENT", "VERIFY", "REPAIR", "FINALIZE"
-    }:
-        result["phase"] = state["phase"]
+    phase = state.get("phase")
+    if mode == "one-shotted" and isinstance(phase, str) and phase in VALID_PHASES:
+        result["phase"] = phase
     return result
 
 
