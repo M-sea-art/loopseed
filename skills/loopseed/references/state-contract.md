@@ -2,6 +2,8 @@
 
 LoopSeed keeps state only when durable relay is useful. State is a control signal, never proof.
 
+For a host without native Hooks, optionally run `python <actual-loopseed-skill-dir>/scripts/loopseed_relay.py status --root <exact-project-root>`. This read-only command shares the Hooks' state selection, distinguishes terminal, missing, invalid and expired state, and returns only compact metadata. It does not walk to a parent project, authorize execution, check the host budget or verify completion. A true `resume_candidate` still requires the current user's authority and host allowance; read the selected state and inspect the real work before acting.
+
 ## Vision
 
 Use `.loopseed.md` at the project root for a vision that should survive the current session. Save it early enough that an interruption leaves useful context. Keep the user's actual authorization, the latest direct observation and what is still worth finding out in ordinary prose. When useful, include the core quality, current accepted working direction and the latest evidence that changed (or reaffirmed) the working quality judgment, separately from the original authorization. Keep it compact; replace stale notes rather than accumulating expert menus, prompt histories or a second state authority. On resume, inspect new reality before rebuilding any geometry. For example:

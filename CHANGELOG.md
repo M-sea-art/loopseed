@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Share exact-root, read-only project state selection between the existing relay CLI and native hooks; report invalid, expired and terminal state without authorizing execution. Reject linked state paths and preserve strict ownership.
+- Harden setup against orphaned staging directories and linked/cache content; bundle the existing MIT notices with the skill copy, and verify them and portable status from an installed tree.
+
+- Add a concise host-neutral AGENTS.md entry and explicit plain-language invocation; load only relevant methods and distinguish the target project from the source checkout.
+- Add an optional offline project-local setup planner/applicator for the four sibling skills. Verify content, preserve unrelated skills, reject unmanaged/local changes, restore prior trees on ordinary apply failures, and report host discovery as unverified. No new execution engine, dependencies or automatic hook/Goal activation.
+- Exercise setup and recovery boundaries in Linux and Windows CI; retain native plugin installation and the existing skill-only manual path.
+
 - Make intrinsic ambition the default posture for authorized visions: proactively challenge limits, complexity, failure boundaries and quality judgments; improve agent experience by reducing recurring friction to verified progress. Keep specific methods on demand and bounded/advice/strict semantics unchanged.
 - Carry the same posture through active vision SessionStart context without changing continuation, stop or budget ownership. Add hook regression coverage and an equal-budget cross-host AX behavior evaluation plan; no measured 100× gain is claimed.
 

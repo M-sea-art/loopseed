@@ -19,4 +19,4 @@ Open every link and confirm it uses the term that way. Cut any citation you can'
 
 Follow [LoopSeed's authority and evidence rules](../loopseed/SKILL.md#authority-and-evidence). Standalone: return the vocabulary, analogies, overlooked considerations and rewritten description in the user's language; do not implement. Mark hypotheses, omit unverifiable sources, and give fewer terms rather than padding. During authorized work, use only the investigation that resolves the current question.
 
-Derived from [pstack](https://github.com/cursor/plugins/tree/main/pstack), by Lauren Tan. See [MIT notice](../../licenses/pstack-MIT.txt).
+Derived from [pstack](https://github.com/cursor/plugins/tree/main/pstack), by Lauren Tan. See [MIT notice](../loopseed/licenses/pstack-MIT.txt).

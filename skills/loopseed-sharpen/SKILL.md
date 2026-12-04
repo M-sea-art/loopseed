@@ -19,4 +19,4 @@ Have the rewritten prompt ask the agent to prototype any choice an experiment ca
 
 Follow [LoopSeed's authority and evidence rules](../loopseed/SKILL.md#authority-and-evidence). Standalone: return the four findings and rewritten request in the user's language; do not execute. In authorized work, use the useful parts and affordable, reversible experiments; delegated design judgment may resolve preferences within scope. Leave decisions outside authority to the user.
 
-Derived from [pstack](https://github.com/cursor/plugins/tree/main/pstack), by Lauren Tan. See [MIT notice](../../licenses/pstack-MIT.txt).
+Derived from [pstack](https://github.com/cursor/plugins/tree/main/pstack), by Lauren Tan. See [MIT notice](../loopseed/licenses/pstack-MIT.txt).

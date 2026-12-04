@@ -14,14 +14,17 @@ $loopseed Give players a reason to start another voyage after their first trip t
 
 > Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
 
+## Start here for agents
+
+[AGENTS.md](AGENTS.md) is the short host-neutral entry: identify intent, read the core skill, and load deeper methods only as needed. No native command or installation is required to read and apply the skill with explicit user authorization. A read-only state command in the entry also makes existing project recovery available without native hooks.
+
 ## Install or update with your agent
 
 Copy this instruction into your coding agent. Install for the current project unless you request user-wide installation.
 
 ```text
 Install or update LoopSeed from https://github.com/M-sea-art/loopseed (main).
-Read README.md and the full skills/loopseed/SKILL.md, then inspect the
-manifest and bundled skills, references, scripts and hooks before installing.
+Read AGENTS.md, the core skill, and the relevant installation code/configuration.
 Choose the supported installation method for this host and project.
 Keep all four skill directories intact and adjacent; do not flatten them.
 Preserve existing user configuration and local changes. Do not approve hooks,
@@ -45,7 +48,16 @@ Then open the Codex plugin browser (`/plugins` where available), or the local ma
 
 ### Skill-only installation (other compatible agents)
 
-Clone the full source from main, inspect it, and use the host's skill installation mechanism. For manual setup, copy the four complete, sibling directories under `skills/` into the host's project skills directory (Codex: `.agents/skills/`; Claude Code: `.claude/skills/`). Keep the checkout as a source for documentation and licenses. Preserve existing files; update only the installed LoopSeed directories after checking local changes. On hosts without a skill loader, explicitly read the core skill and its referenced files instead; do not claim installation.
+Clone the full source from main, inspect the installation path, and use the host's skill installation mechanism. For a compatible project-local loader, the optional offline setup tool can plan and verify the complete copy without manually merging four directories:
+
+```sh
+python tools/loopseed_setup.py --project "/path/to/project" --skills-dir .agents/skills
+python tools/loopseed_setup.py --project "/path/to/project" --skills-dir .agents/skills --apply
+```
+
+Use the actual project-relative loader directory, e.g. `.claude/skills`. The first command is read-only. The second requires installation authorization; it refuses conflicting or locally modified trees, leaves other skills alone, and records content hashes in a local setup receipt for safe updates. Repeat with a newer trusted checkout to update. It never activates hooks, a Goal or production. Verify actual host discovery separately. For conflicts or an interrupted setup, inspect the reported paths; do not blindly delete the receipt or recovery files.
+
+ For manual setup, copy the four complete, sibling directories under `skills/` into the host's project skills directory (Codex: `.agents/skills/`; Claude Code: `.claude/skills/`). Keep the checkout as a source for documentation and licenses. Preserve existing files; update only the installed LoopSeed directories after checking local changes. On hosts without a skill loader, explicitly read the core skill and its referenced files instead; do not claim installation.
 
 Skill-only setup does not install plugin lifecycle hooks, and native Goal, subagents, tools and shell access depend on the host. For strict delivery, use the bundled Python CLI with the actual checkout/plugin root in place of `<PLUGIN_ROOT>`; Git and Python 3.11 are the tested prerequisites. See [installation conventions](https://developers.openai.com/api/reference/cli) and [Codex marketplace documentation](https://developers.openai.com/plugins/build/plugins).
 

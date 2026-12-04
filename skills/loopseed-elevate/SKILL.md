@@ -57,4 +57,4 @@ Adapted in part from the historical [Creative Divergence experiment #26](https:/
 ## Sources
 
 - Felix Rieseberg, [How to be more ambitious: A tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/), 2026-10-13, as documented in the owner's Intent Elevation v2 research notes (2026-11-04). The four dimensions come from that research; the optional integration, authority rules and evidence linkage are LoopSeed's synthesis.
-- Lauren Tan, pstack Reframe and Sharpen: [attribution and MIT notice](../../ACKNOWLEDGEMENTS.md#pstack).
+- Lauren Tan, pstack Reframe and Sharpen: [bundled MIT notice](../loopseed/licenses/pstack-MIT.txt).
