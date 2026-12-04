@@ -65,6 +65,10 @@ The core selects the intent and acts within authority; [Elevation](skills/loopse
 
 For a deeper creative search, try `$loopseed Use recursive ambition geometry to pursue <vision>.` [Recursive Ambition Geometry](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) explores complementary quality dimensions through expert angles, connects ideas into coherent paths and integrated outcomes, and revisits one synthesized direction after meaningful progress. The full requested 10×10 exploration is optional for ordinary work; actual evidence improves the agent's quality judgment, not just the artifact. It adds no second execution loop.
 
+## Ambition evolves with evidence
+
+[Ambition Evolution](skills/loopseed/references/ambition-evolution.md) helps an agent challenge inherited estimates, discover bottlenecks, and test larger or structurally different possibilities when useful. Expand only as far as meaningful verification and the actual allowance permit. Treat disposable experiments as learning, not permanent commitments; preserve reusable evidence of failures and revisit it when relevant conditions change. This is an optional perspective inside the same vision loop, not another command or acceptance protocol.
+
 ## Continuing in Codex
 
 A running Codex Goal can carry a vision across turns. On a surface with the Goal command, start it directly with `/goal $loopseed <vision>`. When a session needs a handoff, the agent keeps the vision, latest observed change and open question in the project's `.loopseed.md`. Reopening the project provides that context for a fresh look at the actual work. A stop request or exhausted allowance takes priority. [State and recovery](skills/loopseed/references/state-contract.md#vision)

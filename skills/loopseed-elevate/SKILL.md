@@ -17,6 +17,10 @@ Treat the prompt as evidence of intent, not a ceiling on what can be achieved. W
 
 Use whichever dimensions matter, or none; no fixed sequence, scorecard or report. Explore alternative routes and challenge limits with evidence, not unsupported feasibility claims.
 
+## Capability frontier (optional)
+
+Do not confuse a past estimate, a model's self-assessment or a failed attempt with a proven limit. When a more ambitious outcome could materially change the project, use [Ambition Evolution](../loopseed/references/ambition-evolution.md) to test the hardest useful version that can be checked, discover inherited constraints, and learn whether to expand, change direction or subtract. Recursive geometry explores the space of possibilities; frontier calibration tests how far we can responsibly go in it. Neither enlarges authorization.
+
 ## Self-authored direction (optional)
 
 Infer the underlying ambition and discover consequential possibilities the user may not have articulated. Derive distinct professional driving instructions from actual project evidence and relevant expertise, not a fixed roster.
