@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add optional Ambition Evolution to the existing vision and Elevation skills: capability probes, inherited-constraint discovery, verification-paced expansion, disposable experiments and reusable failure knowledge.
+- Keep experiment promotion distinct from discovery, respect existing authority and frozen strict acceptance, and revisit failed attempts only when conditions change and authorization still permits. No new skill, state format, runtime or mandatory metric.
+
 - Refresh the bilingual product introduction and installation guidance; add an opt-in Codex repository marketplace and portable skill-only instructions.
 
 - Add optional Recursive Ambition Geometry within Elevation: a quality-centered, project-specific expert exploration (full 10×10 on request), cross-perspective synthesis and evidence-triggered renewal of one working direction.

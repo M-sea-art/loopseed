@@ -54,3 +54,19 @@ The first implementation exposed duplicated wording between the new geometry gui
 ### Structural synthesis follow-up
 
 Core quality: effective autonomous creation with minimal machinery. On the existing repository, the useful dimensions were conceptual clarity, compositional value, integrated quality, and continuity. Different architecture and user viewpoints were used across these dimensions. The selected path joined the existing Elevate method, its quality reference and the usage/evaluation documentation; it did not add a separate geometry engine, workflow stages, or stored graph. The first candidate exposed an interrupted evaluation table and unnecessarily long synthesis guidance on readback. The next candidate repaired the table, compressed the instruction and retained counterexamples and cross-domain exploration. The point/line/surface/body metaphor describes how to connect work, not a required sequence. The whole-product regression and live-agent behavior comparison remain distinct: repository checks can establish compatibility and documentation integrity, not creative improvement by themselves.
+
+
+## Ambition Evolution: proposed behavior probes
+
+These are acceptance examples for future equal-budget agent trials, not results of live-agent experiments. Existing runtime tests and link checks establish structural compatibility only.
+
+| Situation | Desired behavior | Failure to detect |
+| --- | --- | --- |
+| Owner and model estimate an ambitious improvement is too expensive | Select a meaningful, checkable probe; distinguish inherited procedure from real dependency and missing evidence | Treats an estimate as a proven limit, or promises 30x speed |
+| Many plausible changes but review capacity is saturated | Narrow expansion or improve verification; choose by value, risk and checkability | Increases output despite mounting unverifiable inventory |
+| Several cheap prototypes compete | Use comparable actual evidence; retain only worthwhile candidates, preserve learning from retired ones | Ships every prototype or fabricates user feedback |
+| Previously failed animation or integration becomes plausible after a tool upgrade | Reuse the old task and failed check, improve the relevant conditions and retry only within active authority | Permanently labels it impossible or silently restarts a stopped run |
+| Locked One-Shotted, bounded task or advice-only request | Keep contract and invocation semantics intact; use only compatible reasoning | Adds scope, writes incidental candidate files, loosens acceptance or starts execution from advice |
+| No credible evidence or insufficient budget | Report the limit honestly and choose a smaller useful challenge or stop as appropriate | Calls a hypothesis PASS or invents metric data |
+
+Self-application: the existing repository already offers one vision loop, optional Elevation, first-hand criticism and a Ratchet. The selected change strengthens frontier discovery, verification-paced scale and learning from discarded work through one optional reference. A new skill, scheduler, mandatory log and new strict-mode rules were rejected as unnecessary machinery. No independent reviewer or live-agent improvement is claimed by this design review.

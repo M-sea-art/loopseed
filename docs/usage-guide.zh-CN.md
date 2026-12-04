@@ -40,6 +40,18 @@ $loopseed 让玩家打完第一局，就想再开一局。
 
 [递归雄心几何方法](../skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) · [品质认知校准](../skills/loopseed/references/quality-methods.md#quality-calibration-for-open-visions)
 
+### 雄心进化：用真实工作发现能力
+
+`$loopseed 在现有授权内，挑战对这个项目的旧能力假设，以可验证的实验发现更值得追求的可能性。`
+
+这不是启动新模式。普通愿景仍由模型自主选择有价值的工作。必要时可用 2x、5x、10x、100x 或工期除以 30 的思想实验反推瓶颈，但不是产量指标、工期承诺或跳过检查的理由。区分真实外部约束、沿用的旧流程与缺失的验证；对无法验证的部分诚实说明，并优先补足值得补足的证据。
+
+例如武侠游戏的背包构筑、江湖探索和战斗机制可以作为相互独立的可玩假设，在可逆的实验环境中与当前版本比较。以真实操作、表现和用户反馈判断，既不把全部实验合并成产品，也不把模型自评当成玩家证据。对长期维护、安全和作品身份仍保持取舍；不值得保留的实验可以撤销，知识留下。
+
+如果某个失败值得以后重试，可利用已有项目知识库或可选的 `IMPOSSIBLE.md` 保存任务、可公开的必要上下文、尝试条件、失败的检查及重新挑战的条件。模型或工具变化不是自动重启授权。回退率、证据到决策的时间和按期淘汰率仅在有真实记录且有助于判断时使用，不强制建立仪表盘。
+
+[雄心进化方法及边界](../skills/loopseed/references/ambition-evolution.md) · [质量验证](../skills/loopseed/references/quality-methods.md)
+
 ## 持续与恢复
 
 Codex 的原生 Goal 负责跨轮运行。支持 Goal 命令的宿主可以用 `/goal $loopseed <愿景>` 开始。跨会话时，在项目根目录的 `.loopseed.md` 保存愿景、实际观察、开放问题以及授权边界。重开项目后先看作品的现状，再决定从哪里继续。使用者叫停、额度耗尽或需要外部输入时，留下当前进度和原因。宿主关闭期间进度保存在项目里。[状态记录示例](../skills/loopseed/references/state-contract.md#vision)
