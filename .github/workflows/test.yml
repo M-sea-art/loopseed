@@ -157,7 +157,7 @@ jobs:
         run: python -m compileall -q hooks skills/loopseed/scripts tools
       - name: Exercise Windows hooks, timeout cleanup and concurrent verifiers
         run: >-
-          python -m unittest -v tests.test_hooks
+          python -m unittest -v tests.test_hooks tests.test_ax_setup
           tests.test_integrity_adversarial.IntegrityBridgeAdversarialTests.test_machine_runner_records_failure_and_timeout_as_fail
           tests.test_integrity_adversarial.IntegrityBridgeAdversarialTests.test_parallel_gate_receipts_merge_without_lost_updates
       - name: Smoke Windows bind, evidence, and finalize

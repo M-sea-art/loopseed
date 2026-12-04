@@ -5,7 +5,7 @@ description: Work from an explicitly invoked $loopseed vision or bounded task. C
 
 # LoopSeed
 
-Use when the user invokes `$loopseed`. Reply in the user's language.
+Use when the user invokes `$loopseed` or explicitly asks to apply LoopSeed through a host without that command. Reply in the user's language. Read only the references the chosen intent needs; the target project and its authorization are distinct from the LoopSeed source checkout.
 
 > Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
 
@@ -34,4 +34,4 @@ Only an authorized project vision grants continuing scope. The user's current in
 
 ## Continuity
 
-For an authorized vision, start or reuse a matching native Goal when supported (`/goal $loopseed <vision>` on command-only surfaces). The running host owns continuation and its remaining allowance. For cross-session relay, use the existing [vision note](references/state-contract.md#vision); inspect the actual product on return. Save the reason and yield at an owner stop, exhausted allowance or exact external blocker.
+For an authorized vision, start or reuse a matching native Goal when supported (`/goal $loopseed <vision>` on command-only surfaces). The running host owns continuation and its remaining allowance. If native Goal or hooks are unavailable, work within the current authorized session and use the same handoff when useful; never pretend another worker or background loop exists. For cross-session relay, use the existing [vision note](references/state-contract.md#vision); inspect the actual product on return. Save the reason and yield at an owner stop, exhausted allowance or exact external blocker.

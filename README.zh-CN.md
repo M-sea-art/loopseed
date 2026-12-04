@@ -14,14 +14,18 @@ $loopseed 让玩家打完第一局，就想再开一局。
 
 > 在授权范围内，把这个作品当作你负责的项目，主动发现并实现最值得追求的体验，让作品的实际表现和使用者的反馈帮助你重新审视任何既有判断，包括我和你自己的判断，并决定下一步往哪里走。
 
+## Agent 从这里开始
+
+[AGENTS.md](AGENTS.md) 是跨宿主的精简入口：识别意图，读取核心技能，再按真实需要加载深层方法。用户明确要求使用 LoopSeed 时，不必先拥有原生命令或安装技能才能理解和应用核心方法。
+
 ## 让 Agent 安装或更新
 
 将以下指令直接交给你的编程智能体；除非另有要求，默认安装到当前项目。
 
 ```text
 请从 https://github.com/M-sea-art/loopseed 的 main 主线安装或更新 LoopSeed。
-先阅读 README.zh-CN.md 和完整的 skills/loopseed/SKILL.md，并检查插件清单、
-全部技能、引用文件、脚本与 Hooks。根据当前宿主及项目选择受支持的安装方式。
+先阅读 AGENTS.md、核心技能及与安装有关的代码和配置。
+根据当前宿主及项目选择受支持的安装方式。
 完整保留四个并列的技能目录，不要只复制一个提示词。保留现有用户配置及本地修改。
 安装阶段不得自动信任 Hooks、启动 Goal、修改目标作品或运行自主循环。
 验证 loopseed、loopseed-elevate、loopseed-reframe、loopseed-sharpen 可被发现，
@@ -41,7 +45,16 @@ codex plugin marketplace list
 
 ### 其他兼容 Agent（仅安装技能）
 
-克隆并检查完整 main 源码，使用宿主的技能安装方式。手动安装时，将 `skills/` 下四个完整并列目录复制到项目的技能目录（Codex：`.agents/skills/`；Claude Code：`.claude/skills/`）。保留源码供查阅文档和许可证；更新前检查本地修改，只更新 LoopSeed 自身的安装目录。没有技能加载器时，显式阅读核心技能及引用文件，不要声称已经安装。
+克隆完整 main 源码，检查安装路径并使用宿主的技能安装方式。对于兼容的项目级技能加载器，可用可选的离线工具完成计划与完整拷贝校验，无需手工合并四个目录：
+
+```sh
+python tools/loopseed_setup.py --project "/path/to/project" --skills-dir .agents/skills
+python tools/loopseed_setup.py --project "/path/to/project" --skills-dir .agents/skills --apply
+```
+
+根据实际宿主选择项目相对目录，例如 `.claude/skills`。第一条只读，第二条须有安装授权。工具拒绝覆盖有本地修改或冲突的技能目录，保留其他技能，并记录内容哈希供下次安全更新。使用新的可信源码重复操作即可更新。不会启用 Hooks、Goal 或生产任务；实际发现能力仍须在宿主内确认。发生冲突或中断时先检查报告路径，不要盲目删除安装收据或恢复文件。
+
+手动安装时，将 `skills/` 下四个完整并列目录复制到项目的技能目录（Codex：`.agents/skills/`；Claude Code：`.claude/skills/`）。保留源码供查阅文档和许可证；更新前检查本地修改，只更新 LoopSeed 自身的安装目录。没有技能加载器时，显式阅读核心技能及引用文件，不要声称已经安装。
 
 仅安装技能不会自动安装插件 Hooks；原生 Goal、子智能体、工具及终端能力取决于宿主。严格交付需使用随附 Python CLI，将文档中的 `<PLUGIN_ROOT>` 替换为实际源码或插件根目录；Git 和 Python 3.11 是已测试的前置条件。[技能安装目录参考](https://developers.openai.com/api/reference/cli) · [Codex marketplace 官方说明](https://developers.openai.com/plugins/build/plugins)
 
