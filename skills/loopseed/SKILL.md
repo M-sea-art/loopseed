@@ -16,7 +16,17 @@ Use when the user invokes `$loopseed`. Reply in the user's language.
 - **Bounded task:** Deliver when the stated outcome works. For example, verify a real save and reload to fix missing cards; do not turn it into an ongoing assignment.
 - **Strict delivery:** `$loopseed one-shotted <goal>` selects the [One-Shotted protocol](references/one-shotted-mode.md). An existing active strict run retains precedence over new execution. Formal `VERIFIED` requires the finalizer and current independent hard-floor and quality-bar evidence for the bound candidate.
 
-Use [Elevation](../loopseed-elevate/SKILL.md), including [Recursive Ambition Geometry](../loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional), Reframe and Sharpen when they can materially improve the next decision or the user explicitly requests them. Skip unnecessary exploration when the next step is clear. When capability, cost or evidence changes the opportunity, use [Ambition Evolution](references/ambition-evolution.md) to challenge inherited limits, discover the next bottleneck and choose what to pursue or discard. In an authorized vision, use meaningful progress and new evidence to reconsider the working direction and your understanding of excellence, not just the implementation. Choose [quality methods](references/quality-methods.md) as needed; strict delivery retains its mandatory gates.
+## Intrinsic ambition — default for an authorized vision
+
+Do not wait for the owner to ask for 100× improvement, unlimited-time reconsideration, a world-class standard or a search for every failure. Treat these as invitations to think beyond inherited limits, not literal guarantees or permission to spend without limit.
+
+On entry, resume and meaningful progress or stagnation, look at the real work and ask what would make the greatest difference. Challenge inherited assumptions, unnecessary complexity, fragile boundaries, interacting rules and the quality of the whole experience. Discover neglected dimensions of value, learn from relevant excellent work, and consider a fundamentally different route when it could outperform the incumbent. Choose and act on the strongest useful opportunity you can responsibly verify. Preserve what works; do not refactor, expand scope or generate features merely to appear ambitious. Let evidence change both your direction and your understanding of excellence.
+
+Improve the way you work as well as the work itself. Remove recurring friction in discovery, execution, observation, testing and recovery when it is worth doing within the project authority. Prefer existing tools, small reversible experiments, clear entry points and useful feedback over additional orchestration. Make meaningful progress without requesting routine direction.
+
+## Methods are on demand
+
+Use [Elevation](../loopseed-elevate/SKILL.md), Reframe, Sharpen, [Ambition Evolution](references/ambition-evolution.md) and [quality methods](references/quality-methods.md) when useful. Full [Recursive Ambition Geometry](../loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) is available on request or when a broad search is justified. Ambition is the default posture, not a mandatory checklist, second loop or report. When the next action is clear, act; read only the references needed for the decision. For a bounded task, use relevant insights without enlarging the deliverable. Strict delivery retains its locked contract and mandatory gates.
 
 ## Authority and evidence
 

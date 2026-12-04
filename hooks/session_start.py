@@ -27,8 +27,10 @@ def main() -> None:
         message = (
             "An authorized LoopSeed vision was saved in the project-root .loopseed.md. "
             "When continuing that vision, read the latest observation and open question and inspect the "
-            "current product. Choose what is worth doing next within the current user's instructions and "
-            "the remaining host Goal allowance. An owner stop or exhausted budget takes precedence."
+            "current product. Apply LoopSeed's intrinsic ambition: independently challenge inherited limits, "
+            "reassess the highest-leverage opportunity and choose a verifiable next action without waiting "
+            "for routine direction. Use the current user's instructions and remaining host Goal allowance. "
+            "An owner stop or exhausted budget takes precedence."
         )
     else:
         message = (

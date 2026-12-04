@@ -176,7 +176,12 @@ class HookTests(unittest.TestCase):
             nested.mkdir()
             for source in ("startup", "resume", "compact"):
                 context = run_hook("session_start.py", nested, session_id="new-session", source=source)
-                self.assertIn(".loopseed.md", context["hookSpecificOutput"]["additionalContext"])
+                message = context["hookSpecificOutput"]["additionalContext"]
+                self.assertIn(".loopseed.md", message)
+                self.assertIn("When continuing that vision", message)
+                self.assertIn("intrinsic ambition", message)
+                self.assertIn("verifiable next action", message)
+                self.assertIn("owner stop or exhausted budget", message)
             self.assertIsNone(run_hook("stop_continue.py", nested, session_id="bounded-task"))
 
     def test_named_terminal_strict_run_allows_a_new_vision(self) -> None:
@@ -196,6 +201,7 @@ class HookTests(unittest.TestCase):
             write_vision(root, after="RUN-old")
             context = run_hook("session_start.py", root)["hookSpecificOutput"]["additionalContext"]
             self.assertIn("One-Shotted", context)
+            self.assertNotIn("intrinsic ambition", context)
             self.assertIn("REPAIR", run_hook("stop_continue.py", root)["reason"])
 
     def test_terminal_strict_run_does_not_wake_an_older_note(self) -> None:

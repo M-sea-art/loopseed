@@ -2,9 +2,11 @@
 
 A useful frontier is not what the owner or agent believes it can do, but what it can discover, realize and responsibly verify. Give the work room to change your mind. Preserve the original seed, identity and authority; do not treat a larger idea as permission to execute it.
 
-Use this optional perspective when it improves a decision in an authorized vision or when the owner asks for advice about ambition. A clear bounded task can remain bounded. [Elevation](../../loopseed-elevate/SKILL.md) explores possible directions; [quality methods](quality-methods.md) test actual outcomes. There is still one vision loop.
+Intrinsic ambition is the default posture of an authorized vision; this reference supplies optional methods for putting it into practice. Use the methods when they improve a decision or when the owner asks for advice about ambition. A clear bounded task can remain bounded. [Elevation](../../loopseed-elevate/SKILL.md) explores possible directions; [quality methods](quality-methods.md) test actual outcomes. There is still one vision loop.
 
 ## Discover the frontier
+
+A 100× improvement, an unlimited-time thought experiment, a world-class quality aspiration or an exhaustive search for failure can loosen self-imposed assumptions. Treat them as exploratory lenses: seek order-of-magnitude opportunities, reconsider the design from its purpose, calibrate against inspectable excellence and actively try to disprove fragile behavior. They are not literal deadlines, proof of completeness or claims of achieved quality. Choose the lens from the real bottleneck rather than running every lens every round.
 
 Ask whether today's capabilities invalidate assumptions behind yesterday's plan. Test a consequential, harder version of the outcome rather than simply accepting either the human or model's estimate. A 2x, 5x, 10x or 100x cheaper-build thought experiment may reveal a different workflow, plan or product. Dividing a historical estimate by 30 can reveal constraints, not promise a date. Choose a challenge that teaches something valuable and is feasible to check within the actual budget; these numbers are neither quotas nor claims of attainable performance.
 
