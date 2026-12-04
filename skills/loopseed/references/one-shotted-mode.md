@@ -39,7 +39,7 @@ General software projects use the same evidence-governed engine with a lighter p
 $loopseed one-shotted <natural-language goal>
 ```
 
-Initialize the project-local control plane:
+Initialize the project-local control plane. In all examples, substitute the actual script location for `<PLUGIN_ROOT>/skills/loopseed/scripts/one_shotted.py`; with a skill-only installation it is `<actual-loopseed-skill-dir>/scripts/one_shotted.py`. Run from the intended project or pass its exact root; the source checkout is not automatically the target.
 
 ```bash
 python <PLUGIN_ROOT>/skills/loopseed/scripts/one_shotted.py init \

@@ -4,16 +4,15 @@ from __future__ import annotations
 
 import json
 import sys
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 # The plugin hooks and the standalone skill CLI use the same note format.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "skills" / "loopseed" / "scripts"))
-from loopseed_relay import RELAY_FILENAME, read_relay
-
-ONE_SHOTTED_STATE = Path(".loopseed") / "one-shotted" / "state.json"
-TERMINAL_STATES = {"VERIFIED", "BLOCKED", "ABORTED"}
+from loopseed_relay import (
+    ONE_SHOTTED_STATE, RELAY_FILENAME, TERMINAL_STATES, read_relay,
+    read_project_state, state_status, vision_within_deadline,
+)
 
 
 def read_event() -> dict[str, Any]:
@@ -47,43 +46,7 @@ def load_state(cwd: str | None) -> tuple[Path | None, dict[str, Any], str]:
     if root is None:
         return None, {}, "none"
 
-    one_shotted = root / ONE_SHOTTED_STATE
-    strict_state = None
-    if one_shotted.is_file():
-        try:
-            value = json.loads(one_shotted.read_text(encoding="utf-8-sig"))
-        except (OSError, UnicodeError, json.JSONDecodeError):
-            value = {}
-        strict_state = value if isinstance(value, dict) else {}
-        if state_status(strict_state) not in TERMINAL_STATES:
-            return one_shotted, strict_state, "one-shotted"
-
-    relay = root / RELAY_FILENAME
-    if relay.is_file():
-        note = read_relay(relay)
-        mode = "vision" if note.get("mode") == "vision" else "legacy"
-        if strict_state is None:
-            return relay, note, mode
-        predecessor = note.get("after_one_shotted")
-        if mode == "vision" and predecessor and predecessor == strict_state.get("run_id"):
-            return relay, note, mode
-    if strict_state is not None:
-        return one_shotted, strict_state, "one-shotted"
-    return None, {}, "none"
-
-
-def state_status(state: dict[str, Any]) -> str:
-    return str(state.get("status", "")).strip().upper()
-
-
-def vision_within_deadline(state: dict[str, str]) -> bool:
-    if "deadline_utc" not in state:
-        return True
-    try:
-        deadline = datetime.fromisoformat(state["deadline_utc"].replace("Z", "+00:00"))
-    except ValueError:
-        return False
-    return deadline.tzinfo is not None and datetime.now(timezone.utc) < deadline
+    return read_project_state(root)
 
 
 def compact(value: Any, limit: int = 320) -> str:

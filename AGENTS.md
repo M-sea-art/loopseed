@@ -13,7 +13,13 @@ If the user explicitly asks you to use LoopSeed, read [the core skill](skills/lo
 
 Read specialist references only when they answer a real question. Do not preload the entire repository, generate a prompt menu, simulate experts or create another orchestration layer by default.
 
-If continuing existing work, consult the [state contract](skills/loopseed/references/state-contract.md) first. Active strict state takes precedence; stopped, spent or invalid state is not authorization to restart. Inspect the actual project before acting. Use native Goal, subagents, browser, shell and hooks only when the host really exposes them. Without a persistent host, act in the available session and leave the existing compact handoff when appropriate. Without execution tools, provide advice and name the limitation; never fabricate a run.
+If continuing existing work, the optional read-only command below selects the exact project's state using the same rules as native hooks. From an installed skill, use its actual `scripts/loopseed_relay.py` path.
+
+```sh
+python skills/loopseed/scripts/loopseed_relay.py status --root "/path/to/project"
+```
+
+Its `resume_candidate` is not authorization or proof. Consult the [state contract](skills/loopseed/references/state-contract.md) for the applicable mode. Active strict state takes precedence; stopped, spent or invalid state is not authorization to restart. Inspect the actual project before acting. Use native Goal, subagents, browser, shell and hooks only when the host really exposes them. Without a persistent host, act in the available session and leave the existing compact handoff when appropriate. Without execution tools, provide advice and name the limitation; never fabricate a run.
 
 ## Install for the current project (only when authorized)
 

@@ -16,7 +16,7 @@ $loopseed Give players a reason to start another voyage after their first trip t
 
 ## Start here for agents
 
-[AGENTS.md](AGENTS.md) is the short host-neutral entry: identify intent, read the core skill, and load deeper methods only as needed. No native command or installation is required to read and apply the skill with explicit user authorization.
+[AGENTS.md](AGENTS.md) is the short host-neutral entry: identify intent, read the core skill, and load deeper methods only as needed. No native command or installation is required to read and apply the skill with explicit user authorization. A read-only state command in the entry also makes existing project recovery available without native hooks.
 
 ## Install or update with your agent
 

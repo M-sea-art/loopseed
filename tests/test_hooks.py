@@ -88,7 +88,70 @@ def run_hook(name: str, cwd: Path, **extra: object) -> dict[str, object] | None:
     return json.loads(result.stdout) if result.stdout.strip() else None
 
 
+def run_portable_status(root: Path) -> dict:
+    script = REPO_ROOT / "skills/loopseed/scripts/loopseed_relay.py"
+    result = subprocess.run([sys.executable, str(script), "status", "--root", str(root)],
+                            capture_output=True, text=True, check=True)
+    return json.loads(result.stdout)
+
+
 class HookTests(unittest.TestCase):
+    def test_portable_status_is_read_only_and_uses_exact_root(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_vision(root)
+            note = root / ".loopseed.md"
+            original = note.read_bytes()
+            nested = root / "src"
+            nested.mkdir()
+            result = run_portable_status(root)
+            self.assertEqual(result["mode"], "vision")
+            self.assertTrue(result["resume_candidate"])
+            self.assertFalse(result["execution_authorized"])
+            self.assertFalse(result["completion_verified"])
+            self.assertEqual(run_portable_status(nested)["status"], "NONE")
+            self.assertEqual(note.read_bytes(), original)
+            self.assertEqual(list(nested.iterdir()), [])
+
+    def test_portable_status_matches_hook_precedence_and_deadline(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_vision(root, after="RUN-old")
+            write_one_shotted(root, phase="REPAIR")
+            report = run_portable_status(root)
+            self.assertEqual((report["mode"], report["phase"]), ("one-shotted", "REPAIR"))
+            self.assertTrue(report["resume_candidate"])
+            write_one_shotted(root, "VERIFIED")
+            self.assertEqual(run_portable_status(root)["mode"], "vision")
+            write_vision(root, after="RUN-old", deadline="2001-01-01T00:00:00Z")
+            self.assertEqual(run_portable_status(root)["reason"], "invalid_or_expired_deadline")
+            self.assertIsNone(run_hook("session_start.py", root))
+            write_vision(root, after="RUN-old", status="ABORTED")
+            self.assertFalse(run_portable_status(root)["resume_candidate"])
+            strict = root / ".loopseed/one-shotted/state.json"
+            strict.write_text("{", encoding="utf-8")
+            report = run_portable_status(root)
+            self.assertEqual((report["mode"], report["status"]), ("one-shotted", "UNKNOWN"))
+            self.assertFalse(report["resume_candidate"])
+            self.assertIsNone(run_hook("session_start.py", root))
+
+    def test_linked_strict_state_never_wakes_vision(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            root = base / "project"
+            root.mkdir()
+            write_vision(root)
+            outside = base / "outside"
+            outside.mkdir()
+            try:
+                (root / ".loopseed").symlink_to(outside, target_is_directory=True)
+            except OSError:
+                self.skipTest("symlinks unavailable")
+            report = run_portable_status(root)
+            self.assertEqual((report["mode"], report["status"]), ("one-shotted", "UNKNOWN"))
+            self.assertFalse(report["resume_candidate"])
+            self.assertIsNone(run_hook("session_start.py", root))
+
     def test_manifest_commands_launch_from_an_installed_path_with_spaces(self) -> None:
         with tempfile.TemporaryDirectory(prefix="loopseed hook ") as tmp:
             installed = Path(tmp) / "installed plugin"

@@ -37,22 +37,30 @@ def fingerprint(root: Path) -> str:
     if not root.is_dir():
         raise SetupError(f"Not a skill directory: {root}")
     entries = []
-    for path in sorted(root.rglob("*"), key=lambda p: p.relative_to(root).as_posix()):
-        plain(path)
-        rel = path.relative_to(root)
-        if "__pycache__" in rel.parts:
-            tail = rel.parts[rel.parts.index("__pycache__") + 1:]
-            if (not tail and path.is_dir()) or (
-                len(tail) == 1 and path.is_file() and path.suffix == ".pyc"
-            ):
+
+    def visit(folder: Path) -> None:
+        for path in sorted(folder.iterdir(), key=lambda p: p.name):
+            # Inspect each directory before descending, including Windows junctions.
+            plain(path)
+            rel = path.relative_to(root).as_posix()
+            if path.name == "__pycache__":
+                if not path.is_dir():
+                    raise SetupError(f"Unexpected Python cache: {path}")
+                for child in path.iterdir():
+                    plain(child)
+                    if not child.is_file() or child.suffix != ".pyc":
+                        raise SetupError(f"Unexpected content in Python cache: {child}")
                 continue
-            raise SetupError(f"Unexpected content in Python cache: {path}")
-        if path.is_dir():
-            entries.append([rel.as_posix(), "directory"])
-        elif path.is_file():
-            entries.append([rel.as_posix(), hashlib.sha256(path.read_bytes()).hexdigest()])
-        else:
-            raise SetupError(f"Not an ordinary file or directory: {path}")
+            if path.is_dir():
+                entries.append([rel, "directory"])
+                visit(path)
+            elif path.is_file():
+                entries.append([rel, hashlib.sha256(path.read_bytes()).hexdigest()])
+            else:
+                raise SetupError(f"Not an ordinary file or directory: {path}")
+
+    visit(root)
+    entries.sort(key=lambda item: item[0])
     return hashlib.sha256(json.dumps(entries, ensure_ascii=True).encode()).hexdigest()
 
 
@@ -133,7 +141,8 @@ def apply_plan(src: Path, target: Path, hashes: dict[str, str], actions: list[di
         backups.mkdir()
         changed = [item["skill"] for item in actions if item["action"] != "current"]
         for name in changed:
-            shutil.copytree(src / name, candidates / name, ignore=shutil.ignore_patterns("__pycache__"))
+            shutil.copytree(src / name, candidates / name, symlinks=True,
+                            ignore=shutil.ignore_patterns("__pycache__"))
             if fingerprint(candidates / name) != hashes[name]:
                 raise SetupError(f"Source changed while preparing {name}. Retry from a stable checkout.")
         receipt = stage / RECEIPT
@@ -169,8 +178,8 @@ def apply_plan(src: Path, target: Path, hashes: dict[str, str], actions: list[di
 def setup(source: Path, project: Path, skills_dir: str, apply: bool = False) -> dict:
     src, project, target = layout(source, project, skills_dir)
     lock = target / LOCK
-    if present(lock):
-        raise SetupError(f"Setup lock exists: {lock}. Check for an active or interrupted setup before retrying.")
+    if present(lock) or any(target.glob(".loopseed-stage-*")):
+        raise SetupError(f"Setup recovery may be needed in {target}. Inspect the lock or staging directory before retrying.")
     hashes, actions = inspect(src, target)
     conflict = any(item["action"] == "conflict" for item in actions)
     status = "conflict" if conflict else "planned"

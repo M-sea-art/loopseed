@@ -105,6 +105,23 @@ class PortableSetupTests(unittest.TestCase):
             self.run_setup(True)
         self.assertFalse((self.target / "loopseed").exists())
 
+    def test_orphaned_stage_and_unexpected_cache_content_block_setup(self):
+        self.target.mkdir(parents=True)
+        stage = self.target / ".loopseed-stage-interrupted"
+        stage.mkdir()
+        with self.assertRaises(tool.SetupError):
+            self.run_setup(True)
+        self.assertTrue(stage.is_dir())
+        stage.rmdir()
+        self.run_setup(True)
+        cache = self.target / "loopseed" / "__pycache__"
+        cache.mkdir()
+        data = cache / "notes.txt"
+        data.write_text("local data", encoding="utf-8")
+        with self.assertRaises(tool.SetupError):
+            self.run_setup(True)
+        self.assertEqual(data.read_text(), "local data")
+
     def test_linked_destination_is_rejected(self):
         outside = self.root / "outside"
         outside.mkdir()
@@ -148,6 +165,14 @@ class PortableSetupTests(unittest.TestCase):
         for name in tool.SKILLS:
             self.assertEqual(tool.fingerprint(ROOT / "skills" / name),
                              tool.fingerprint(self.project / ".custom/skills" / name))
+        installed = self.project / ".custom/skills/loopseed"
+        self.assertEqual((installed / "LICENSE").read_bytes(), (ROOT / "LICENSE").read_bytes())
+        self.assertEqual((installed / "licenses/pstack-MIT.txt").read_bytes(),
+                         (ROOT / "licenses/pstack-MIT.txt").read_bytes())
+        report = json.loads(subprocess.check_output(
+            [sys.executable, str(installed / "scripts/loopseed_relay.py"),
+             "status", "--root", str(self.project)], text=True))
+        self.assertEqual(report["status"], "NONE")
 
 
 if __name__ == "__main__":
