@@ -17,6 +17,10 @@ Treat the prompt as evidence of intent, not a ceiling on what can be achieved. W
 
 Use whichever dimensions matter, or none; no fixed sequence, scorecard or report. Explore alternative routes and challenge limits with evidence, not unsupported feasibility claims.
 
+## Cognitive expansion (on demand)
+
+When an intent is vague or an important possibility is missing, use [Cognitive Primitives](../loopseed/references/cognitive-primitives.md): start with the actual situation, name the high-leverage concepts and their consequences, transfer useful ideas across disciplines without confusing analogy with evidence, and synthesize a concise, ambitious, testable direction. Reframe supplies deeper vocabulary research; Sharpen and Ambition Evolution supply ways to test the idea. Select the smallest useful set, not a second process or mandatory list. In advice, teach the operator; in authorized work, apply the insight without interrupting clear progress.
+
 ## Capability frontier (optional)
 
 Do not confuse a past estimate, a model's self-assessment or a failed attempt with a proven limit. When a more ambitious outcome could materially change the project, use [Ambition Evolution](../loopseed/references/ambition-evolution.md) to test the hardest useful version that can be checked, discover inherited constraints, and learn whether to expand, change direction or subtract. Recursive geometry explores the space of possibilities; frontier calibration tests how far we can responsibly go in it. Neither enlarges authorization.

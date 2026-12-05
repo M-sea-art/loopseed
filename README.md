@@ -83,6 +83,16 @@ An authorized vision already carries the ambition to challenge limits, simplify,
 
 [Ambition Evolution](skills/loopseed/references/ambition-evolution.md) helps an agent challenge inherited estimates, discover bottlenecks, and test larger or structurally different possibilities when useful. Expand only as far as meaningful verification and the actual allowance permit. Treat disposable experiments as learning, not permanent commitments; preserve reusable evidence of failures and revisit it when relevant conditions change. These are optional methods inside the same vision loop, not another command or acceptance protocol.
 
+## Cognitive Primitives — expand what is conceivable
+
+A developer should not need to know the right word before an agent can reveal the right possibility. LoopSeed can discover the concepts behind an ordinary request, explain why they matter, connect ideas across disciplines, and turn them into concise, ambitious directions that can be tested. The [method](skills/loopseed/references/cognitive-primitives.md) and [starter catalog](skills/loopseed/references/cognitive-primitives-catalog.md) live inside the installed core skill.
+
+```text
+$loopseed Help me discover what is possible beyond "make the combat feel better"; return one ambitious prompt, not implementation.
+```
+
+For example, hitstop, input buffering and anticipation expose different ways to improve combat; a real playtest can decide which matters. For a modular building system, composability, generative grammar and expressive range suggest a different goal: *With a small vocabulary of rooms, discover an order-of-magnitude increase in meaningful, playable layouts without increasing player effort.* That is a challenge to test, not a measured result. In an authorized vision the agent can use the concepts directly; advice alone does not authorize execution. No new skill or execution loop.
+
 ## Continuing in Codex
 
 A running Codex Goal can carry a vision across turns. On a surface with the Goal command, start it directly with `/goal $loopseed <vision>`. When a session needs a handoff, the agent keeps the vision, latest observed change and open question in the project's `.loopseed.md`. Reopening the project provides that context for a fresh look at the actual work. A stop request or exhausted allowance takes priority. [State and recovery](skills/loopseed/references/state-contract.md#vision)

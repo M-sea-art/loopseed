@@ -41,3 +41,9 @@ LoopSeed 的 Reframe 与 Sharpen 改编自 Lauren Tan (Poteto) 的 pstack 技能
 ## Intent Elevation / 升维
 
 The four-dimensional framing draws on Felix Rieseberg's [How to be more ambitious: A tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) and the owner's Intent Elevation v2 research notes dated 2026-11-04. LoopSeed integrates the ideas with pstack's methods and its existing authorization and evidence protocol. The integration is our synthesis, not an upstream implementation or endorsement.
+
+## Cognitive Primitives / 认知原语
+
+The owner's December 2026 discussion of Lauren Tan (Poteto)'s public-post ideas about learning new technical vocabulary and asking for unusually ambitious outcomes inspired this direction. The starter catalog and discovery method are LoopSeed's own synthesis, extending the already attributed pstack Reframe/Sharpen integration. Example challenges and cross-domain transfers are original proposals, not quotations, verified gains or upstream endorsement. The supplied screenshots were not independently authenticated or republished.
+
+认知原语方向受到项目所有者与 Poteto 关于学习专业词汇、提出大胆目标的公开帖文讨论启发。方法与种子库为 LoopSeed 的独立综合，不把示例目标当成已有成果，也不意味着上游背书。
