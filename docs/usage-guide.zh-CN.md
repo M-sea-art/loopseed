@@ -56,6 +56,18 @@ $loopseed 让玩家打完第一局，就想再开一局。
 
 [雄心进化方法及边界](../skills/loopseed/references/ambition-evolution.md) · [质量验证](../skills/loopseed/references/quality-methods.md)
 
+### 认知原语与想象力工程
+
+不知道专业词汇，也可以用普通语言描述问题。LoopSeed 从实际作品中识别认知盲区，按需发现专业概念、邻近学科和可验证的突破方向，而不是强制生成一张词汇表。可以明确请求：
+
+```text
+$loopseed 帮我发现这个项目目前最值得引入的认知原语，并用一句略带妄想、但可验证的提示词综合它们。只给建议。
+```
+
+例如“建筑自由组合”可以通过 Composability（可组合性）、Expressive Range（表达空间）和 Generative Grammar（生成式语法）变成“用更少的房间原语创造十倍有意义的门派形态，同时减少建造操作”。具体的十倍要先定义基线、有效形态与操作负担，再实验验证；不能用随机排列的数量冒充玩法深度。用户没有要求执行时只提供建议；已授权愿景可直接试验并让真实成果修正方向。不要用术语装饰已知答案，不自动扩大普通任务，不修改严格合同。
+
+[发现方法](../skills/loopseed/references/cognitive-primitives.md) · [双语种子库](../skills/loopseed/references/cognitive-primitives-catalog.md)
+
 ## 持续与恢复
 
 Codex 的原生 Goal 负责跨轮运行。支持 Goal 命令的宿主可以用 `/goal $loopseed <愿景>` 开始。跨会话时，在项目根目录的 `.loopseed.md` 保存愿景、实际观察、开放问题以及授权边界。重开项目后先看作品的现状，再决定从哪里继续。使用者叫停、额度耗尽或需要外部输入时，留下当前进度和原因。宿主关闭期间进度保存在项目里。[状态记录示例](../skills/loopseed/references/state-contract.md#vision)

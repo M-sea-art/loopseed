@@ -80,6 +80,16 @@ python tools/loopseed_setup.py --project "/path/to/project" --skills-dir .agents
 
 [Ambition Evolution · 雄心进化](skills/loopseed/references/ambition-evolution.md) 让模型在值得探索时挑战人类与自身的旧能力估计，寻找真正的瓶颈，用可检查的实验发现更大或结构不同的可能性。探索规模随验证能力和实际资源调整；实验不等于永久功能，失败可以沉淀为可重试的知识。仍然是原来的一个愿景循环，不增加指令、执行引擎或验收协议。
 
+## 认知原语：拓展何为可能
+
+开发者不必先知道专业词汇，才能发现更好的可能性。LoopSeed 从普通需求和真实项目中主动发现有价值的概念，解释其含义、连接不同学科的方法，并将它们综合为简洁、大胆、可以验证的目标。[认知原语方法](skills/loopseed/references/cognitive-primitives.md) · [种子库](skills/loopseed/references/cognitive-primitives-catalog.md) 随核心技能一起安装，而不是另一个命令或执行引擎。
+
+```text
+$loopseed 从“让武侠战斗更有手感”出发，发现我尚未想到的专业概念，综合成一句大胆的提示词，只给建议，不执行。
+```
+
+例如 Hitstop（命中停顿）、Input Buffering（输入缓冲）和 Anticipation（动作预备）分别揭示不同的手感问题。对于模块化门派建筑，可组合性、生成式语法和表达空间可以综合为：*用更少的房间原语探索十倍有意义、可玩的门派布局，同时不增加玩家操作负担。* 十倍是待验证的挑战，不是已实现的结果。已授权的愿景可直接应用这些概念；建议本身不授权执行，具体任务与严格验收边界保持不变。
+
 ## 在 Codex 里接着做
 
 运行中的 Codex Goal 可以承载跨轮工作。支持 Goal 命令时，可用 `/goal $loopseed <愿景>` 直接启动。需要跨会话时，模型在项目的 `.loopseed.md` 留下愿景、已经观察到的变化和仍值得探索的问题。下次打开时从实际作品接着判断。用户叫停或额度用尽时让出控制权。[状态和恢复约定](skills/loopseed/references/state-contract.md#vision)

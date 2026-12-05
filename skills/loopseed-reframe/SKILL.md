@@ -17,6 +17,8 @@ Open every link and confirm it uses the term that way. Cut any citation you can'
 
 ## LoopSeed integration
 
+Use the [Cognitive Primitives method](../loopseed/references/cognitive-primitives.md) and its [starter catalog](../loopseed/references/cognitive-primitives-catalog.md) as discovery aids, not as a closed dictionary. Search beyond them when the project warrants it. Distinguish a term's established meaning from a proposed transfer, and use only source links you have actually checked. A powerful term is one that changes a decision or a test, not merely a more impressive synonym.
+
 Follow [LoopSeed's authority and evidence rules](../loopseed/SKILL.md#authority-and-evidence). Standalone: return the vocabulary, analogies, overlooked considerations and rewritten description in the user's language; do not implement. Mark hypotheses, omit unverifiable sources, and give fewer terms rather than padding. During authorized work, use only the investigation that resolves the current question.
 
 Derived from [pstack](https://github.com/cursor/plugins/tree/main/pstack), by Lauren Tan. See [MIT notice](../loopseed/licenses/pstack-MIT.txt).

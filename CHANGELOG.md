@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Cognitive Primitives inside the existing core and Elevate/Reframe skills: discover missing expert concepts, transfer methods across disciplines, synthesize ambitious testable directions, and feed observations back into the same vision loop. Bundle a bilingual starter catalog and worked examples; keep advice-only, bounded and strict authority intact. No new runtime, command, state format or dependency.
+
 - Share exact-root, read-only project state selection between the existing relay CLI and native hooks; report invalid, expired and terminal state without authorizing execution. Reject linked state paths and preserve strict ownership.
 - Harden setup against orphaned staging directories and linked/cache content; bundle the existing MIT notices with the skill copy, and verify them and portable status from an installed tree.
 
