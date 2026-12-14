@@ -259,6 +259,9 @@ class HookTests(unittest.TestCase):
                 self.assertIn("When continuing that vision", message)
                 self.assertIn("intrinsic ambition", message)
                 self.assertIn("verifiable next action", message)
+                self.assertIn("Act directly when clear", message)
+                self.assertIn("explore materially different mechanisms", message)
+                self.assertIn("select with evidence", message)
                 self.assertIn("owner stop or exhausted budget", message)
             self.assertIsNone(run_hook("stop_continue.py", nested, session_id="bounded-task"))
 
@@ -280,6 +283,7 @@ class HookTests(unittest.TestCase):
             context = run_hook("session_start.py", root)["hookSpecificOutput"]["additionalContext"]
             self.assertIn("One-Shotted", context)
             self.assertNotIn("intrinsic ambition", context)
+            self.assertNotIn("explore materially different mechanisms", context)
             self.assertIn("REPAIR", run_hook("stop_continue.py", root)["reason"])
 
     def test_terminal_strict_run_does_not_wake_an_older_note(self) -> None:
