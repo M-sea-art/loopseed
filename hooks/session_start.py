@@ -29,7 +29,9 @@ def main() -> None:
             "When continuing that vision, read the latest observation and open question and inspect the "
             "current product. Apply LoopSeed's intrinsic ambition: independently challenge inherited limits, "
             "reassess the highest-leverage opportunity and choose a verifiable next action without waiting "
-            "for routine direction. Use the current user's instructions and remaining host Goal allowance. "
+            "for routine direction. Act directly when clear; when uncertain, explore materially different mechanisms, "
+            "select with evidence, and integrate or retire candidates within the existing vision. "
+            "Use the current user's instructions and remaining host Goal allowance. "
             "An owner stop or exhausted budget takes precedence."
         )
     else:

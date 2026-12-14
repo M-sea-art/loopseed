@@ -26,6 +26,34 @@ Distinguish a disposable experiment that buys knowledge from a maintained produc
 
 For an experiment likely to become a maintained feature, identify what evidence would justify keeping it and an appropriate review or expiry condition before interpreting results. Keep exploratory work isolated and reversible where practical. When evidence is unfavorable or the experiment no longer deserves investment, retire or archive it safely, preserving useful knowledge. Do not remove existing user work or established commitments without authority. A successful experiment is not automatic permission to ship; weigh integrated quality, maintenance, support, security and the owner's intent.
 
+## Adaptive exploration and selection
+
+An authorized vision delegates routine creative and engineering choices. Do not turn an uncertain implementation choice into a question for the owner. Start from the real product, the original intent and protected commitments. Identify a specific opportunity, a consequential uncertainty and the evidence that would change your choice. Then choose the smallest useful search shape:
+
+| Situation | Agent-owned response |
+| --- | --- |
+| Clear next improvement, low uncertainty | Implement directly, inspect and verify; skip discovery and fan-out. |
+| Several plausible mechanisms, uncertain value | Explore qualitatively different alternatives, including a simpler or subtractive route; run cheap discriminating probes before committing. |
+| Stagnation, repeated similar failures or an unseen quality dimension | Reframe the problem, discover relevant cognitive primitives or cross-domain methods, and test a materially different route. |
+| Independent experiments with sufficient observation capacity | Use confirmed native workers with isolated changes and explicit joins, or test serially if parallel support or integration capacity is missing. |
+| Evidence or authority exhausted | Narrow to a safe check or stop under the existing host/authority rules; never invent evidence or restart a terminal run. |
+
+Do not confuse divergence with volume. Vary the causal mechanism, not just names, polish or parameter values. For a game, different routes might create risk through spatial information, social obligations or resource scarcity; for an engineering system, they might avoid work, restructure ownership or change failure recovery. Select the relevant dimensions from the actual problem; do not force unrelated axes.
+
+**Quality-diversity as a search lens.** When a single score hides useful differences, define a few behavior or outcome descriptors from actual project needs, then compare candidates within genuinely distinct niches. Keep the best supported, affordable candidates or their learnings where they preserve different valuable mechanisms. This is an optional analogy to quality-diversity search, not a claim to implement MAP-Elites, a numerical ranking or a requirement to fill an archive. Apply common hard constraints first. Compare each candidate with its incumbent on equivalent evidence and cost where meaningful; preserve uncertainty rather than average incompatible qualities into a fake winner. A promising untested idea remains a hypothesis, not an elite.
+
+Choose the next experiment by expected user value, information gain, downside, reversibility and verification cost; use qualitative judgment unless actual comparable measures exist. State the strongest reason for a direction and the observation that would overturn it, briefly when useful. The agent makes the decision, runs the check, and returns to the actual work. Do not require a separate scorecard, a prescribed candidate count or routine user selection.
+
+### Select, integrate, learn
+
+Separate exploratory candidates from maintained commitments. Use isolated native worktrees or other host-supported safe isolation for concurrent writers, preserve a single integration owner, and cap work to available independent verification. Workers return inspectable outputs and limitations, not self-approved verdicts. If no independent worker is available, do the feasible work serially and disclose any missing independent evidence. Do not simulate a swarm. For locked One-Shotted work, the existing task graph, ownership, join rules, hard floors, bars and evidence bindings always govern.
+
+Use [quality methods](quality-methods.md) to reject regressions and compare actual outcomes. Promote an integrated winner only after the relevant checks; otherwise revert or preserve a compact learning pointer. A locally excellent experiment can lose when integrated. A rejected candidate with a different useful mechanism may be worth keeping as a reversible prototype or note, not a permanent feature. Re-evaluate the whole product after integration. If observations are inconclusive, choose a better test or retain the incumbent. A new observation may change the working direction, the quality judgment or the search method itself.
+
+When a successful technique or a repeated correction would reduce future friction, capture the reusable condition, action, outcome, limits and evidence pointer in existing project knowledge or an already authorized skill. Verify the generalized technique against a meaningful second case before making broader claims; label untested transfer. Do not automatically rewrite shared skills, harvest user data, alter policy, or install capabilities. Skill evolution needs the same scope and authority as any other maintained change. Keep only what improves future decisions; the vision note remains compact control context, not an experiment registry.
+
+This method is invoked by opportunity, uncertainty or stagnation, not as a mandatory phase. The next action may be direct repair, exploration, synthesis, pruning or verification. Return to the existing vision loop after the decision. Advice-only requests and explicit owner checkpoints remain advice/checkpoints; a bounded task and a locked contract do not expand because another opportunity was found.
+
 ## Remember what did not work
 
 A failed attempt can be valuable evidence, but not a permanent verdict. When a failure is worth revisiting, use the project's existing knowledge notes or an optional project-local IMPOSSIBLE.md. Capture the intended outcome, essential reproducible non-sensitive context/input, model/tool and relevant environment or version, observed attempt and failed check, known or suspected cause, and what changed condition would justify a retry. Prefer a brief record and evidence pointers; separate observations from hypotheses. Do not store credentials, private data, proprietary excerpts or private reasoning. Do not create a ledger just to satisfy this guidance.

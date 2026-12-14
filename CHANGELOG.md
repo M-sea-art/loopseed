@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Make routine creative selection agent-owned inside an authorized vision: adapt between direct execution, concept discovery, genuinely different experiments and native parallel exploration according to uncertainty, value, risk and verification capacity.
+- Connect Cognitive Primitives, Elevation, quality-diversity-inspired search, the existing Ratchet and evidence-backed reusable learning. Preserve a single integration owner, avoid routine selection menus and promote only integrated gains; no new engine, skill, state or dependency.
+- Carry adaptive selection into vision resume context and test that strict ownership remains isolated. Document equal-budget behavior probes separately from deterministic compatibility; no measured creativity or AX gain is claimed.
+
 - Add Cognitive Primitives inside the existing core and Elevate/Reframe skills: discover missing expert concepts, transfer methods across disciplines, synthesize ambitious testable directions, and feed observations back into the same vision loop. Bundle a bilingual starter catalog and worked examples; keep advice-only, bounded and strict authority intact. No new runtime, command, state format or dependency.
 
 - Share exact-root, read-only project state selection between the existing relay CLI and native hooks; report invalid, expired and terminal state without authorizing execution. Reject linked state paths and preserve strict ownership.

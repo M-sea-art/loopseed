@@ -148,6 +148,10 @@ Preserve, as practical:
 - protected invariants;
 - remaining biggest gap.
 
+## Comparing a diverse search
+
+When [adaptive exploration](ambition-evolution.md#adaptive-exploration-and-selection) yields different mechanisms, compare them against the same applicable hard constraints and inspect the quality dimensions each actually changes. Match initial conditions, representative inputs and evaluation budget where possible. Keep evidence for distinct benefits and tradeoffs rather than hiding them in one aggregate score. Use the existing Ratchet to protect accepted gains. An interesting candidate may be retained as learning without being promoted; the single integration owner decides the coherent next direction. If real user evidence is unavailable, label proxy or synthetic observations as such. None of these comparisons can replace a locked gate, independent verifier or finalizer.
+
 ## Evidence rules
 
 - Running without errors is not visual acceptance.

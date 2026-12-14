@@ -83,6 +83,10 @@ An authorized vision already carries the ambition to challenge limits, simplify,
 
 [Ambition Evolution](skills/loopseed/references/ambition-evolution.md) helps an agent challenge inherited estimates, discover bottlenecks, and test larger or structurally different possibilities when useful. Expand only as far as meaningful verification and the actual allowance permit. Treat disposable experiments as learning, not permanent commitments; preserve reusable evidence of failures and revisit it when relevant conditions change. These are optional methods inside the same vision loop, not another command or acceptance protocol.
 
+## Autonomous creative selection
+
+An authorized vision delegates routine decisions to the agent. When the next action is clear, it acts. When the direction is uncertain, it discovers materially different mechanisms, chooses the smallest useful experiments, compares real outcomes and integrates a winner or retires a failed route without waiting for a menu selection. [Adaptive exploration and selection](skills/loopseed/references/ambition-evolution.md#adaptive-exploration-and-selection) connects Cognitive Primitives, Elevation, native independent workers (when available), the existing quality Ratchet and learning from outcomes. It can preserve distinct valuable alternatives as knowledge without turning them into competing goals or maintained features. It does not install a swarm runtime, create new state, change permissions or bypass strict acceptance.
+
 ## Cognitive Primitives — expand what is conceivable
 
 A developer should not need to know the right word before an agent can reveal the right possibility. LoopSeed can discover the concepts behind an ordinary request, explain why they matter, connect ideas across disciplines, and turn them into concise, ambitious directions that can be tested. The [method](skills/loopseed/references/cognitive-primitives.md) and [starter catalog](skills/loopseed/references/cognitive-primitives-catalog.md) live inside the installed core skill.

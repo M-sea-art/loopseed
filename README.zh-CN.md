@@ -80,6 +80,10 @@ python tools/loopseed_setup.py --project "/path/to/project" --skills-dir .agents
 
 [Ambition Evolution · 雄心进化](skills/loopseed/references/ambition-evolution.md) 让模型在值得探索时挑战人类与自身的旧能力估计，寻找真正的瓶颈，用可检查的实验发现更大或结构不同的可能性。探索规模随验证能力和实际资源调整；实验不等于永久功能，失败可以沉淀为可重试的知识。仍然是原来的一个愿景循环，不增加指令、执行引擎或验收协议。
 
+## 自主创造与选择：不必等待人类逐轮决定
+
+已授权的愿景默认委托日常创意和技术路线判断。下一步明确时直接行动；方向不确定时，发现机制真正不同的候选，选择最小但能区分优劣的实验，比较真实结果，自主整合胜者或淘汰失败路线。[自适应探索与选择](skills/loopseed/references/ambition-evolution.md#adaptive-exploration-and-selection) 串联认知原语、升维、宿主实际支持的独立工作者、已有质量 Ratchet 和经验沉淀。保留不同机制的有用经验，而非制造多个竞争目标或一堆永久功能。不新增蜂群引擎、状态、权限，不绕过严格验收。
+
 ## 认知原语：拓展何为可能
 
 开发者不必先知道专业词汇，才能发现更好的可能性。LoopSeed 从普通需求和真实项目中主动发现有价值的概念，解释其含义、连接不同学科的方法，并将它们综合为简洁、大胆、可以验证的目标。[认知原语方法](skills/loopseed/references/cognitive-primitives.md) · [种子库](skills/loopseed/references/cognitive-primitives-catalog.md) 随核心技能一起安装，而不是另一个命令或执行引擎。
