@@ -1,7 +1,7 @@
 {
   "name": "loopseed",
   "version": "0.9.0",
-  "description": "Ambition-driven agent skills: discover possibilities, create, verify and evolve quality through real feedback.",
+  "description": "Turn creative and engineering goals into testable changes. Combine expert concepts, compare alternatives and learn from real outcomes.",
   "author": {
     "name": "M-sea-art",
     "url": "https://github.com/M-sea-art"
@@ -25,14 +25,15 @@
     "skill",
     "ambition-geometry",
     "creative-synthesis",
+    "cognitive-evolution",
     "agent-skills"
   ],
   "skills": "./skills/",
   "hooks": "./hooks/hooks.json",
   "interface": {
     "displayName": "LoopSeed",
-    "shortDescription": "Turn a vision into evidence-guided autonomous creation.",
-    "longDescription": "LoopSeed gives an authorized vision intrinsic ambition: discover better possibilities, challenge inherited limits, improve the work and the way of working, and evolve quality through real evidence without routine prompting. Methods stay on demand; bounded tasks stay lightweight and One-Shotted retains independently verified delivery. Continuing work respects host capabilities and user authorization.",
+    "shortDescription": "Explore a vision, test ideas and keep what works.",
+    "longDescription": "LoopSeed helps agents discover what to improve in a real project. Cognitive Evolution combines professional concepts to tell competing explanations apart and choose a useful experiment. Clear tasks stay small. Authorized visions continue within scope. One-Shotted retains independent verification.",
     "developerName": "M-sea-art",
     "category": "Productivity",
     "capabilities": [

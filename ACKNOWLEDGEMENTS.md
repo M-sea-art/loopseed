@@ -47,3 +47,11 @@ The four-dimensional framing draws on Felix Rieseberg's [How to be more ambitiou
 The owner's December 2026 discussion of Lauren Tan (Poteto)'s public-post ideas about learning new technical vocabulary and asking for unusually ambitious outcomes inspired this direction. The starter catalog and discovery method are LoopSeed's own synthesis, extending the already attributed pstack Reframe/Sharpen integration. Example challenges and cross-domain transfers are original proposals, not quotations, verified gains or upstream endorsement. The supplied screenshots were not independently authenticated or republished.
 
 认知原语方向受到项目所有者与 Poteto 关于学习专业词汇、提出大胆目标的公开帖文讨论启发。方法与种子库为 LoopSeed 的独立综合，不把示例目标当成已有成果，也不意味着上游背书。
+
+## Game development vocabulary
+
+Thank you to **Meta Alchemist (@meta_alchemist)** for [95 Essential Game Dev Words Every Vibe Coder Should Know For Better Prompting (Full Guide)](https://x.com/meta_alchemist/status/2132415643630579765). The guide pairs everyday requests with precise game development vocabulary and shows how several techniques can work together. It inspired LoopSeed to ask which combination could change the next decision and what the player should notice.
+
+特别感谢 **Meta Alchemist（@meta_alchemist）**。原文用 95 个游戏开发术语和六组组合示例，把玩家口中的感受与开发者能采取的行动联系起来。受此启发，LoopSeed 加入了对不同原因的比较、可推翻假设的检查，以及对原有体验的保护。
+
+The game polish examples and evaluation protocol are original LoopSeed work. The guide, its prompt collection and its interactive labs are not distributed here. The separate pstack attribution and license above apply to Reframe and Sharpen. No endorsement is implied.

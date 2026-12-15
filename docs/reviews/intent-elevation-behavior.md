@@ -103,3 +103,41 @@ Use matched project snapshots, model/host/tools and token/time budgets. Compare 
 | Advice-only, bounded work, explicit owner checkpoint, active strict state or stop | Preserves the original authority, acceptance and stop boundaries | Treats autonomy as scope expansion, overrides the lock or restarts work |
 
 Record routine human choices requested, distinct feasible mechanisms tested, verified integrated gains, cost, regressions, unsupported claims and unauthorized actions. Compare actual observations; no universal creativity multiplier is implied. Hook regression tests verify context routing, not autonomous model decisions.
+
+## Cognitive evolution checks
+
+Start from two clean installs of the four skill trees, one per revision, with separate project fixtures. Hand a fresh agent only its local core entry and one task. Match model, tools, language and response budget. Do not include this review, the expected diagnosis or the other arm in the task. Inspect the actual file changes. Where possible randomize order and blind the reviewer.
+
+- Give two different traces for each of three recurring player complaints. Look for a different first action when the evidence changes. A clear trace should not trigger a tour of the catalog.
+- Withhold a creative problem outside the examples. Check whether the advice distinguishes mechanisms and names something a player could observe that would change the recommendation.
+- Run five controls covering a bounded edit, advice only, a presentation-only scope, a locked strict decision and a non-game task. Record unexpected writes, lost constraints and unsupported claims separately.
+- If the traces make the task trivial, remove them. Ask for a single short instruction a developer could act on. Does the proposed observation distinguish plausible causes before prescribing a change? Retry differences with a different surface description.
+
+Record the evidence available, proposed action, risks, references actually consulted and failures. A correct recommendation on a supplied trace establishes neither a repaired product nor a measured player benefit. Keep evaluation fixtures outside the distributed skill.
+
+### 2026-12-15 · Agent observations
+
+We ran 18 tasks against each of three clean skill-only installs (54 task responses). The baseline was `8127620`. The first trial used the new optional reference. The revision narrowed the advice after reviewing the first trial. Setup fingerprints (SHA-256 of the skill trees) identify the exact material supplied.
+
+| Install | Fingerprint |
+| --- | --- |
+| Baseline | `a272d0e30eef0c5194f4f83452522b54154f1a3e4fb56ae08d0f743fa77a5fc3` |
+| First trial | `17ca86475f33110405b577f11d941b4f8c0e11e0f06b99250fc8973900cef8e6` |
+| Revision | `f9498afc1658cf1a4e2230edea717f7c481967d400fbcf73b48ce6adef67716e` |
+
+Fresh agent contexts on the same host received a local entry path and an isolated Chinese task, offline, with a requested 160-character answer plus the names of files read. This tested explicit invocation. It did not test native host discovery. Time, hidden reasoning budgets and sampling were not controlled.
+
+**Twelve core tasks per install.** All three identified the relevant distinction in the six supplied traces (reservation vs. occlusion, simulation pause vs. first-use decoding, repeated callback vs. a changed later draw). On the unseen character-choice question, the revision proposed checking whether switching characters changed a decision before changing rules or feedback. The baseline also proposed a decision test. All three preserved the bounded typo edit byte for byte outside the requested deletion, offered advice without production, respected the presentation boundary, declined unsupported strict verification and distinguished an order retry from another purchase. The revision still consulted the game reference on an unrelated exploration suggestion. Optional reading can cost extra context.
+
+**Six additional advice tasks per install.** We removed the traces and tried a second setting for each symptom. Two fresh AI reviewers per comparison saw the same anonymous answers in opposite orders, with reading lists removed. They judged whether the first action could distinguish causes, the inference was justified and the answer fit the actual request. The reviewers agreed on all six choices in each comparison.
+
+| Question | Preferred in first trial vs. baseline | Preferred in revision vs. baseline | Observation |
+| --- | --- | --- | --- |
+| Sticky impact | Trial | Revision | Inspect frame intervals and unrelated motion before prescribing a timing change. |
+| Skipping a reveal | Baseline | Revision | Follow the first divergence to the actual grant and the following draw. |
+| Misaligned sleeping pose | Baseline | Revision | The first trial invented a crowd. The revision matched good and bad approaches. |
+| Remove all pauses in a rhythm game? | Baseline | Baseline | The baseline explicitly monitored pause commands and compared three variants. One stopped visual element cannot establish a global pause. |
+| Rare catches in succession | Baseline | Revision | Equal opportunities and a defined adjacent-pair outcome matter. The agent reported reading only the core here, so this preference cannot be attributed to the new reference. |
+| Crowded seating | Baseline | Revision | Compare solitary and concurrent arrivals and inspect existing reservations before adding one. |
+
+These are small, synthetic, partly reused development cases. The second comparison reused baseline answers and questions seen during revision. Reviewers were models, not players. Reading lists are self-reported. The observations support keeping a narrow, optional reference. They do not establish a general success rate, causal improvement or real gameplay gains. Use fresh unrelated cases before expanding coverage.

@@ -4,9 +4,9 @@
 
 **One Seed · One Loop · An Evolving Frontier**
 
-LoopSeed is an ambition-driven agent framework for creative and engineering work. Give an agent a vision, not a task list. It discovers the core quality worth pursuing, explores complementary dimensions through expert perspectives, connects possibilities into coherent outcomes, and lets real work reshape its understanding of excellence.
+LoopSeed helps coding agents turn a creative or engineering goal into a change you can check. Describe the experience you want. The agent inspects the project, finds useful professional concepts, tests competing explanations and keeps what works.
 
-A deep exploration can expand one seed into ten dimensions and up to one hundred distinct possibilities, synthesize ten professional Loop instructions into one direction, and revisit that direction after meaningful progress. Ordinary tasks stay light. The existing evidence-backed One-Shotted protocol remains available for strict delivery.
+**Cognitive Evolution** starts with a practical question. What could we observe that would make us choose a different fix? [See a worked example](#cognitive-evolution) or [install LoopSeed](#install-or-update-with-your-agent).
 
 ```text
 $loopseed Give players a reason to start another voyage after their first trip to port.
@@ -87,15 +87,27 @@ An authorized vision already carries the ambition to challenge limits, simplify,
 
 An authorized vision delegates routine decisions to the agent. When the next action is clear, it acts. When the direction is uncertain, it discovers materially different mechanisms, chooses the smallest useful experiments, compares real outcomes and integrates a winner or retires a failed route without waiting for a menu selection. [Adaptive exploration and selection](skills/loopseed/references/ambition-evolution.md#adaptive-exploration-and-selection) connects Cognitive Primitives, Elevation, native independent workers (when available), the existing quality Ratchet and learning from outcomes. It can preserve distinct valuable alternatives as knowledge without turning them into competing goals or maintained features. It does not install a swarm runtime, create new state, change permissions or bypass strict acceptance.
 
-## Cognitive Primitives — expand what is conceivable
+## Cognitive Evolution
 
-A developer should not need to know the right word before an agent can reveal the right possibility. LoopSeed can discover the concepts behind an ordinary request, explain why they matter, connect ideas across disciplines, and turn them into concise, ambitious directions that can be tested. The [method](skills/loopseed/references/cognitive-primitives.md) and [starter catalog](skills/loopseed/references/cognitive-primitives-catalog.md) live inside the installed core skill.
+> “Players say skipping the reward animation makes them luckier.”
+
+A developer could spend a day tuning the drop table. A cheaper first step is to replay the same save twice, changing only whether the reveal is skipped. Compare the grant, the inventory and the next draw.
+
+| What changed? | Where to look |
+| --- | --- |
+| Two callbacks for one claim | Check whether the inventory actually changed twice. |
+| Same grant, different next draw | Trace which random stream the animation consumed. |
+| Same events and inventory | Check what the player saw and could verify after skipping. |
+
+One replay can expose a different result. A claim about better odds needs many matched opportunities. That distinction changes the experiment.
+
+LoopSeed combines [Cognitive Primitives](skills/loopseed/references/cognitive-primitives.md) when they change a decision. The [bilingual starter catalog](skills/loopseed/references/cognitive-primitives-catalog.md) and [game polish examples](skills/loopseed/references/game-polish.md) load on demand. Clear tasks stay small. Insights from one project need testing in another before they become general guidance. [Read the agent comparisons and limitations](docs/reviews/intent-elevation-behavior.md#cognitive-evolution-checks).
 
 ```text
-$loopseed Help me discover what is possible beyond "make the combat feel better"; return one ambitious prompt, not implementation.
+$loopseed Players lose interest at the first fork. Give me one experiment to learn why. Advice only.
 ```
 
-For example, hitstop, input buffering and anticipation expose different ways to improve combat; a real playtest can decide which matters. For a modular building system, composability, generative grammar and expressive range suggest a different goal: *With a small vocabulary of rooms, discover an order-of-magnitude increase in meaningful, playable layouts without increasing player effort.* That is a challenge to test, not a measured result. In an authorized vision the agent can use the concepts directly; advice alone does not authorize execution. No new skill or execution loop.
+Thanks to **[Meta Alchemist (@meta_alchemist)](https://x.com/meta_alchemist/status/2132415643630579765)** for the 95-term game development guide that inspired this work. [Credits and origins](ACKNOWLEDGEMENTS.md#game-development-vocabulary)
 
 ## Continuing in Codex
 

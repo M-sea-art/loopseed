@@ -18,6 +18,16 @@ Useful occasions: a vague aspiration ("make it feel alive"), unexplained frictio
 
 Use the user's language; keep the original technical term when it makes future search or collaboration easier. If research or project access is unavailable, say which observations are missing. A hypothesis is still useful if clearly labeled and paired with a discriminating test.
 
+## Cognitive evolution / 认知演化
+
+Start with the decision the user needs to make. When several causes fit the same symptom, choose **one observation that would change the next action** before prescribing a fix. Keep the original conditions. Change one thing at a time and follow the earliest divergence through to the outcome the user cares about. For ambiguous game feedback about placement, motion or rewards, use the relevant [game polish example](game-polish.md). Skip it for a known cause or an unrelated task.
+
+- **Separate alternatives.** Name two explanations that lead to different changes. Ask where their predictions first diverge. If the evidence already selects one, discard the other. If evidence is missing, give the smallest check and explain what each outcome would mean.
+- **Combine complements.** Keep a concept only if it changes the observation, intervention or protection against regression. Prefer project constraints over generic recipes. For a creative goal, ask which experience or choice should change and whether a difference already exists but is hard to perceive.
+- **Test transfer.** Try the insight on a different example where it might fail. For instance, a second receipt could indicate a duplicate write or just a repeated notification. Check the authoritative record before changing either. Preserve a counterexample and the conditions that changed your mind when useful. Promote a reusable lesson through review, never by silently editing the shared skill.
+
+In advice, give one usable instruction in the user's language. Spend a short answer on the most informative comparison. Omit unrelated branches. In authorized work, perform the useful check and let it change what you do. These are optional reasoning aids inside the [existing comparison and evidence rules](quality-methods.md), with no new task, score or reporting format.
+
 ## Worked examples (proposed directions, not executed results)
 
 ### Modular buildings / 门派建筑
