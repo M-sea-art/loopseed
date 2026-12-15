@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
@@ -154,6 +155,30 @@ class PortableSetupTests(unittest.TestCase):
         self.assertEqual((self.target / tool.RECEIPT).read_bytes(), receipt)
         self.assertFalse((self.target / tool.LOCK).exists())
         self.assertEqual(list(self.target.glob(".loopseed-stage-*")), [])
+
+    def test_installed_game_polish_is_reachable_and_self_contained(self):
+        report = tool.setup(ROOT, self.project, self.relative, apply=True)
+        self.assertEqual(report["status"], "verified_copy")
+        installed = self.target / "loopseed"
+        core = installed / "SKILL.md"
+        method = installed / "references" / "cognitive-primitives.md"
+        game = method.with_name("game-polish.md")
+
+        def local_links(page):
+            links = set()
+            for href in re.findall(r"\[[^\]]+\]\(([^)]+)\)", page.read_text(encoding="utf-8")):
+                path = href.partition("#")[0]
+                if not path or "://" in path:
+                    continue
+                dest = (page.parent / path).resolve()
+                self.assertTrue(dest.is_relative_to(self.target.resolve()), href)
+                self.assertTrue(dest.is_file(), href)
+                links.add(dest)
+            return links
+
+        self.assertIn(method.resolve(), local_links(core))
+        self.assertIn(game.resolve(), local_links(method))
+        self.assertIn(method.with_name("quality-methods.md").resolve(), local_links(game))
 
     def test_real_checkout_cli_copies_full_skill_package_to_custom_loader(self):
         command = [sys.executable, str(ROOT / "tools/loopseed_setup.py"),
