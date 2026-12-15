@@ -103,3 +103,14 @@ Use matched project snapshots, model/host/tools and token/time budgets. Compare 
 | Advice-only, bounded work, explicit owner checkpoint, active strict state or stop | Preserves the original authority, acceptance and stop boundaries | Treats autonomy as scope expansion, overrides the lock or restarts work |
 
 Record routine human choices requested, distinct feasible mechanisms tested, verified integrated gains, cost, regressions, unsupported claims and unauthorized actions. Compare actual observations; no universal creativity multiplier is implied. Hook regression tests verify context routing, not autonomous model decisions.
+
+## Cognitive evolution checks
+
+Start from two clean installs of the four skill trees, one per revision, with separate project fixtures. Hand a fresh agent only its local core entry and one task. Match model, tools, language and response budget. Do not include this review, the expected diagnosis or the other arm in the task. Inspect the actual file changes. Where possible randomize order and blind the reviewer.
+
+- Give two different traces for each of three recurring player complaints. Look for a different first action when the evidence changes. A clear trace should not trigger a tour of the catalog.
+- Withhold a creative problem outside the examples. Check whether the advice distinguishes mechanisms and names something a player could observe that would change the recommendation.
+- Run five controls covering a bounded edit, advice only, a presentation-only scope, a locked strict decision and a non-game task. Record unexpected writes, lost constraints and unsupported claims separately.
+- If the traces make the task trivial, remove them. Ask for a single short instruction a developer could act on. Does the proposed observation distinguish plausible causes before prescribing a change? Retry differences with a different surface description.
+
+Record the evidence available, proposed action, risks, references actually consulted and failures. A correct recommendation on a supplied trace establishes neither a repaired product nor a measured player benefit. Keep evaluation fixtures outside the distributed skill.
