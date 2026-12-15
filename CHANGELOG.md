@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add Cognitive Evolution to the existing Cognitive Primitives method. Compare competing causes, combine complementary concepts, test the smallest useful distinction and check transfer before recommending a general rule.
+- Bundle optional game polish examples for placement, impact timing and rewards. Add an installed-link check and publish the matched agent observations, including a case that still favored the baseline. Thanks to [Meta Alchemist](https://x.com/meta_alchemist/status/2132415643630579765) for the game development vocabulary guide.
+
 - Make routine creative selection agent-owned inside an authorized vision: adapt between direct execution, concept discovery, genuinely different experiments and native parallel exploration according to uncertainty, value, risk and verification capacity.
 - Connect Cognitive Primitives, Elevation, quality-diversity-inspired search, the existing Ratchet and evidence-backed reusable learning. Preserve a single integration owner, avoid routine selection menus and promote only integrated gains; no new engine, skill, state or dependency.
 - Carry adaptive selection into vision resume context and test that strict ownership remains isolated. Document equal-budget behavior probes separately from deterministic compatibility; no measured creativity or AX gain is claimed.

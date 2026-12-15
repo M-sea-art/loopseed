@@ -1,6 +1,6 @@
 ---
 loopseed_version: "0.9.0"
-last_updated: "2026-12-04"
+last_updated: "2026-12-15"
 update_policy: "required-on-every-version-upgrade"
 ---
 
@@ -67,6 +67,18 @@ $loopseed 帮我发现这个项目目前最值得引入的认知原语，并用�
 例如“建筑自由组合”可以通过 Composability（可组合性）、Expressive Range（表达空间）和 Generative Grammar（生成式语法）变成“用更少的房间原语创造十倍有意义的门派形态，同时减少建造操作”。具体的十倍要先定义基线、有效形态与操作负担，再实验验证；不能用随机排列的数量冒充玩法深度。用户没有要求执行时只提供建议；已授权愿景可直接试验并让真实成果修正方向。不要用术语装饰已知答案，不自动扩大普通任务，不修改严格合同。
 
 [发现方法](../skills/loopseed/references/cognitive-primitives.md) · [双语种子库](../skills/loopseed/references/cognitive-primitives-catalog.md)
+
+### 认知演化 · 从一句感受到一次有效的检查
+
+```text
+$loopseed 每次打中目标都觉得整个画面顿了一下。给我一句能转给开发的排查建议，先别动代码。
+```
+
+建议先看同一次命中前后的出帧间隔、模拟时钟和原本正在走动的路人。如果画面仍稳定刷新，模拟和路人却同时停住，就查暂停指令影响了谁。如果模拟照常推进，画面却隔了很久才刷新，就查这一帧的耗时。只有路人停步还不足以下结论。
+
+同样的思路也能用在软件里。顾客看到两条订单，先核对交易记录，再决定要查重复提交还是重复显示。明确要求只给建议时，回答到此为止。已授权实施时，保留复现条件，做最小改动，比较原有行为和目标体验。
+
+[游戏打磨实例](../skills/loopseed/references/game-polish.md) · [评测记录](reviews/intent-elevation-behavior.md#cognitive-evolution-checks) · [致谢](../ACKNOWLEDGEMENTS.md#game-development-vocabulary)
 
 ## 持续与恢复
 
