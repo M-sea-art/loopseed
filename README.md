@@ -8,7 +8,11 @@
 
 # LoopSeed
 
-Describe the experience you want. LoopSeed is a set of skills that guides a coding agent through inspecting the project, making a change and trying it out. You can also give it a specific bug, like a card that disappears on reload.
+**Give your agent a vision. Let each iteration reveal what’s worth building next.**
+
+LoopSeed gives coding agents the skills to pursue a long-term vision. Describe the experience you want to create without having to plan every step. Within the scope you authorize, the agent tries the product, finds where a change could matter most, and draws on expertise across disciplines to build and test a solution.
+
+**Each iteration can also change what the agent aims for.** The agent uses real results and feedback to question both your assumptions and its own. It keeps what works and can change course to pursue a possibility neither of you saw at the start.
 
 ```text
 $loopseed Make players want to play again after their first round.

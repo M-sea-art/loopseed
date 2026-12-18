@@ -1,7 +1,7 @@
 {
   "name": "loopseed",
   "version": "0.9.0",
-  "description": "Turn creative and engineering goals into testable changes. Combine expert concepts, compare alternatives and learn from real outcomes.",
+  "description": "Give a coding agent a vision. It discovers what to improve, builds and tests changes, and uses real feedback to decide what to pursue next.",
   "author": {
     "name": "M-sea-art",
     "url": "https://github.com/M-sea-art"
@@ -32,8 +32,8 @@
   "hooks": "./hooks/hooks.json",
   "interface": {
     "displayName": "LoopSeed",
-    "shortDescription": "Explore a vision, test ideas and keep what works.",
-    "longDescription": "LoopSeed helps agents discover what to improve in a real project. Cognitive Evolution combines professional concepts to tell competing explanations apart and choose a useful experiment. Clear tasks stay small. Authorized visions continue within scope. One-Shotted retains independent verification.",
+    "shortDescription": "Let each iteration reveal what’s worth building next.",
+    "longDescription": "LoopSeed helps a coding agent pursue a vision within the scope you authorize. It tries the product, draws on expertise across disciplines, and tests changes in the working project. Each result can challenge earlier assumptions and reveal a better direction. Bounded tasks end when checked. One-Shotted adds independent verification.",
     "developerName": "M-sea-art",
     "category": "Productivity",
     "capabilities": [
