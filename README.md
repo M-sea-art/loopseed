@@ -35,6 +35,8 @@ One run per version, with the same replay seed and first-dive inputs. The record
 
 ## Choosing an invocation
 
+Try `loopseed fix the double payout` or `这段太硬了，LoOpSeEd`. Use the name anywhere, in any case. A bare `loopseed` continues a clear authorized task. The agent chooses a method and checks the result. Advice stays advice. Quotes and mentions do not start work. If your host requires explicit selection, use `$loopseed` or its skill picker.
+
 | What you want | Example | When work ends |
 |---|---|---|
 | A continuing project vision | `$loopseed Make the first round worth playing again.` | The agent chooses subsequent improvements within the authorization. An owner stop, exhausted allowance or genuine external blocker ends the run. |
@@ -73,6 +75,8 @@ codex plugin marketplace list
 ```
 
 Then open the Codex plugin browser (`/plugins` where available), or the local marketplace in the ChatGPT desktop plugin directory, select **LoopSeed** and install. Review bundled hooks separately if the host offers them. Start a new session and confirm the skill is discoverable. For updates, use `codex plugin marketplace upgrade loopseed` and refresh/reinstall the installed plugin if necessary; verify the new content rather than assuming a refresh succeeded. This repository marketplace is not a public-directory listing.
+
+Windows hooks try Python 3 via `python`, `python3`, then `py -3`. If neither hook starts, check `Get-Command python,python3,py -All` in the host environment and verify a real interpreter runs. A Store alias alone is insufficient.
 
 ### Skill-only installation (other compatible agents)
 

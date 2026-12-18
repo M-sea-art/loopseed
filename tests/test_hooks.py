@@ -167,6 +167,63 @@ class HookTests(unittest.TestCase):
             self.assertFalse(report["resume_candidate"])
             self.assertIsNone(run_hook("session_start.py", root))
 
+    @unittest.skipUnless(shutil.which("pwsh") or os.name == "nt", "requires PowerShell")
+    def test_windows_launcher_fallbacks(self) -> None:
+        shell = shutil.which("pwsh") or "powershell.exe"
+        with tempfile.TemporaryDirectory(prefix="LoopSeed 测试 ") as tmp:
+            root = Path(tmp)
+            hooks = root / "hooks"
+            shutil.copytree(HOOKS, hooks)
+            shutil.copytree(REPO_ROOT / "skills", root / "skills")
+            manifest = json.loads((hooks / "hooks.json").read_text(encoding="utf-8"))
+            project = root / "game"
+            project.mkdir()
+            write_vision(project)
+            bin_dir = root / "bin"
+            bin_dir.mkdir()
+
+            def launch(event, path):
+                command = manifest["hooks"][event][0]["hooks"][0]["commandWindows"]
+                return subprocess.run(
+                    [shell, "-NoProfile", "-NonInteractive", "-Command", command],
+                    cwd=project, env={**os.environ, "PLUGIN_ROOT": tmp, "PATH": str(path)},
+                    capture_output=True, input=json.dumps({"cwd": str(project), "source": "startup"}),
+                    text=True, timeout=15,
+                )
+
+            missing = launch("SessionStart", bin_dir)
+            self.assertNotEqual(missing.returncode, 0)
+            self.assertIn("LoopSeed:", missing.stderr)
+            self.assertEqual(missing.stdout, "")
+            if os.name == "nt":
+                # Use the real installation directory, without the system launcher.
+                path = Path(sys.executable).parent
+            else:
+                path = bin_dir
+                (path / "python.exe").symlink_to(sys.executable)
+            start = launch("SessionStart", path)
+            self.assertEqual(start.returncode, 0, start.stderr)
+            self.assertIn(".loopseed.md", json.loads(start.stdout)["hookSpecificOutput"]["additionalContext"])
+            write_one_shotted(project, phase="REPAIR")
+            stop = launch("Stop", path)
+            self.assertEqual(stop.returncode, 0, stop.stderr)
+            self.assertIn("REPAIR", json.loads(stop.stdout)["reason"])
+            if os.name != "nt":
+                # Exercise Windows command selection with executable stand-ins on PowerShell Core.
+                (path / "python.exe").unlink()
+                broken = path / "python.exe"
+                broken.write_text("#!/bin/sh\necho noise\nexit 1\n")
+                broken.chmod(0o755)
+                (path / "python3.exe").symlink_to(sys.executable)
+                self.assertIn("REPAIR", json.loads(launch("Stop", path).stdout)["reason"])
+                (path / "python3.exe").unlink()
+                py = path / "py.exe"
+                py.write_text(f'#!/bin/sh\n[ "$1" = "-3" ] || exit 2\nshift\nexec "{sys.executable}" "$@"\n')
+                py.chmod(0o755)
+                self.assertIn("REPAIR", json.loads(launch("Stop", path).stdout)["reason"])
+                (hooks / "stop_continue.py").write_text("raise SystemExit(17)")
+                self.assertEqual(launch("Stop", path).returncode, 17)
+
     def test_manifest_commands_launch_from_an_installed_path_with_spaces(self) -> None:
         with tempfile.TemporaryDirectory(prefix="loopseed hook ") as tmp:
             installed = Path(tmp) / "installed plugin"

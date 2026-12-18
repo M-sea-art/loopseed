@@ -4,7 +4,7 @@ This is the shortest entry for an agent using or maintaining LoopSeed. Reading t
 
 ## Use LoopSeed
 
-If the user explicitly asks you to use LoopSeed, read [the core skill](skills/loopseed/SKILL.md). A native skill invocation is convenient, not a requirement: "Use LoopSeed to make this experience worth returning to" is an ordinary explicit vision. Resolve the actual target project and the user's authorization; the LoopSeed source checkout is not necessarily the target.
+When the user calls LoopSeed anywhere in a request (case-insensitive, optional `$` or `@`, including adjacent Chinese text), read [the core skill](skills/loopseed/SKILL.md). A bare name can continue a clear authorized task. Infer the professional method from context and act within scope. Mentions, quoted examples and opt-outs do not activate it. The target project may differ from this checkout.
 
 - Advice: return advice, not production.
 - Bounded change: implement and verify the requested result, then stop.

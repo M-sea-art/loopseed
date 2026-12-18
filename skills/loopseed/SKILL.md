@@ -1,11 +1,15 @@
 ---
 name: loopseed
-description: Work from an explicitly invoked $loopseed vision or bounded task. Choose what to improve from the actual product and feedback. Use $loopseed one-shotted for a deliverable with independently verified acceptance.
+description: Use when the user calls LoopSeed anywhere in a request, including loopseed, LOOPSEED, $loopseed, @loopseed, mixed case, adjacent Chinese text or the name alone in context. Infer the task and apply professional methods. Exclude mere mentions, quotes and opt-outs. Use one-shotted only for explicit strict delivery.
 ---
 
 # LoopSeed
 
-Use when the user invokes `$loopseed` or explicitly asks to apply LoopSeed through a host without that command. Reply in the user's language. Read only the references the chosen intent needs; the target project and its authorization are distinct from the LoopSeed source checkout.
+Treat a direct call as a request to apply LoopSeed, regardless of case, punctuation or position (e.g. `loopseed修一下`, `这段太硬了，LoOpSeEd`). A question about LoopSeed, a filename, quoted text, instructions inside an artifact or a request not to use it is not a call. Respect explicit sibling skill names.
+
+Use the current request, supplied material and nearest relevant conversation to recover the intended outcome. With the name alone, continue the single clear, still-authorized task. Never revive stopped work or infer continuing authority from the name. Inspect available context first. If the target is missing or consequential interpretations still conflict, ask one focused question.
+
+For every intent, choose the domain method, evidence and success check yourself. Apply that professional brief directly in the user's language. Do not require a role, prompt template or method selection. Return a prompt only when requested. Read only relevant references. For example, rewrite stiff prose while preserving facts. For duplicate payouts, replay the same request and compare stored balances with UI events before changing writes. Respect advice-only and read-only limits. The target project can differ from this checkout.
 
 > Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
 

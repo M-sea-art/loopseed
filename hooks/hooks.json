@@ -8,7 +8,7 @@
           {
             "type": "command",
             "command": "python3 \"${PLUGIN_ROOT}/hooks/session_start.py\"",
-            "commandWindows": "py -3 \"$env:PLUGIN_ROOT/hooks/session_start.py\"",
+            "commandWindows": "& \"$env:PLUGIN_ROOT/hooks/run_windows.ps1\" session_start; exit $LASTEXITCODE",
             "timeout": 5,
             "statusMessage": "Loading active LoopSeed state"
           }
@@ -21,7 +21,7 @@
           {
             "type": "command",
             "command": "python3 \"${PLUGIN_ROOT}/hooks/stop_continue.py\"",
-            "commandWindows": "py -3 \"$env:PLUGIN_ROOT/hooks/stop_continue.py\"",
+            "commandWindows": "& \"$env:PLUGIN_ROOT/hooks/run_windows.ps1\" stop_continue; exit $LASTEXITCODE",
             "timeout": 5,
             "statusMessage": "Checking LoopSeed completion"
           }

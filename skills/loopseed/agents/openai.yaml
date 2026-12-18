@@ -3,4 +3,4 @@ interface:
   short_description: "Discover, create and evolve quality from a project vision"
   default_prompt: "$loopseed 让玩家打完第一局，就想再开一局。"
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

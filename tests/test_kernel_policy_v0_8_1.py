@@ -38,7 +38,13 @@ class RuntimeObservationKernelTests(unittest.TestCase):
                 self.assertEqual(command, "$loopseed")
                 self.assertNotEqual(first_word, "one-shotted")
         self.assertTrue(any(p.startswith("$loopseed one-shotted ") for p in interface["defaultPrompt"]))
-        self.assertIn("allow_implicit_invocation: false", agent)
+
+    def test_core_discovery_describes_natural_calls_and_exclusions(self) -> None:
+        agent = self.read("skills/loopseed/agents/openai.yaml")
+        self.assertIn("allow_implicit_invocation: true", agent)
+        description = self.read("skills/loopseed/SKILL.md").split("---", 2)[1]
+        for cue in ("LOOPSEED", "mixed case", "adjacent Chinese", "name alone", "opt-outs"):
+            self.assertIn(cue, description)
 
     def test_marketplace_points_to_the_existing_plugin_and_skills(self) -> None:
         manifest = json.loads(self.read(".codex-plugin/plugin.json"))
