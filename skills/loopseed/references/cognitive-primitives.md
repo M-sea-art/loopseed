@@ -18,6 +18,16 @@ Useful occasions: a vague aspiration ("make it feel alive"), unexplained frictio
 
 Use the user's language; keep the original technical term when it makes future search or collaboration easier. If research or project access is unavailable, say which observations are missing. A hypothesis is still useful if clearly labeled and paired with a discriminating test.
 
+## Find the first useful distinction / 按问题选方法
+
+Choose the row whose observation would change the work. Follow a neighboring link only if the first check leaves a specific question open. Skip the table when the next action is clear.
+
+| Symptom / 现象 | Where to start | What changes the decision |
+|---|---|---|
+| Every route plays alike / 路线雷同 | [Expressive range](cognitive-primitives-catalog.md#generative-systems-and-cross-domain--生成系统与跨学科) | Replay both routes with the same build. If one tactic wins everywhere, vary the cost of that tactic. If different tactics already win, check whether the player can tell before committing. |
+| Players ignore an action / 操作被忽略 | [Information scent](cognitive-primitives-catalog.md#interaction-and-product--交互与产品) | Observe the first attempt, then ask what the control promised. An unseen control calls for a placement test. A seen but misunderstood control calls for a wording or preview test. |
+| Retry pays twice / 重试后重复发奖 | [Idempotency](cognitive-primitives-catalog.md#engineering-concurrency-and-logic--工程并发与逻辑) | Replay one logical operation with its original key. Compare durable balance changes and UI events. If only the display repeats, leave the write path alone. Check a genuinely new operation still pays. |
+
 ## Cognitive evolution / 认知演化
 
 Start with the decision the user needs to make. When several causes fit the same symptom, choose **one observation that would change the next action** before prescribing a fix. Keep the original conditions. Change one thing at a time and follow the earliest divergence through to the outcome the user cares about. For ambiguous game feedback about placement, motion or rewards, use the relevant [game polish example](game-polish.md). Skip it for a known cause or an unrelated task.

@@ -1,22 +1,43 @@
+<div align="center">
+
+<img src="assets/loopseed.svg" width="100%" alt="LoopSeed" />
+
+**[English](README.md)　·　简体中文　·　[实机对照](#同一句话两种返航)　·　[怎么用](#三种委托)　·　[安装](#让-agent-安装或更新)　·　[使用指南](docs/usage-guide.zh-CN.md)**
+
+</div>
+
 # LoopSeed
 
-[English](README.md)
-
-**一个种子，一个循环，一个不断演化的可能性边界。**
-
-LoopSeed 帮助编程智能体把创意和工程目标落到作品里。你用日常语言说出希望获得的体验，智能体查看项目、寻找合适的专业概念、比较不同解释，再用真实结果决定保留哪些改动。
-
-**认知演化**从一个问题开始。看到什么证据，我们会换一种做法？[看一个例子](#认知演化) · [安装或更新](#让-agent-安装或更新)
+LoopSeed 是一套给编程智能体用的技能。你可以描述想要的体验，也可以指出一个具体问题，比如读档后少了一张牌。智能体会查看项目，动手修改，再用实际操作验证结果。
 
 ```text
 $loopseed 让玩家打完第一局，就想再开一局。
 ```
 
-> 在授权范围内，把这个作品当作你负责的项目，主动发现并实现最值得追求的体验，让作品的实际表现和使用者的反馈帮助你重新审视任何既有判断，包括我和你自己的判断，并决定下一步往哪里走。
+## 同一句话，两种返航
 
-## Agent 从这里开始
+两次独立的 Codex 会话从同一份潜水游戏出发，都收到了上面这句话。原版里，玩家把收获带回港口，下一趟出海却没什么变化。
 
-[AGENTS.md](AGENTS.md) 是跨宿主的精简入口：识别意图，读取核心技能，再按真实需要加载深层方法。用户明确要求使用 LoopSeed 时，不必先拥有原生命令或安装技能才能理解和应用核心方法。入口还提供复用原有状态判定的只读恢复命令，不依赖宿主 Hooks。
+| 玩家看到什么 | LoopSeed v0.8.1 | LoopSeed v0.9.0 |
+|---|---|---|
+| 捞到四块玻璃 | 回港后能看到港灯进度和最高分 | 返航按钮直接写出「返航点亮琥珀灯」 |
+| 准备再出海 | 看到下一潮的收获和危险预报，沿既定航线出发 | 自己选。白沙湾首潜安全，青螺礁可捞 5–8 块，首潜有四分之一的概率遇上暗流 |
+
+![浏览器实录，两版游戏从出海、返航到再次选路](docs/reviews/v0.9.0-playtest/first-voyages.gif)
+
+[下载原版和两个可玩版本（ZIP）](docs/reviews/v0.9.0-playtest/playable-builds.zip) · [查看测试方法与限制](docs/reviews/v0.9.0-playtest/README.md)
+
+每版各跑了一次，录像用相同随机种子和首潜操作。录像能看出玩家多了一次选择。玩家会不会更愿意再来一局，还要请真人试玩。
+
+## 三种委托
+
+| 你的意图 | 调用示例 | 什么时候交付 |
+|---|---|---|
+| 给项目一个长期愿景 | `$loopseed 让玩家打完第一局，就想再开一局。` | 模型在授权内继续寻找值得做的事。用户叫停、额度耗尽或出现确切外部阻塞时，保存进度并说明原因。 |
+| 完成一个具体任务 | `$loopseed 修好读档后丢失手牌。` | 实际存档、读档，确认恢复手牌后交付。 |
+| 正式验收成品 | `$loopseed one-shotted 交付可玩的切片，并独立验收存档、读档和重开。` | 对绑定版本的硬门槛和质量标杆完成独立验证，由严格模式生成验收记录。 |
+
+`$loopseed` 也能只提供建议，例如：根据项目全局自拟十条专业指令供我选择，再综合为一条雄心指令。选择或综合本身不授权执行。
 
 ## 让 Agent 安装或更新
 
@@ -31,6 +52,9 @@ $loopseed 让玩家打完第一局，就想再开一局。
 验证 loopseed、loopseed-elevate、loopseed-reframe、loopseed-sharpen 可被发现，
 报告实际安装的源提交、路径及不支持的能力。安装本身不等于执行授权。
 ```
+
+<details>
+<summary>手动安装、更新与兼容性</summary>
 
 ### Codex 插件（支持本地 marketplace 的版本）
 
@@ -58,31 +82,19 @@ python tools/loopseed_setup.py --project "/path/to/project" --skills-dir .agents
 
 仅安装技能不会自动安装插件 Hooks；原生 Goal、子智能体、工具及终端能力取决于宿主。严格交付需使用随附 Python CLI，将文档中的 `<PLUGIN_ROOT>` 替换为实际源码或插件根目录；Git 和 Python 3.11 是已测试的前置条件。[技能安装目录参考](https://developers.openai.com/api/reference/cli) · [Codex marketplace 官方说明](https://developers.openai.com/plugins/build/plugins)
 
-## 三种委托
+</details>
 
-| 你的意图 | 调用示例 | 什么时候交付 |
-|---|---|---|
-| 给项目一个长期愿景 | `$loopseed 让玩家打完第一局，就想再开一局。` | 模型在授权内继续寻找值得做的事。用户叫停、额度耗尽或出现确切外部阻塞时，保存进度并说明原因。 |
-| 完成一个具体任务 | `$loopseed 修好读档后丢失手牌。` | 实际存档、读档，确认恢复手牌后交付。 |
-| 正式验收成品 | `$loopseed one-shotted 交付可玩的切片，并独立验收存档、读档和重开。` | 对绑定版本的硬门槛和质量标杆完成独立验证，由严格模式生成验收记录。 |
+## Agent 从这里开始
 
-## 一个入口，按需调用专业能力
+[AGENTS.md](AGENTS.md) 是跨宿主的精简入口：识别意图，读取核心技能，再按真实需要加载深层方法。用户明确要求使用 LoopSeed 时，不必先拥有原生命令或安装技能才能理解和应用核心方法。入口还提供复用原有状态判定的只读恢复命令，不依赖宿主 Hooks。
 
-`$loopseed` 也能只提供建议，例如：根据项目全局自拟十条专业指令供我选择，再综合为一条雄心指令。选择或综合本身不授权执行。
+## 从问题找方法
 
-核心技能识别意图并在授权内行动；[Elevate 升维](skills/loopseed-elevate/SKILL.md) 按需融合 [Reframe](skills/loopseed-reframe/SKILL.md)、[Sharpen](skills/loopseed-sharpen/SKILL.md) 与创意发散，发现更值得追求的方向。原有独立调用（`$loopseed-elevate`、`$loopseed-reframe`、`$loopseed-sharpen`）仍然只提供建议，不新增执行引擎。[来源与致谢](ACKNOWLEDGEMENTS.md#pstack)
-
-深度创作时，可输入 `$loopseed 运用递归雄心几何，持续追求<愿景>。` [递归雄心几何](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) 以核心品质为中心，发现互补维度并借助不同专家角度探索，将点状创意连接成路径、跨维关系与整体成果，综合为一条方向，在实质性进展后重审可能性，同时用真实证据校准模型对卓越的理解。完整十乘十探索按需启用，不产生第二套执行循环。
-
-## 内生雄心：默认生长，不必反复提示
-
-一个已授权的愿景，天然包含挑战旧上限、化繁为简、主动反证、重审方案和提高品质标准的雄心。不必再逐轮输入“100倍”“无限时间”“顶级品质”。模型自主寻找最有价值、能够验证的机会，并在创造中改善自身的工作方式。雄心默认存在，方法按需选择；具体任务保持边界。这是探索方向，而非数值提升、全宿主兼容或无授权后台运行的保证。
-
-[Ambition Evolution · 雄心进化](skills/loopseed/references/ambition-evolution.md) 让模型在值得探索时挑战人类与自身的旧能力估计，寻找真正的瓶颈，用可检查的实验发现更大或结构不同的可能性。探索规模随验证能力和实际资源调整；实验不等于永久功能，失败可以沉淀为可重试的知识。仍然是原来的一个愿景循环，不增加指令、执行引擎或验收协议。
-
-## 自主创造与选择：不必等待人类逐轮决定
-
-已授权的愿景默认委托日常创意和技术路线判断。下一步明确时直接行动；方向不确定时，发现机制真正不同的候选，选择最小但能区分优劣的实验，比较真实结果，自主整合胜者或淘汰失败路线。[自适应探索与选择](skills/loopseed/references/ambition-evolution.md#adaptive-exploration-and-selection) 串联认知原语、升维、宿主实际支持的独立工作者、已有质量 Ratchet 和经验沉淀。保留不同机制的有用经验，而非制造多个竞争目标或一堆永久功能。不新增蜂群引擎、状态、权限，不绕过严格验收。
+| 你遇到的问题 | 先查什么 |
+|---|---|
+| “岔路很多，走起来却一样。” | [生成系统](skills/loopseed/references/cognitive-primitives-catalog.md#generative-systems-and-cross-domain--生成系统与跨学科) · 固定队伍和地图，比较两条路上最划算的打法。 |
+| “玩家找不到返航按钮。” | [交互设计](skills/loopseed/references/cognitive-primitives-catalog.md#interaction-and-product--交互与产品) · 先看玩家有没有发现按钮，再问他以为按下去会发生什么。 |
+| “重试一次，奖励发了两遍。” | [工程与并发](skills/loopseed/references/cognitive-primitives-catalog.md#engineering-concurrency-and-logic--工程并发与逻辑) · 用同一个请求编号查入账记录，区分重复写入和重复提示。 |
 
 ## 认知演化
 
@@ -114,6 +126,42 @@ $loopseed 新玩家到了第一个岔路口就不想再走了。请给我一个�
 
 实际问题需要时，模型可以选择参考标杆、独立评审或盲测。显式选择 One-Shotted 后，按完整协议检查运行中的成品、绑定代码与产物，并独立验证。已有严格任务按原协议恢复。[质量方法](skills/loopseed/references/quality-methods.md) · [中文使用指南](docs/usage-guide.zh-CN.md) · [One-Shotted 协议](skills/loopseed/references/one-shotted-mode.md)
 
+<details>
+<summary>深入了解愿景、升维与自主探索</summary>
+
+> 在授权范围内，把这个作品当作你负责的项目，主动发现并实现最值得追求的体验，让作品的实际表现和使用者的反馈帮助你重新审视任何既有判断，包括我和你自己的判断，并决定下一步往哪里走。
+
+## 一个入口，按需调用专业能力
+
+核心技能识别意图并在授权内行动；[Elevate 升维](skills/loopseed-elevate/SKILL.md) 按需融合 [Reframe](skills/loopseed-reframe/SKILL.md)、[Sharpen](skills/loopseed-sharpen/SKILL.md) 与创意发散，发现更值得追求的方向。原有独立调用（`$loopseed-elevate`、`$loopseed-reframe`、`$loopseed-sharpen`）仍然只提供建议，不新增执行引擎。[来源与致谢](ACKNOWLEDGEMENTS.md#pstack)
+
+深度创作时，可输入 `$loopseed 运用递归雄心几何，持续追求<愿景>。` [递归雄心几何](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) 以核心品质为中心，发现互补维度并借助不同专家角度探索，将点状创意连接成路径、跨维关系与整体成果，综合为一条方向，在实质性进展后重审可能性，同时用真实证据校准模型对卓越的理解。完整十乘十探索按需启用，不产生第二套执行循环。
+
+## 内生雄心：默认生长，不必反复提示
+
+一个已授权的愿景，天然包含挑战旧上限、化繁为简、主动反证、重审方案和提高品质标准的雄心。不必再逐轮输入“100倍”“无限时间”“顶级品质”。模型自主寻找最有价值、能够验证的机会，并在创造中改善自身的工作方式。雄心默认存在，方法按需选择；具体任务保持边界。这是探索方向，而非数值提升、全宿主兼容或无授权后台运行的保证。
+
+[Ambition Evolution · 雄心进化](skills/loopseed/references/ambition-evolution.md) 让模型在值得探索时挑战人类与自身的旧能力估计，寻找真正的瓶颈，用可检查的实验发现更大或结构不同的可能性。探索规模随验证能力和实际资源调整；实验不等于永久功能，失败可以沉淀为可重试的知识。仍然是原来的一个愿景循环，不增加指令、执行引擎或验收协议。
+
+## 自主创造与选择：不必等待人类逐轮决定
+
+已授权的愿景默认委托日常创意和技术路线判断。下一步明确时直接行动；方向不确定时，发现机制真正不同的候选，选择最小但能区分优劣的实验，比较真实结果，自主整合胜者或淘汰失败路线。[自适应探索与选择](skills/loopseed/references/ambition-evolution.md#adaptive-exploration-and-selection) 串联认知原语、升维、宿主实际支持的独立工作者、已有质量 Ratchet 和经验沉淀。保留不同机制的有用经验，而非制造多个竞争目标或一堆永久功能。不新增蜂群引擎、状态、权限，不绕过严格验收。
+
+</details>
+
+## 更详细说明
+
+- [同一愿景的试玩对照与可玩版本](docs/reviews/v0.9.0-playtest/README.md)
+- [生产使用技巧](docs/usage-guide.zh-CN.md)
+- [One-Shotted 模式](skills/loopseed/references/one-shotted-mode.md)
+- [锁定后的自治规则](skills/loopseed/references/autonomy-after-lock.md)
+- [状态合同](skills/loopseed/references/state-contract.md)
+- [Runtime Ladder](skills/loopseed/references/runtime-ladder.md)
+- [致谢](ACKNOWLEDGEMENTS.md)
+
+<details>
+<summary>维护者验证命令</summary>
+
 ## 本地验证
 
 ```bash
@@ -125,15 +173,7 @@ python -m compileall -q hooks skills/loopseed/scripts tests tools
 python -m unittest discover -s tests -v
 ```
 
-## 更详细说明
-
-- [同一愿景的试玩对照与可玩版本](docs/reviews/v0.9.0-playtest/README.md)
-- [生产使用技巧](docs/usage-guide.zh-CN.md)
-- [One-Shotted 模式](skills/loopseed/references/one-shotted-mode.md)
-- [锁定后的自治规则](skills/loopseed/references/autonomy-after-lock.md)
-- [状态合同](skills/loopseed/references/state-contract.md)
-- [Runtime Ladder](skills/loopseed/references/runtime-ladder.md)
-- [致谢](ACKNOWLEDGEMENTS.md)
+</details>
 
 ## License
 

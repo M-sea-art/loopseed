@@ -55,3 +55,9 @@ Thank you to **Meta Alchemist (@meta_alchemist)** for [95 Essential Game Dev Wor
 特别感谢 **Meta Alchemist（@meta_alchemist）**。原文用 95 个游戏开发术语和六组组合示例，把玩家口中的感受与开发者能采取的行动联系起来。受此启发，LoopSeed 加入了对不同原因的比较、可推翻假设的检查，以及对原有体验的保护。
 
 The game polish examples and evaluation protocol are original LoopSeed work. The guide, its prompt collection and its interactive labs are not distributed here. The separate pstack attribution and license above apply to Reframe and Sharpen. No endorsement is implied.
+
+## Pathfinder
+
+Thanks to [liliMozi / Pathfinder](https://github.com/liliMozi/pathfinder) for showing how a worked example can introduce a skill and a small field guide can point to the distinction that matters. LoopSeed applies those ideas to its own playtest and symptom-based reference links.
+
+感谢 [liliMozi 的 Pathfinder](https://github.com/liliMozi/pathfinder) 带来的启发。我们把实机对照放到首页前面，也让智能体能从具体症状找到值得先验证的判断。

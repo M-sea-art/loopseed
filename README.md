@@ -1,22 +1,43 @@
+<div align="center">
+
+<img src="assets/loopseed.svg" width="100%" alt="LoopSeed" />
+
+**English · [简体中文](README.zh-CN.md) · [Playtest](#one-prompt-two-voyages) · [Usage](#choosing-an-invocation) · [Install](#install-or-update-with-your-agent) · [Agent guide](AGENTS.md)**
+
+</div>
+
 # LoopSeed
 
-[简体中文](README.zh-CN.md)
-
-**One Seed · One Loop · An Evolving Frontier**
-
-LoopSeed helps coding agents turn a creative or engineering goal into a change you can check. Describe the experience you want. The agent inspects the project, finds useful professional concepts, tests competing explanations and keeps what works.
-
-**Cognitive Evolution** starts with a practical question. What could we observe that would make us choose a different fix? [See a worked example](#cognitive-evolution) or [install LoopSeed](#install-or-update-with-your-agent).
+Describe the experience you want. LoopSeed is a set of skills that guides a coding agent through inspecting the project, making a change and trying it out. You can also give it a specific bug, like a card that disappears on reload.
 
 ```text
-$loopseed Give players a reason to start another voyage after their first trip to port.
+$loopseed Make players want to play again after their first round.
 ```
 
-> Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
+## One prompt, two voyages
 
-## Start here for agents
+Two fresh Codex sessions started with the same diving game and the same prompt (translated above from Chinese). In the original, bringing a catch home changed little about the next voyage.
 
-[AGENTS.md](AGENTS.md) is the short host-neutral entry: identify intent, read the core skill, and load deeper methods only as needed. No native command or installation is required to read and apply the skill with explicit user authorization. A read-only state command in the entry also makes existing project recovery available without native hooks.
+| Player moment | LoopSeed v0.8.1 | LoopSeed v0.9.0 |
+|---|---|---|
+| Collect four pieces of glass | Bank the catch to see lamp progress and a best score. | The return button tells you exactly which lamp you can light before you bank. |
+| Sail again | Check the tide forecast and follow the only route. | Pick a safe first dive at White Sand Bay or try for 5–8 pieces at Green Conch Reef with a 1-in-4 chance of hitting a current on the first dive. |
+
+![Two browser runs from the first dive through banking and choosing the next voyage](docs/reviews/v0.9.0-playtest/first-voyages.gif)
+
+[Download the original and both playable builds (ZIP)](docs/reviews/v0.9.0-playtest/playable-builds.zip) · [Read the test method and limitations](docs/reviews/v0.9.0-playtest/README.md)
+
+One run per version, with the same replay seed and first-dive inputs. The recording shows a new decision. Whether people actually want to play again remains an open question.
+
+## Choosing an invocation
+
+| What you want | Example | When work ends |
+|---|---|---|
+| A continuing project vision | `$loopseed Make the first round worth playing again.` | The agent chooses subsequent improvements within the authorization. An owner stop, exhausted allowance or genuine external blocker ends the run. |
+| A bounded change | `$loopseed Fix the hand disappearing after a saved game is loaded.` | The agent delivers after checking that the hand survives a real save and reload. |
+| Formal acceptance of a deliverable | `$loopseed one-shotted Deliver a playable slice with verified save, reload and restart.` | The strict runtime issues a receipt for the bound candidate after its required hard floors and quality bars pass independent verification. |
+
+`$loopseed` can also return advice: ask it to discover professional directions, let you choose, or synthesize an ambition. No execution follows advice alone.
 
 ## Install or update with your agent
 
@@ -34,6 +55,9 @@ loopseed-reframe and loopseed-sharpen, and report the installed source commit,
 paths and any unsupported capabilities. Installation alone is not execution
 authorization.
 ```
+
+<details>
+<summary>Manual installation, updates and compatibility</summary>
 
 ### Codex plugin (supported local marketplace)
 
@@ -61,31 +85,19 @@ Use the actual project-relative loader directory, e.g. `.claude/skills`. The fir
 
 Skill-only setup does not install plugin lifecycle hooks, and native Goal, subagents, tools and shell access depend on the host. For strict delivery, use the bundled Python CLI with the actual checkout/plugin root in place of `<PLUGIN_ROOT>`; Git and Python 3.11 are the tested prerequisites. See [installation conventions](https://developers.openai.com/api/reference/cli) and [Codex marketplace documentation](https://developers.openai.com/plugins/build/plugins).
 
-## Choosing an invocation
+</details>
 
-| What you want | Example | When work ends |
-|---|---|---|
-| A continuing project vision | `$loopseed Make the first round worth playing again.` | The agent chooses subsequent improvements within the authorization. An owner stop, exhausted allowance or genuine external blocker ends the run. |
-| A bounded change | `$loopseed Fix the hand disappearing after a saved game is loaded.` | The agent delivers after checking that the hand survives a real save and reload. |
-| Formal acceptance of a deliverable | `$loopseed one-shotted Deliver a playable slice with verified save, reload and restart.` | The strict runtime issues a receipt for the bound candidate after its required hard floors and quality bars pass independent verification. |
+## Start here for agents
 
-## One entry point, optional expertise
+[AGENTS.md](AGENTS.md) is the short host-neutral entry: identify intent, read the core skill, and load deeper methods only as needed. No native command or installation is required to read and apply the skill with explicit user authorization. A read-only state command in the entry also makes existing project recovery available without native hooks.
 
-`$loopseed` can also return advice: ask it to discover professional directions, let you choose, or synthesize an ambition. No execution follows advice alone.
+## Find a method by symptom
 
-The core selects the intent and acts within authority; [Elevation](skills/loopseed-elevate/SKILL.md) discovers better directions using [Reframe](skills/loopseed-reframe/SKILL.md), [Sharpen](skills/loopseed-sharpen/SKILL.md) and creative divergence as needed. The existing standalone commands (`$loopseed-elevate`, `$loopseed-reframe`, `$loopseed-sharpen`) remain advice-only. No additional engine. [Attribution](ACKNOWLEDGEMENTS.md#pstack)
-
-For a deeper creative search, try `$loopseed Use recursive ambition geometry to pursue <vision>.` [Recursive Ambition Geometry](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) explores complementary quality dimensions through expert angles, connects ideas into coherent paths and integrated outcomes, and revisits one synthesized direction after meaningful progress. The full requested 10×10 exploration is optional for ordinary work; actual evidence improves the agent's quality judgment, not just the artifact. It adds no second execution loop.
-
-## Intrinsic ambition by default
-
-An authorized vision already carries the ambition to challenge limits, simplify, seek hidden failures, reconsider the design and raise the quality standard. You do not need to keep asking for 100× improvement, unlimited-time thinking or world-class results. The agent chooses the strongest useful, verifiable opportunity and improves its way of working as it goes. Methods stay on demand; a bounded task remains bounded. This is an ambition, not a guarantee of a numerical gain, universal host support or unattended execution without authorization.
-
-[Ambition Evolution](skills/loopseed/references/ambition-evolution.md) helps an agent challenge inherited estimates, discover bottlenecks, and test larger or structurally different possibilities when useful. Expand only as far as meaningful verification and the actual allowance permit. Treat disposable experiments as learning, not permanent commitments; preserve reusable evidence of failures and revisit it when relevant conditions change. These are optional methods inside the same vision loop, not another command or acceptance protocol.
-
-## Autonomous creative selection
-
-An authorized vision delegates routine decisions to the agent. When the next action is clear, it acts. When the direction is uncertain, it discovers materially different mechanisms, chooses the smallest useful experiments, compares real outcomes and integrates a winner or retires a failed route without waiting for a menu selection. [Adaptive exploration and selection](skills/loopseed/references/ambition-evolution.md#adaptive-exploration-and-selection) connects Cognitive Primitives, Elevation, native independent workers (when available), the existing quality Ratchet and learning from outcomes. It can preserve distinct valuable alternatives as knowledge without turning them into competing goals or maintained features. It does not install a swarm runtime, create new state, change permissions or bypass strict acceptance.
+| What you hear | First check |
+|---|---|
+| “Every fork plays the same.” | [Generative systems](skills/loopseed/references/cognitive-primitives-catalog.md#generative-systems-and-cross-domain--生成系统与跨学科) · Hold the party and map constant. Does the best tactic change between routes? |
+| “Players can't find the return button.” | [Interaction design](skills/loopseed/references/cognitive-primitives-catalog.md#interaction-and-product--交互与产品) · Did they notice the button? What did they expect it to do? |
+| “Retrying paid out twice.” | [Engineering](skills/loopseed/references/cognitive-primitives-catalog.md#engineering-concurrency-and-logic--工程并发与逻辑) · Trace one request ID to the ledger. Did it produce two writes or two notifications? |
 
 ## Cognitive Evolution
 
@@ -117,6 +129,42 @@ A running Codex Goal can carry a vision across turns. On a surface with the Goal
 
 When an actual question calls for a reference, a fresh critic or a blind comparison, the agent can use that method. Choosing One-Shotted explicitly brings in its full delivery protocol, including first-hand evidence for the running product, commit and artifact binding, recovery, and independent verification. Existing active One-Shotted runs follow their recorded protocol. [Quality methods](skills/loopseed/references/quality-methods.md) · [One-Shotted guide](skills/loopseed/references/one-shotted-mode.md)
 
+<details>
+<summary>Explore vision prompts, elevation and autonomous selection</summary>
+
+> Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
+
+## One entry point, optional expertise
+
+The core selects the intent and acts within authority; [Elevation](skills/loopseed-elevate/SKILL.md) discovers better directions using [Reframe](skills/loopseed-reframe/SKILL.md), [Sharpen](skills/loopseed-sharpen/SKILL.md) and creative divergence as needed. The existing standalone commands (`$loopseed-elevate`, `$loopseed-reframe`, `$loopseed-sharpen`) remain advice-only. No additional engine. [Attribution](ACKNOWLEDGEMENTS.md#pstack)
+
+For a deeper creative search, try `$loopseed Use recursive ambition geometry to pursue <vision>.` [Recursive Ambition Geometry](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) explores complementary quality dimensions through expert angles, connects ideas into coherent paths and integrated outcomes, and revisits one synthesized direction after meaningful progress. The full requested 10×10 exploration is optional for ordinary work; actual evidence improves the agent's quality judgment, not just the artifact. It adds no second execution loop.
+
+## Intrinsic ambition by default
+
+An authorized vision already carries the ambition to challenge limits, simplify, seek hidden failures, reconsider the design and raise the quality standard. You do not need to keep asking for 100× improvement, unlimited-time thinking or world-class results. The agent chooses the strongest useful, verifiable opportunity and improves its way of working as it goes. Methods stay on demand; a bounded task remains bounded. This is an ambition, not a guarantee of a numerical gain, universal host support or unattended execution without authorization.
+
+[Ambition Evolution](skills/loopseed/references/ambition-evolution.md) helps an agent challenge inherited estimates, discover bottlenecks, and test larger or structurally different possibilities when useful. Expand only as far as meaningful verification and the actual allowance permit. Treat disposable experiments as learning, not permanent commitments; preserve reusable evidence of failures and revisit it when relevant conditions change. These are optional methods inside the same vision loop, not another command or acceptance protocol.
+
+## Autonomous creative selection
+
+An authorized vision delegates routine decisions to the agent. When the next action is clear, it acts. When the direction is uncertain, it discovers materially different mechanisms, chooses the smallest useful experiments, compares real outcomes and integrates a winner or retires a failed route without waiting for a menu selection. [Adaptive exploration and selection](skills/loopseed/references/ambition-evolution.md#adaptive-exploration-and-selection) connects Cognitive Primitives, Elevation, native independent workers (when available), the existing quality Ratchet and learning from outcomes. It can preserve distinct valuable alternatives as knowledge without turning them into competing goals or maintained features. It does not install a swarm runtime, create new state, change permissions or bypass strict acceptance.
+
+</details>
+
+## More detail
+
+- [Side-by-side game trial and playable builds](docs/reviews/v0.9.0-playtest/README.md)
+- [Production usage guide — 中文](docs/usage-guide.zh-CN.md)
+- [One-Shotted mode](skills/loopseed/references/one-shotted-mode.md)
+- [Autonomy after lock](skills/loopseed/references/autonomy-after-lock.md)
+- [State contracts](skills/loopseed/references/state-contract.md)
+- [Runtime ladder](skills/loopseed/references/runtime-ladder.md)
+- [Acknowledgements](ACKNOWLEDGEMENTS.md)
+
+<details>
+<summary>Local checks for maintainers</summary>
+
 ## Validate locally
 
 ```bash
@@ -128,15 +176,7 @@ python -m compileall -q hooks skills/loopseed/scripts tests tools
 python -m unittest discover -s tests -v
 ```
 
-## More detail
-
-- [Side-by-side game trial and playable builds](docs/reviews/v0.9.0-playtest/README.md)
-- [Production usage guide — 中文](docs/usage-guide.zh-CN.md)
-- [One-Shotted mode](skills/loopseed/references/one-shotted-mode.md)
-- [Autonomy after lock](skills/loopseed/references/autonomy-after-lock.md)
-- [State contracts](skills/loopseed/references/state-contract.md)
-- [Runtime ladder](skills/loopseed/references/runtime-ladder.md)
-- [Acknowledgements](ACKNOWLEDGEMENTS.md)
+</details>
 
 ## License
 
