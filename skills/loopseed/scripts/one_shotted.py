@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -32,6 +33,24 @@ from one_shotted_core import (  # noqa: E402
     transition,
     validate,
 )
+from one_shotted_io import load_run, locked_mutation, write_json_atomic
+from loopseed_relay import read_project_state
+
+
+@locked_mutation
+def resume_hooks(root: Path, run_id: str) -> dict[str, object]:
+    """Move only lifecycle prompts after an explicitly authorized handoff."""
+    session = os.environ.get("CODEX_THREAD_ID", "").strip()
+    _, selected, mode = read_project_state(root.resolve())
+    if (not session or not run_id.strip() or mode != "one-shotted"
+            or selected.get("status") != "ACTIVE" or selected.get("run_id") != run_id):
+        raise OneShottedError("Need a current CODEX_THREAD_ID and the active One-Shotted run ID")
+    target, goal, _, state = load_run(root)
+    if goal.get("run_id") != run_id or state != selected:
+        raise OneShottedError("Run identity mismatch")
+    state["hook_session_id"] = session
+    write_json_atomic(target / "state.json", state)
+    return {"ok": True, "run_id": run_id, "hooks": "session_bound"}
 
 
 def print_json(value: dict[str, object]) -> None:
@@ -70,6 +89,10 @@ def build_parser() -> argparse.ArgumentParser:
     init.add_argument("--dialogue", default="auto", choices=("auto", "on", "off"))
     init.add_argument("--max-dialogue-rounds", type=int, default=5)
     init.add_argument("--force", action="store_true", help="Replace an existing One-Shotted run")
+
+    resume = subparsers.add_parser("resume-hooks", help="Transfer active hook prompts to this Codex thread")
+    add_root(resume)
+    resume.add_argument("--run-id", required=True)
 
     bind = subparsers.add_parser(
         "bind",
@@ -275,6 +298,8 @@ def main(argv: list[str] | None = None) -> int:
                 dialogue=args.dialogue,
                 max_dialogue_rounds=args.max_dialogue_rounds,
             )
+        elif args.command == "resume-hooks":
+            result = resume_hooks(root, args.run_id)
         elif args.command == "bind":
             result = bind_project(root, args.project, args.candidate, args.artifact)
         elif args.command == "dialogue-turn":

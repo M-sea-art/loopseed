@@ -207,12 +207,15 @@ def setup(source: Path, project: Path, skills_dir: str, apply: bool = False) -> 
         "skills_dir": str(target),
         "skills": actions,
         "source_tree_sha256": hashlib.sha256(json.dumps(hashes, sort_keys=True).encode()).hexdigest(),
+        "copy_verified": status == "verified_copy" or all(a["action"] == "current" for a in actions),
         "host_discovery": "not_verified",
+        "host_activation": "not_verified",
+        "behavior_verification": "not_verified",
         "hooks": "not_installed_by_this_tool",
         "execution_authorized": False,
         "next": (
             "No skills changed. Preserve or reconcile conflicting local trees before retrying."
-            if conflict else "Check actual skill discovery in the host; installation is not execution authorization."
+            if conflict else "List skills in the host, then check selection in a fresh conversation and inspect the result. Copying does not authorize execution."
             if apply else "Review the plan, then add --apply if this destination and changes are authorized."
         ),
     }

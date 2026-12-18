@@ -49,6 +49,17 @@ def load_state(cwd: str | None) -> tuple[Path | None, dict[str, Any], str]:
     return read_project_state(root)
 
 
+def session_state(event: dict[str, Any]):
+    """A project note can inform any session. Execution hooks belong to one session."""
+    _, state, mode = load_state(event.get("cwd"))
+    session = event.get("session_id")
+    if mode != "vision" and not (
+        isinstance(session, str) and session.strip() and session == state.get("hook_session_id")
+    ):
+        return {}, mode
+    return state, mode
+
+
 def compact(value: Any, limit: int = 320) -> str:
     if value is None:
         return ""

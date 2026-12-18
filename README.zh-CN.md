@@ -94,6 +94,8 @@ python tools/loopseed_setup.py --project "/path/to/project" --skills-dir .agents
 
 ## Agent 从这里开始
 
+用[实测指南](docs/reviews/natural-calls.md)分开核对文件、宿主发现、实际调用与结果。旧严格任务没有匹配的会话时，钩子保持静默。确认由新会话接手后，按[会话交接说明](skills/loopseed/references/state-contract.md#session-ownership)恢复，原验收条件和证据不变。
+
 [AGENTS.md](AGENTS.md) 是跨宿主的精简入口：识别意图，读取核心技能，再按真实需要加载深层方法。用户明确要求使用 LoopSeed 时，不必先拥有原生命令或安装技能才能理解和应用核心方法。入口还提供复用原有状态判定的只读恢复命令，不依赖宿主 Hooks。
 
 ## 从问题找方法

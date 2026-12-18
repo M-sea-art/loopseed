@@ -23,6 +23,7 @@ def write_legacy(root: Path, status: str, next_action: str = "Run the verifier")
                 "```loopseed-state",
                 "version=0.3.0",
                 f"status={status}",
+                "hook_session_id=test-session",
                 f"next={next_action}",
                 "```",
                 "",
@@ -47,6 +48,7 @@ def write_one_shotted(
                 "mode": "one-shotted",
                 "loopseed_version": "0.8.1",
                 "run_id": "RUN-old",
+                "hook_session_id": "test-session",
                 "status": status,
                 "phase": phase,
                 "next_action": next_action,
@@ -96,6 +98,47 @@ def run_portable_status(root: Path) -> dict:
 
 
 class HookTests(unittest.TestCase):
+    def test_session_ownership_and_explicit_transfer(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cli = REPO_ROOT / "skills/loopseed/scripts/one_shotted.py"
+            def call(session, command, *args):
+                return subprocess.run(
+                    [sys.executable, str(cli), command, "--root", tmp, *args],
+                    env={**os.environ, "CODEX_THREAD_ID": session},
+                    capture_output=True, text=True,
+                )
+            init = call("owner", "init", "--goal", "Check the export")
+            self.assertEqual(init.returncode, 0, init.stdout + init.stderr)
+            state = root / ".loopseed/one-shotted/state.json"
+            before = json.loads(state.read_text())
+            for session in ("review", "", None):
+                for hook in ("session_start.py", "stop_continue.py"):
+                    self.assertIsNone(run_hook(hook, root, session_id=session))
+            self.assertEqual(run_hook("stop_continue.py", root, session_id="owner")["decision"], "block")
+            self.assertNotEqual(call("review", "resume-hooks", "--run-id", "stale").returncode, 0)
+            self.assertEqual(json.loads(state.read_text()), before)
+            resume = call("review", "resume-hooks", "--run-id", before["run_id"])
+            self.assertEqual(resume.returncode, 0, resume.stdout + resume.stderr)
+            self.assertIsNone(run_hook("stop_continue.py", root, session_id="owner"))
+            self.assertEqual(run_hook("stop_continue.py", root, session_id="review")["decision"], "block")
+            self.assertEqual(json.loads(state.read_text()), {**before, "hook_session_id": "review"})
+            state.write_text(json.dumps({**before, "status": "VERIFIED"}))
+            self.assertNotEqual(call("owner", "resume-hooks", "--run-id", before["run_id"]).returncode, 0)
+            self.assertEqual(json.loads(state.read_text())["status"], "VERIFIED")
+
+    def test_unowned_active_run_is_visible_but_cannot_take_over(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_one_shotted(root)
+            path = root / ".loopseed/one-shotted/state.json"
+            state = json.loads(path.read_text())
+            state.pop("hook_session_id", None)
+            path.write_text(json.dumps(state))
+            self.assertTrue(run_portable_status(root)["resume_candidate"])
+            self.assertIsNone(run_hook("stop_continue.py", root))
+            self.assertIsNone(run_hook("session_start.py", root))
+
     def test_portable_status_is_read_only_and_uses_exact_root(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -187,8 +230,8 @@ class HookTests(unittest.TestCase):
                 return subprocess.run(
                     [shell, "-NoProfile", "-NonInteractive", "-Command", command],
                     cwd=project, env={**os.environ, "PLUGIN_ROOT": tmp, "PATH": str(path)},
-                    capture_output=True, input=json.dumps({"cwd": str(project), "source": "startup"}),
-                    text=True, timeout=15,
+                    capture_output=True, input=json.dumps({"cwd": str(project), "source": "startup", "session_id": "test-session"}),
+                    text=True, timeout=manifest["hooks"][event][0]["hooks"][0]["timeout"],
                 )
 
             missing = launch("SessionStart", bin_dir)
@@ -208,7 +251,20 @@ class HookTests(unittest.TestCase):
             stop = launch("Stop", path)
             self.assertEqual(stop.returncode, 0, stop.stderr)
             self.assertIn("REPAIR", json.loads(stop.stdout)["reason"])
-            if os.name != "nt":
+            if os.name == "nt":
+                # Compile a real delayed executable without relying on shell aliases.
+                compiler = Path(os.environ["SystemRoot"]) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
+                if os.environ.get("GITHUB_ACTIONS") == "true":
+                    self.assertTrue(compiler.exists(), "Windows CI needs the slow-launch fixture compiler")
+                if compiler.exists():
+                    source = bin_dir / "delay.cs"
+                    source.write_text("class Delay { static void Main() { System.Threading.Thread.Sleep(7000); } }")
+                    subprocess.run([str(compiler), "/nologo", "/out:python.exe", source.name],
+                                   cwd=bin_dir, check=True, timeout=30)
+                    fallback = launch("Stop", os.pathsep.join([str(bin_dir), str(path)]))
+                    self.assertEqual(fallback.returncode, 0, fallback.stderr)
+                    self.assertIn("REPAIR", json.loads(fallback.stdout)["reason"])
+            else:
                 # Exercise Windows command selection with executable stand-ins on PowerShell Core.
                 (path / "python.exe").unlink()
                 broken = path / "python.exe"
@@ -216,6 +272,9 @@ class HookTests(unittest.TestCase):
                 broken.chmod(0o755)
                 (path / "python3.exe").symlink_to(sys.executable)
                 self.assertIn("REPAIR", json.loads(launch("Stop", path).stdout)["reason"])
+                broken.write_text("#!/bin/sh\nexec /bin/sleep 7\n")
+                self.assertIn("REPAIR", json.loads(launch("Stop", path).stdout)["reason"])
+                broken.write_text("#!/bin/sh\nexit 1\n")
                 (path / "python3.exe").unlink()
                 py = path / "py.exe"
                 py.write_text(f'#!/bin/sh\n[ "$1" = "-3" ] || exit 2\nshift\nexec "{sys.executable}" "$@"\n')
@@ -247,7 +306,7 @@ class HookTests(unittest.TestCase):
                 command = manifest["hooks"][event][0]["hooks"][0][command_key]
                 result = subprocess.run(
                     [*shell, command], cwd=project, env=env, check=True, capture_output=True,
-                    input=json.dumps({"cwd": str(project), "source": "startup"}), text=True,
+                    input=json.dumps({"cwd": str(project), "source": "startup", "session_id": "test-session"}), text=True,
                 )
                 output = json.loads(result.stdout)
                 if event == "SessionStart":

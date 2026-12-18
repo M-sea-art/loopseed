@@ -18,6 +18,14 @@ Useful occasions: a vague aspiration ("make it feel alive"), unexplained frictio
 
 Use the user's language; keep the original technical term when it makes future search or collaboration easier. If research or project access is unavailable, say which observations are missing. A hypothesis is still useful if clearly labeled and paired with a discriminating test.
 
+## From a suggested fix to a useful observation
+
+“Add more rooms” might express a wish for surprise. If the user requires more rooms, deliver them. If they want variety and the count is a suggestion, compare two routes under one seed first. Identical choices point to incentives. Different choices hidden behind indistinguishable entrances point to visual cues. Verify with a second seed before generalizing.
+
+“Make this chart more impressive” might mean a reader cannot see the turning point. Check the decision the reader needs to make. If the trend is hidden, test a simpler comparison at the original scale. If the claim changes with the time window, address the evidence before styling. Preserve the data and avoid implying causality.
+
+Use the smallest relevant method. If a direct edit already answers the request, make it. If no observation is possible, label the assumption and give the discriminating check within the requested scope.
+
 ## Find the first useful distinction / 按问题选方法
 
 Choose the row whose observation would change the work. Follow a neighboring link only if the first check leaves a specific question open. Skip the table when the next action is clear.

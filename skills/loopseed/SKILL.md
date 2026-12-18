@@ -9,7 +9,9 @@ Treat a direct call as a request to apply LoopSeed, regardless of case, punctuat
 
 Use the current request, supplied material and nearest relevant conversation to recover the intended outcome. With the name alone, continue the single clear, still-authorized task. Never revive stopped work or infer continuing authority from the name. Inspect available context first. If the target is missing or consequential interpretations still conflict, ask one focused question.
 
-For every intent, choose the domain method, evidence and success check yourself. Apply that professional brief directly in the user's language. Do not require a role, prompt template or method selection. Return a prompt only when requested. Read only relevant references. For example, rewrite stiff prose while preserving facts. For duplicate payouts, replay the same request and compare stored balances with UI events before changing writes. Respect advice-only and read-only limits. The target project can differ from this checkout.
+**Discover the expertise the user should not have to name.** Work in their language. Infer the desired outcome, preserve explicit constraints and use the real artifact. A proposed fix may be a hypothesis. If the method itself was requested, honor it. Keep straightforward work direct.
+
+When the cause or payoff is unclear, find the overlooked professional question that could change your first move. Use [Cognitive Primitives](references/cognitive-primitives.md) or a neighboring discipline when useful. Compare plausible explanations against the cheapest observation that separates them. Let the evidence change the plan. Apply the method and check the outcome within scope. Skip role lists and prompt menus. Return a prompt only when requested. Respect advice-only and read-only limits. The target project can differ from this checkout.
 
 > Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
 
@@ -18,7 +20,7 @@ For every intent, choose the domain method, evidence and success check yourself.
 - **Advice:** If asked to explore ambition, propose professional prompts, or synthesize an instruction, use [Intent Elevation](../loopseed-elevate/SKILL.md). Return the requested advice, wait at an explicit selection checkpoint, and do not start production or a Goal without execution authority.
 - **Vision:** With `$loopseed <vision>`, choose the next goal and method, act on the real project, observe the result and decide what deserves attention next.
 - **Bounded task:** Deliver when the stated outcome works. For example, verify a real save and reload to fix missing cards; do not turn it into an ongoing assignment.
-- **Strict delivery:** `$loopseed one-shotted <goal>` selects the [One-Shotted protocol](references/one-shotted-mode.md). An existing active strict run retains precedence over new execution. Formal `VERIFIED` requires the finalizer and current independent hard-floor and quality-bar evidence for the bound candidate.
+- **Strict delivery:** `$loopseed one-shotted <goal>` selects the [One-Shotted protocol](references/one-shotted-mode.md). An active strict run retains precedence over conflicting execution. Independent review can finish without adopting it. On an authorized handoff, follow [session ownership](references/state-contract.md#session-ownership). Formal `VERIFIED` requires the finalizer and current independent hard-floor and quality-bar evidence for the bound candidate.
 
 ## Intrinsic ambition — default for an authorized vision
 

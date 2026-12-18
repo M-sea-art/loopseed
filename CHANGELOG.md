@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Recognize direct natural-language LoopSeed calls. Select a professional method from the intended outcome and a discriminating observation, even for a short bounded request.
+- Scope strict and legacy execution hooks to a matching session. Existing runs without an owner remain readable. For authorized strict handoffs see [resume-hooks](skills/loopseed/references/state-contract.md#session-ownership).
+- Probe Windows Python candidates within a shared time budget. Keep the actual event for a single execution.
+- Distinguish verified files, host discovery, activation and observed behavior in [installation checks](docs/reviews/natural-calls.md).
+
 - Add Cognitive Evolution to the existing Cognitive Primitives method. Compare competing causes, combine complementary concepts, test the smallest useful distinction and check transfer before recommending a general rule.
 - Bundle optional game polish examples for placement, impact timing and rewards. Add an installed-link check and publish the matched agent observations, including a case that still favored the baseline. Thanks to [Meta Alchemist](https://x.com/meta_alchemist/status/2132415643630579765) for the game development vocabulary guide.
 

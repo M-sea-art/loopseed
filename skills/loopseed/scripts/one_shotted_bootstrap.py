@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import shutil
 from pathlib import Path
 from typing import Any
@@ -103,6 +104,10 @@ def initialize(
             "updated_at": created_at,
         }
     )
+
+    session = os.environ.get("CODEX_THREAD_ID", "").strip()
+    if session:
+        state["hook_session_id"] = session
 
     creative_brief = load_template_json("creative-brief.json")
     creative_brief.update(

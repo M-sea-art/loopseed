@@ -97,6 +97,8 @@ Skill-only setup does not install plugin lifecycle hooks, and native Goal, subag
 
 ## Start here for agents
 
+Check [discovery, selection and behavior](docs/reviews/natural-calls.md) separately. Existing strict runs without a matching session stay quiet until an [authorized handoff](skills/loopseed/references/state-contract.md#session-ownership).
+
 [AGENTS.md](AGENTS.md) is the short host-neutral entry: identify intent, read the core skill, and load deeper methods only as needed. No native command or installation is required to read and apply the skill with explicit user authorization. A read-only state command in the entry also makes existing project recovery available without native hooks.
 
 ## Find a method by symptom

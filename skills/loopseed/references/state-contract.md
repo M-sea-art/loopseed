@@ -4,6 +4,12 @@ LoopSeed keeps state only when durable relay is useful. State is a control signa
 
 For a host without native Hooks, optionally run `python <actual-loopseed-skill-dir>/scripts/loopseed_relay.py status --root <exact-project-root>`. This read-only command shares the Hooks' state selection, distinguishes terminal, missing, invalid and expired state, and returns only compact metadata. It does not walk to a parent project, authorize execution, check the host budget or verify completion. A true `resume_candidate` still requires the current user's authority and host allowance; read the selected state and inspect the real work before acting.
 
+## Session ownership
+
+A project can have one active strict run and independent conversations. At strict initialization the CLI records a nonempty `CODEX_THREAD_ID` as `hook_session_id`. Only a matching hook `session_id` receives strict execution instructions or a Stop block. Legacy notes need a matching `hook_session_id` too. Vision context stays portable and never blocks Stop. Missing or different identifiers leave execution hooks quiet. The read-only status command still shows project state.
+
+Only after authorization to take over that exact active run, inspect its state and use `python <skill-dir>/scripts/one_shotted.py resume-hooks --root <project> --run-id <active-run-id>` in the receiving Codex thread. This also handles older unbound runs. It transfers hook delivery only. It cannot grant authority, change acceptance or certify completion. Never transfer for advice or an independent review. Without matching host IDs, continue manually under the same contract. Separate conversations need separate host IDs. Within one thread, a change of topic alone cannot identify a new session.
+
 ## Vision
 
 Use `.loopseed.md` at the project root for a vision that should survive the current session. Save it early enough that an interruption leaves useful context. Keep the user's actual authorization, the latest direct observation and what is still worth finding out in ordinary prose. When useful, include the core quality, current accepted working direction and the latest evidence that changed (or reaffirmed) the working quality judgment, separately from the original authorization. Keep it compact; replace stale notes rather than accumulating expert menus, prompt histories or a second state authority. On resume, inspect new reality before rebuilding any geometry. For example:
@@ -28,7 +34,7 @@ An untracked, regular project-root vision note is control data. Writing it prese
 
 For an explicit wall-clock limit, record the absolute end in `deadline_utc` (ISO 8601 with timezone). Preserve it across resumes. The hooks suppress continuation after expiry or if the supplied deadline cannot be interpreted. Use the host's remaining allowance for a token or spending limit. Honor the current user instruction and the host Goal's stop state at every resume.
 
-Set `ABORTED` at an owner stop. Use `BLOCKED` for an exhausted allowance or exact missing external condition and record what would permit a restart. Keep the latest observation and the reason for stopping. An interruption with authorization still active leaves the note available at the next project session. SessionStart supplies the note as context. The native Goal or equivalent running host owns continuation and its budget. The Stop hook yields for visions, so an unrelated bounded task in the same project can finish. Earlier standard notes and strict runs retain their one-continuation Stop behavior.
+Set `ABORTED` at an owner stop. Use `BLOCKED` for an exhausted allowance or exact missing external condition and record what would permit a restart. Keep the latest observation and the reason for stopping. An interruption with authorization still active leaves the note available at the next project session. SessionStart supplies the note as context. The native Goal or equivalent running host owns continuation and its budget. The Stop hook yields for visions, so an unrelated bounded task in the same project can finish. Standard notes and strict runs request one continuation only in the matching session.
 
 ## Bounded tasks and earlier notes
 

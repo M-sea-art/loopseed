@@ -36,11 +36,17 @@ class PortableSetupTests(unittest.TestCase):
         (self.source / "skills" / name / "SKILL.md").write_text("# newer\n", encoding="utf-8")
 
     def test_plan_is_read_only_and_apply_is_idempotent(self):
-        self.assertEqual(self.run_setup()["status"], "planned")
+        plan = self.run_setup()
+        self.assertEqual(plan["status"], "planned")
+        self.assertFalse(plan["copy_verified"])
         self.assertFalse(self.target.exists())
         report = self.run_setup(True)
         self.assertEqual(report["status"], "verified_copy")
         self.assertEqual(report["host_discovery"], "not_verified")
+        self.assertTrue(report["copy_verified"])
+        self.assertTrue(self.run_setup()["copy_verified"])
+        self.assertEqual(report["host_activation"], "not_verified")
+        self.assertEqual(report["behavior_verification"], "not_verified")
         self.assertFalse(report["execution_authorized"])
         receipt = self.target / tool.RECEIPT
         before = receipt.stat().st_mtime_ns

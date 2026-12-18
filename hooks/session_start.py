@@ -2,12 +2,12 @@
 
 from __future__ import annotations
 
-from common import compact, emit, load_state, read_event, state_status, vision_within_deadline
+from common import compact, emit, read_event, session_state, state_status, vision_within_deadline
 
 
 def main() -> None:
     event = read_event()
-    _, state, mode = load_state(event.get("cwd"))
+    state, mode = session_state(event)
     if state_status(state) != "ACTIVE":
         return
 

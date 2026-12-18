@@ -1,5 +1,7 @@
 # One-Shotted Mode
 
+For an authorized handoff, check [session ownership](state-contract.md#session-ownership) before expecting hook prompts in a different thread. Never reinitialize an active run to resume it.
+
 One-Shotted mode turns **one production authorization** into a bounded autonomous completion run.
 
 For games, the authorization may be preceded by a short or multi-round creative co-director dialogue. The dialogue aims the shot; it does not split production into repeated human approvals.
