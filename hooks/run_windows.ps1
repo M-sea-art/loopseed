@@ -7,8 +7,12 @@ $clock = [Diagnostics.Stopwatch]::StartNew()
 foreach ($name in 'python.exe', 'python3.exe', 'py.exe') {
     $prefix = @()
     if ($name -eq 'py.exe') { $prefix = @('-3') }
-    foreach ($app in (Get-Command $name -CommandType Application -All -ErrorAction SilentlyContinue)) {
-        $exe = $app.Source
+    # Avoid module discovery on command misses and ignore relative project paths.
+    foreach ($entry in $env:PATH.Split([IO.Path]::PathSeparator)) {
+        $dir = $entry.Trim('"')
+        if (-not [IO.Path]::IsPathRooted($dir)) { continue }
+        $exe = [IO.Path]::Combine($dir, $name)
+        if (-not [IO.File]::Exists($exe)) { continue }
         $remaining = 2500 - $clock.ElapsedMilliseconds
         if ($remaining -le 0) { break }
         $probe = [Diagnostics.Process]::new()

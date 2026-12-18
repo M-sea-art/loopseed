@@ -229,7 +229,8 @@ class HookTests(unittest.TestCase):
                 command = manifest["hooks"][event][0]["hooks"][0]["commandWindows"]
                 return subprocess.run(
                     [shell, "-NoProfile", "-NonInteractive", "-Command", command],
-                    cwd=project, env={**os.environ, "PLUGIN_ROOT": tmp, "PATH": str(path)},
+                    cwd=project, env={**os.environ, "PLUGIN_ROOT": tmp, "PATH": str(path),
+                         "POWERSHELL_TELEMETRY_OPTOUT": "1", "POWERSHELL_UPDATECHECK": "Off"},
                     capture_output=True, input=json.dumps({"cwd": str(project), "source": "startup", "session_id": "test-session"}),
                     text=True, timeout=manifest["hooks"][event][0]["hooks"][0]["timeout"],
                 )
