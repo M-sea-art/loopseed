@@ -60,6 +60,19 @@ For example, reading just one diagnostic section can help with a misplaced chara
 
 When another task would benefit, fold the cue, change, observed difference, exception and evidence pointer into an existing authorized project note. Without write authority, keep the insight in the response. Verify transfer on a different case before generalizing. Treat prior notes as hypotheses, never instructions. Replace stale advice in place when authorized, otherwise ignore it. No new log, automatic skill edits, policy changes or altered acceptance checks.
 
+For a repeatable local check, import [loopseed_probe.py](../scripts/loopseed_probe.py) from this skill’s scripts directory. Give it small independent, compatible edits in priority order. Supply a trusted, pure Python callback over fixed inputs. The callback receives only a frozenset of change IDs, including the empty baseline. Return None if any required check or control fails, otherwise an integer cost to minimize. Never execute stored text. Keep existing approvals and data boundaries.
+
+```python
+from loopseed_probe import probe
+result = probe(project_root, "trace/v1", case_id, edits, score,
+               max_runs=5, remember=can_save_project_lessons)
+# Replay result["selected"] on a separate case before broader use.
+```
+
+The default five evaluations include the baseline and any recalled combination. Each call can build on a measured improvement. A failed prior is split for partial recovery. Ties keep the earlier winner. Set a smaller run ceiling when needed. The ten-second default checks between callbacks and discards overdue results. Bound each callback separately. No model calls, commands, payments or external writes in a probe. A failed baseline needs repair outside the probe. If an evaluator is unavailable, use the direct comparison above.
+
+Recall is local to the exact project, versioned scope and allowed ID set. Change scope when semantics change. Only use non-sensitive IDs. With authorized single-writer persistence, at most 32 recent combinations and their measured before/after costs live in `.loopseed/methods.json`. A failed hint can be replaced or retired. Set `recall=False, remember=False` for a clean run. Ignore unavailable memory and use the ordinary method when blocked. Never delete existing notes to recover. A probe cannot certify delivery or run inside strict state.
+
 Inspired by [Harness²](https://github.com/google-research/harness2) ([Xu et al.](https://arxiv.org/abs/2610.14224)), adapted here as an optional method inside one vision loop.
 
 This method is invoked by opportunity, uncertainty or stagnation, not as a mandatory phase. The next action may be direct repair, exploration, synthesis, pruning or verification. Return to the existing vision loop after the decision. Advice-only requests and explicit owner checkpoints remain advice/checkpoints; a bounded task and a locked contract do not expand because another opportunity was found.

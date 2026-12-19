@@ -1,5 +1,5 @@
 ---
-loopseed_version: "0.9.0"
+loopseed_version: "0.10.0"
 last_updated: "2026-12-19"
 update_policy: "required-on-every-version-upgrade"
 ---
@@ -87,6 +87,10 @@ $loopseed 每次打中目标都觉得整个画面顿了一下。给我一句能�
 直接说「loopseed，又漏了退款，拿上次的流水试一下更稳的核对方法」。保留旧结果，换一种查法，在相同条件下比较退款和正常交易。两种办法各有所长时，再验证组合后的结果。少读几行却漏掉退款，就沿用原办法。对照用本地记录，不能重新发起退款。
 
 只在已有授权和预算内做这件事。值得复用的例外可写回已有项目笔记，下次遇到相似问题先核对条件。只读任务直接在答复里说明。详见[方法对照](../skills/loopseed/references/ambition-evolution.md#test-a-method-change)。
+
+从 0.10.0 起，有确定性检查时可用 [probe](../skills/loopseed/scripts/loopseed_probe.py)。把技能 scripts 目录加入 Python 模块搜索路径，按[用法示例](../skills/loopseed/references/ambition-evolution.md#test-a-method-change)提供只读评估函数、项目根目录、带版本的适用范围和可组合改动。每次默认最多评估 5 次，含原方案。超时检查发生在调用之间，评估函数需自己限时。
+
+默认读取同项目的匹配经验。经授权指定 `remember=True` 才会保存到 `.loopseed/methods.json`，同一项目只用一个写入者，最多 32 条。恢复原方法可直接使用空改动集。要暂停经验读写，传入 `recall=False, remember=False`。无需改动原有交接文件。严格交付期间不运行此工具。参见[十题复核](reviews/method-replay.md)。
 
 ## 持续与恢复
 

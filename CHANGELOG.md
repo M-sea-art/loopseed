@@ -1,8 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.10.0 — 2026-12-19
 
-- Adapt [Harness²](https://github.com/google-research/harness2) for recurring mistakes. Replay reversible method changes, check combined results and keep scoped lessons in existing notes. No new runtime, hook or state format.
+- Add an optional standard-library [method probe](skills/loopseed/scripts/loopseed_probe.py) with bounded evaluation, baseline retention, recombination and project-scoped recall. No new service or hook. [Ten-task comparison and limitations](docs/reviews/method-replay.md).
+
+- Adapt [Harness²](https://github.com/google-research/harness2) for recurring mistakes. Replay reversible method changes, check combined results and keep scoped lessons in existing notes. The prose workflow still works without the optional helper.
 
 - Recognize direct natural-language LoopSeed calls. Select a professional method from the intended outcome and a discriminating observation, even for a short bounded request.
 - Scope strict and legacy execution hooks to a matching session. Existing runs without an owner remain readable. For authorized strict handoffs see [resume-hooks](skills/loopseed/references/state-contract.md#session-ownership).

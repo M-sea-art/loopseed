@@ -135,6 +135,8 @@ Thanks to **[Meta Alchemist (@meta_alchemist)](https://x.com/meta_alchemist/stat
 
 LoopSeed can [test a change to its own approach](skills/loopseed/references/ambition-evolution.md#test-a-method-change). Suppose reading one section saves time on a misplaced character but misses a freeze during the same action. Replay both cases before keeping the shortcut. An existing project note can carry the exception forward. This adapts [Harness²](https://github.com/google-research/harness2) without adding a service or a required step.
 
+For repeatable local checks, the optional [Python helper](skills/loopseed/scripts/loopseed_probe.py) replays the baseline, retests earlier combinations and splits a failed shortcut. It writes only with explicit opt-in. [Ten replay tasks](docs/reviews/method-replay.md) show both gains and regressions.
+
 ## Continuing in Codex
 
 A running Codex Goal can carry a vision across turns. On a surface with the Goal command, start it directly with `/goal $loopseed <vision>`. When a session needs a handoff, the agent keeps the vision, latest observed change and open question in the project's `.loopseed.md`. Reopening the project provides that context for a fresh look at the actual work. A stop request or exhausted allowance takes priority. [State and recovery](skills/loopseed/references/state-contract.md#vision)

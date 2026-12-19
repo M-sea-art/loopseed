@@ -132,6 +132,8 @@ $loopseed 新玩家到了第一个岔路口就不想再走了。请给我一个�
 
 LoopSeed 会[试着改变自己的做法](skills/loopseed/references/ambition-evolution.md#test-a-method-change)。比如，排查弟子睡歪了，只看位置一节就够。但弟子一上床画面就卡住，还得查时序。新方法要能处理这两种情况，才值得沿用。已有的项目笔记可以顺手记下这个例外。这里借鉴了 [Harness²](https://github.com/google-research/harness2)，无需安装服务或增加固定步骤。
 
+有可重复的本地检查时，[内置 Python 函数](skills/loopseed/scripts/loopseed_probe.py)会先测原方法，再复测上次有效的组合。组合失效就拆开试，默认不写文件。[十项回放实测](docs/reviews/method-replay.md)列出了收益和退步。
+
 ## 在 Codex 里接着做
 
 运行中的 Codex Goal 可以承载跨轮工作。支持 Goal 命令时，可用 `/goal $loopseed <愿景>` 直接启动。需要跨会话时，模型在项目的 `.loopseed.md` 留下愿景、已经观察到的变化和仍值得探索的问题。下次打开时从实际作品接着判断。用户叫停或额度用尽时让出控制权。[状态和恢复约定](skills/loopseed/references/state-contract.md#vision)
