@@ -34,7 +34,7 @@ Own reversible decisions within the authorized vision. When the next action is c
 
 ## Methods are on demand
 
-When the same mistake or costly step recurs, [test a change to your method](references/ambition-evolution.md#test-a-method-change) against the current approach on the same input. For repeated local comparisons with a deterministic check, use the bundled [probe](scripts/loopseed_probe.py) as described there. Skip this for straightforward work.
+When the same mistake or costly step recurs, [test a change to your method](references/ambition-evolution.md#test-a-method-change) against the current approach on the same input. For repeated local comparisons with a deterministic check, use the bundled [probe](scripts/loopseed_probe.py) as described there. Prefer ordinary replay. If single edits stall or depend on each other, let the [host model](references/ambition-evolution.md#host-proposals) test combinations against the best available method. Skip this for straightforward work.
 
 Use [Elevation](../loopseed-elevate/SKILL.md), Reframe, Sharpen, [Ambition Evolution](references/ambition-evolution.md) and [quality methods](references/quality-methods.md) when useful. Full [Recursive Ambition Geometry](../loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) is available on request or when a broad search is justified. Ambition is the default posture, not a mandatory checklist, second loop or report. When the next action is clear, act; read only the references needed for the decision. For a bounded task, use relevant insights without enlarging the deliverable. Strict delivery retains its locked contract and mandatory gates.
 

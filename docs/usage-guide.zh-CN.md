@@ -1,5 +1,5 @@
 ---
-loopseed_version: "0.10.0"
+loopseed_version: "0.11.0"
 last_updated: "2026-12-19"
 update_policy: "required-on-every-version-upgrade"
 ---
@@ -91,6 +91,10 @@ $loopseed 每次打中目标都觉得整个画面顿了一下。给我一句能�
 从 0.10.0 起，有确定性检查时可用 [probe](../skills/loopseed/scripts/loopseed_probe.py)。把技能 scripts 目录加入 Python 模块搜索路径，按[用法示例](../skills/loopseed/references/ambition-evolution.md#test-a-method-change)提供只读评估函数、项目根目录、带版本的适用范围和可组合改动。每次默认最多评估 5 次，含原方案。超时检查发生在调用之间，评估函数需自己限时。
 
 默认读取同项目的匹配经验。经授权指定 `remember=True` 才会保存到 `.loopseed/methods.json`，同一项目只用一个写入者，最多 32 条。恢复原方法可直接使用空改动集。要暂停经验读写，传入 `recall=False, remember=False`。无需改动原有交接文件。严格交付期间不运行此工具。参见[十题复核](reviews/method-replay.md)。
+
+0.11.0 保留逐项尝试作为默认方法。若两项修改必须配合才有效，按[宿主提议示例](../skills/loopseed/references/ambition-evolution.md#host-proposals)向同一函数传入 `propose=host_turn` 和独立复核函数 `confirm`。当前 Agent 通过可交互的本地进程读取结果、返回限定选项内的 JSON 组合。也可接入受信任的宿主回调。没有内置模型服务。默认 5 次评估包含基线和复核，另有最多 2 轮提议。宿主另行限制响应时间与费用。
+
+用已有最佳方法作为空配置。给出事先确定的 `target` 时，旧组合必须在本次复测达标且通过复核，才能直接采用。每个模型任务范围最多保留两个不同的成功组合，仍共享 32 条总限制。配置含义变化时更换范围。不要保存敏感内容。参见[实际测试](reviews/host-replay.md)。
 
 ## 持续与恢复
 

@@ -4,9 +4,10 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import sys
 import time
 from pathlib import Path
-from typing import Callable, Iterable
+from typing import Callable, Iterable, NamedTuple
 
 from loopseed_relay import _unsafe, project_status
 from one_shotted_io import write_json_atomic
@@ -45,6 +46,7 @@ def _load(path: Path) -> dict:
                 or set(row) != {"changes", "case", "before", "after"}
                 or not isinstance(row["changes"], list) or not 1 <= len(row["changes"]) <= 16
                 or not all(isinstance(x, str) and _NAME.fullmatch(x) for x in row["changes"])
+                or len(set(row["changes"])) != len(row["changes"])
                 or not isinstance(row["case"], str) or not re.fullmatch("[a-f0-9]{64}", row["case"])
                 or any(type(row[k]) is not int or not 0 <= row[k] < 2**63 for k in ("before", "after"))
                 or row["before"] <= row["after"]):
@@ -56,10 +58,38 @@ def _digest(value: str) -> str:
     return hashlib.sha256(value.encode()).hexdigest()
 
 
+class Observation(NamedTuple):
+    """Optional public diagnostic tags. Never include grader answers or raw traces."""
+    cost: int | None
+    tags: tuple[str, ...] = ()
+
+
+def host_turn(frame: dict) -> list:
+    """Exchange one JSON line with the active agent through a trusted local driver."""
+    print(json.dumps(frame, separators=(",", ":")), flush=True)
+    line = sys.stdin.readline(4097)
+    if not line or len(line) > 4096:
+        raise ValueError("Missing or oversized host response")
+    return json.loads(line)
+
+
+def _options(reply, allowed, count):
+    if not isinstance(reply, list) or len(reply) > count:
+        raise ValueError("Expected a bounded array of proposals")
+    for group in reply:
+        if (not isinstance(group, list) or not 1 <= len(group) <= len(allowed)
+                or not all(isinstance(x, str) and x in allowed for x in group)
+                or len(group) != len(set(group))):
+            raise ValueError("Proposal outside declared options")
+    return [frozenset(group) for group in reply]
+
+
 def probe(root: Path, scope: str, case: str, changes: Iterable[str],
-          evaluate: Callable[[frozenset[str]], int | None], *,
+          evaluate: Callable[[frozenset[str]], int | None | Observation], *,
           max_runs: int = 5, recall: bool = True, remember: bool = False,
-          seconds: float = 10.0) -> dict:
+          seconds: float = 10.0, propose: Callable[[dict], list] | None = None,
+          confirm: Callable[[frozenset[str]], bool] | None = None,
+          target: int | None = None) -> dict:
     """Replay a trusted local evaluator. None rejects a variant, lower integer wins.
 
     The empty set is the incumbent. The caller fixes the snapshots and checks,
@@ -76,25 +106,62 @@ def probe(root: Path, scope: str, case: str, changes: Iterable[str],
             or type(seconds) not in (float, int) or not 0 < seconds <= 300
             or type(remember) is not bool or type(recall) is not bool):
         raise ValueError("Invalid replay limits or memory switches")
+    if propose is not None and not callable(propose):
+        raise ValueError("Expected a trusted host callback")
+    if confirm is not None and not callable(confirm):
+        raise ValueError("Expected a trusted control check")
+    if target is not None and (type(target) is not int or target < 0 or
+                               propose is None or confirm is None):
+        raise ValueError("Early reuse requires a model, control and nonnegative target")
     start = time.monotonic()
     path = _file(root, remember)
-    key = _digest(json.dumps([scope, sorted(names)]))
     data = _load(path) if recall or remember else {}
-    prior = frozenset(data.get(key, {}).get("changes", ())) if recall else _EMPTY
-    if not prior.issubset(names):
-        raise ValueError("Unknown stored change")
+    primary = _digest(json.dumps([scope, sorted(names)]))
+    fallback = None
+    if propose is not None:
+        # Keep the last different success as well as the latest one. A specific
+        # recipe must not crowd out a general one on a narrower next task.
+        primary = _digest(json.dumps(["model-v1", scope]))
+        fallback = _digest(json.dumps(["model-previous-v1", scope]))
+    key = primary
+    prior = _EMPTY
+    if recall:
+        for slot in (primary, fallback):
+            if slot not in data:
+                continue
+            stored = frozenset(data[slot]["changes"])
+            if stored.issubset(names):
+                prior, key = stored, slot
+                break
+            if propose is None:
+                raise ValueError("Unknown stored change")
+            if not prior:
+                prior, key = stored.intersection(names), slot
     scores = {}
+    tags = {}
+    turns = 0
+    rejected = False
+    confirmed = None
+    tested = _EMPTY
+    # An independent check consumes an evaluation, even on rejection.
+    limit = max_runs if confirm is None else max(1, max_runs - 1)
     best = _EMPTY
     timed_out = False
 
     def run(ids):
         nonlocal best, timed_out
-        if ids in scores or len(scores) >= max_runs or timed_out:
+        if ids in scores or len(scores) >= limit or timed_out:
             return
         if time.monotonic() - start >= seconds:
             timed_out = True
             return
         value = evaluate(ids)
+        if isinstance(value, Observation):
+            value, signals = value
+            if (not isinstance(signals, tuple) or len(signals) > 8 or
+                    not all(isinstance(t, str) and _NAME.fullmatch(t) for t in signals)):
+                raise ValueError("Invalid diagnostic tags")
+            tags[ids] = signals
         if value is not None and (type(value) is not int or not 0 <= value < 2**63):
             raise ValueError("Expected nonnegative integer cost or None")
         scores[ids] = value
@@ -108,37 +175,95 @@ def probe(root: Path, scope: str, case: str, changes: Iterable[str],
         raise TimeoutError("No time left for a baseline")
     if scores[_EMPTY] is None:
         raise ValueError("Baseline failed a required check")
-    if prior:
-        run(prior)
-    # A failing combination need not invalidate every part. Bisect the hint
-    # once, then add changes to the best replay actually observed.
-    if prior and best == _EMPTY and len(prior) > 1:
-        ordered = [n for n in names if n in prior]
-        half = len(ordered) // 2
-        run(frozenset(ordered[:half]))
-        run(frozenset(ordered[half:]))
-    for name in names:
-        if len(scores) >= max_runs or timed_out:
-            break
-        if name not in best:
-            run(best | {name})
 
+    def trials():
+        return [dict(changes=sorted(ids), cost=v, **({"tags": list(tags[ids])} if ids in tags else {}))
+                for ids, v in scores.items()]
+
+    if propose is not None:
+        # A previous configuration can save a model turn only after a fresh
+        # local replay. A partial match cannot inherit the old score.
+        if target is not None and scores[best] > target and prior and (
+                len(prior) == len(data[key]["changes"])):
+            run(prior)
+        for stage, count in (("propose", 2), ("compose", 1)):
+            if target is not None and scores[best] <= target:
+                break
+            room = limit - len(scores)
+            if not room or timed_out or time.monotonic() - start >= seconds:
+                break
+            turns += 1
+            frame = dict(stage=stage, allowed=list(names), count=min(room, count),
+                         trials=trials(), prior=sorted(prior))
+            if prior:
+                row = data[key]
+                frame.update(previous_costs=[row["before"], row["after"]],
+                             same_case=row["case"] == _digest(case),
+                             partial=len(prior) != len(row["changes"]))
+            try:
+                options = _options(propose(frame), names, min(room, count))
+            except (ValueError, TimeoutError, EOFError, RecursionError):
+                rejected = True
+                break
+            if not options:
+                break
+            for ids in options:
+                run(ids)
+                if target is not None and scores[best] <= target:
+                    break
+        timed_out = timed_out or time.monotonic() - start >= seconds
+        if rejected:
+            best = _EMPTY
+    else:
+        if prior:
+            run(prior)
+        # A failing combination need not invalidate every part. Bisect the hint
+        # once, then add changes to the best replay actually observed.
+        if prior and best == _EMPTY and len(prior) > 1:
+            ordered = [n for n in names if n in prior]
+            half = len(ordered) // 2
+            run(frozenset(ordered[:half]))
+            run(frozenset(ordered[half:]))
+        for name in names:
+            if len(scores) >= limit or timed_out:
+                break
+            if name not in best:
+                run(best | {name})
+
+    if best and not timed_out and confirm is not None:
+        tested = best
+        confirmed = confirm(best)
+        if type(confirmed) is not bool:
+            raise ValueError("Control must return bool")
+        timed_out = time.monotonic() - start >= seconds
+        if not confirmed:
+            best = _EMPTY
     if timed_out:
         best = _EMPTY
     stale = prior and prior in scores and (
         scores[prior] is None or scores[prior] >= scores[_EMPTY])
     saved = False
-    if remember and not timed_out and (best or stale):
+    if propose is not None:
+        # Retire only a fully matched, disproved hint. Never persist unconfirmed gains.
+        stale = (prior and len(prior) == len(data[key]["changes"]) and
+                 (stale or (confirmed is False and tested == prior)))
+    promote = best and (propose is None or confirmed is True)
+    if remember and not timed_out and not rejected and (promote or (not best and stale)):
         if _file(root, True) != path or _load(path) != data:
             raise ValueError("Project or memory changed during replay")
-        data.pop(key, None)
+        if stale:
+            data.pop(key, None)
         if best:
-            data[key] = dict(changes=sorted(best), case=_digest(case),
-                             before=scores[_EMPTY], after=scores[best])
+            previous = data.pop(primary, None)
+            if fallback and previous and set(previous["changes"]) != best:
+                data.pop(fallback, None)
+                data[fallback] = previous
+            data[primary] = dict(changes=sorted(best), case=_digest(case),
+                                 before=scores[_EMPTY], after=scores[best])
         while len(data) > _LIMIT:
             del data[next(iter(data))]
         write_json_atomic(path, data)
         saved = True
     return dict(selected=sorted(best), recalled=sorted(prior), saved=saved,
-                timed_out=timed_out, runs=len(scores),
-                trials=[dict(changes=sorted(ids), cost=v) for ids, v in scores.items()])
+                timed_out=timed_out, runs=len(scores) + int(confirmed is not None),
+                turns=turns, rejected=rejected, confirmed=confirmed, trials=trials())

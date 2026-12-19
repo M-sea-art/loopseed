@@ -18,7 +18,7 @@ Use `.loopseed.md` at the project root for a vision that should survive the curr
 # LoopSeed
 
 ```loopseed-state
-version=0.10.0
+version=0.11.0
 mode=vision
 status=ACTIVE
 ```

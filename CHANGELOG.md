@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.0 — 2026-12-19
+
+- Let the active host propose and compose bounded configurations from measured contrasts. Keep ordinary replay by default. A verified prior can avoid model turns when it meets a declared target on fresh input. Reuse the existing store and preserve separate strict delivery checks.
+- [Historical patch and regression comparisons](docs/reviews/host-replay.md) report both wins and losses.
+
 ## 0.10.0 — 2026-12-19
 
 - Add an optional standard-library [method probe](skills/loopseed/scripts/loopseed_probe.py) with bounded evaluation, baseline retention, recombination and project-scoped recall. No new service or hook. [Ten-task comparison and limitations](docs/reviews/method-replay.md).

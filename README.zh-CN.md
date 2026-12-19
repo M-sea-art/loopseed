@@ -134,6 +134,8 @@ LoopSeed 会[试着改变自己的做法](skills/loopseed/references/ambition-ev
 
 有可重复的本地检查时，[内置 Python 函数](skills/loopseed/scripts/loopseed_probe.py)会先测原方法，再复测上次有效的组合。组合失效就拆开试，默认不写文件。[十项回放实测](docs/reviews/method-replay.md)列出了收益和退步。
 
+单个改动解决不了问题时，[当前模型](skills/loopseed/references/ambition-evolution.md#host-proposals)可以根据实测结果提出组合、调整方案。旧方法更好就保留。[真实开发对照](docs/reviews/host-replay.md)记录了普通算法胜出的案例。
+
 ## 在 Codex 里接着做
 
 运行中的 Codex Goal 可以承载跨轮工作。支持 Goal 命令时，可用 `/goal $loopseed <愿景>` 直接启动。需要跨会话时，模型在项目的 `.loopseed.md` 留下愿景、已经观察到的变化和仍值得探索的问题。下次打开时从实际作品接着判断。用户叫停或额度用尽时让出控制权。[状态和恢复约定](skills/loopseed/references/state-contract.md#vision)
