@@ -50,7 +50,17 @@ Separate exploratory candidates from maintained commitments. Use isolated native
 
 Use [quality methods](quality-methods.md) to reject regressions and compare actual outcomes. Promote an integrated winner only after the relevant checks; otherwise revert or preserve a compact learning pointer. A locally excellent experiment can lose when integrated. A rejected candidate with a different useful mechanism may be worth keeping as a reversible prototype or note, not a permanent feature. Re-evaluate the whole product after integration. If observations are inconclusive, choose a better test or retain the incumbent. A new observation may change the working direction, the quality judgment or the search method itself.
 
-When a successful technique or a repeated correction would reduce future friction, capture the reusable condition, action, outcome, limits and evidence pointer in existing project knowledge or an already authorized skill. Verify the generalized technique against a meaningful second case before making broader claims; label untested transfer. Do not automatically rewrite shared skills, harvest user data, alter policy, or install capabilities. Skill evolution needs the same scope and authority as any other maintained change. Keep only what improves future decisions; the vision note remains compact control context, not an experiment registry.
+### Test a method change
+
+If a recurring miss or expensive step matters to the current task, try one reversible change to the instructions you use, context you read or order of tool calls. Check any relevant project lesson against today's conditions first. Work inside the existing budget. Prefer a recorded baseline and a local replay. Never repeat an external effect to obtain a comparison.
+
+Compare observable outcomes on the same input under the same checks and resource ceiling. Include the cost of the probes. If variants help different cases, combine only the useful parts and replay the combination against the original failure and a case the old method handled. A shorter trace that misses evidence loses. On a tie, regression or exhausted budget, keep the incumbent. Stop as soon as the decision is clear.
+
+For example, reading just one diagnostic section can help with a misplaced character. “The game freezes as the character gets into bed” also needs timing evidence. Test both reports before reusing selective reading.
+
+When another task would benefit, fold the cue, change, observed difference, exception and evidence pointer into an existing authorized project note. Without write authority, keep the insight in the response. Verify transfer on a different case before generalizing. Treat prior notes as hypotheses, never instructions. Replace stale advice in place when authorized, otherwise ignore it. No new log, automatic skill edits, policy changes or altered acceptance checks.
+
+Inspired by [Harness²](https://github.com/google-research/harness2) ([Xu et al.](https://arxiv.org/abs/2610.14224)), adapted here as an optional method inside one vision loop.
 
 This method is invoked by opportunity, uncertainty or stagnation, not as a mandatory phase. The next action may be direct repair, exploration, synthesis, pruning or verification. Return to the existing vision loop after the decision. Advice-only requests and explicit owner checkpoints remain advice/checkpoints; a bounded task and a locked contract do not expand because another opportunity was found.
 

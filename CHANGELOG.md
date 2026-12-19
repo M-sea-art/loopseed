@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Adapt [Harness²](https://github.com/google-research/harness2) for recurring mistakes. Replay reversible method changes, check combined results and keep scoped lessons in existing notes. No new runtime, hook or state format.
+
 - Recognize direct natural-language LoopSeed calls. Select a professional method from the intended outcome and a discriminating observation, even for a short bounded request.
 - Scope strict and legacy execution hooks to a matching session. Existing runs without an owner remain readable. For authorized strict handoffs see [resume-hooks](skills/loopseed/references/state-contract.md#session-ownership).
 - Probe Windows Python candidates within a shared time budget. Keep the actual event for a single execution.

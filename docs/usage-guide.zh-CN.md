@@ -1,6 +1,6 @@
 ---
 loopseed_version: "0.9.0"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 update_policy: "required-on-every-version-upgrade"
 ---
 
@@ -81,6 +81,12 @@ $loopseed 每次打中目标都觉得整个画面顿了一下。给我一句能�
 同样的思路也能用在软件里。顾客看到两条订单，先核对交易记录，再决定要查重复提交还是重复显示。明确要求只给建议时，回答到此为止。已授权实施时，保留复现条件，做最小改动，比较原有行为和目标体验。
 
 [游戏打磨实例](../skills/loopseed/references/game-polish.md) · [评测记录](reviews/intent-elevation-behavior.md#cognitive-evolution-checks) · [致谢](../ACKNOWLEDGEMENTS.md#game-development-vocabulary)
+
+### 反复出错时，换个做法试一次
+
+直接说「loopseed，又漏了退款，拿上次的流水试一下更稳的核对方法」。保留旧结果，换一种查法，在相同条件下比较退款和正常交易。两种办法各有所长时，再验证组合后的结果。少读几行却漏掉退款，就沿用原办法。对照用本地记录，不能重新发起退款。
+
+只在已有授权和预算内做这件事。值得复用的例外可写回已有项目笔记，下次遇到相似问题先核对条件。只读任务直接在答复里说明。详见[方法对照](../skills/loopseed/references/ambition-evolution.md#test-a-method-change)。
 
 ## 持续与恢复
 

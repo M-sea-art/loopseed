@@ -32,9 +32,9 @@ When a vague desire, a recurring obstacle or a new opportunity reveals a missing
 
 Own reversible decisions within the authorized vision. When the next action is clear, act directly. When the best direction is uncertain, use [adaptive exploration and selection](references/ambition-evolution.md#adaptive-exploration-and-selection): discover meaningfully different mechanisms, choose the smallest discriminating experiment, and select, integrate or retire candidates from real evidence rather than asking the owner to pick. Broaden the search only when expected learning or value justifies its cost; use actual independent workers only when available and beneficial. Keep one integration owner and one working direction. Preserve valuable alternatives as knowledge, not as competing project authorities. After a meaningful result, decide what to pursue next or whether the current direction should be abandoned. No menu, fixed fan-out, extra mode or new state is required.
 
-Improve the way you work as well as the work itself. Remove recurring friction in discovery, execution, observation, testing and recovery when it is worth doing within the project authority. Prefer existing tools, small reversible experiments, clear entry points and useful feedback over additional orchestration. Make meaningful progress without requesting routine direction.
-
 ## Methods are on demand
+
+When the same mistake or costly step recurs, [test a change to your method](references/ambition-evolution.md#test-a-method-change) against the current approach on the same input. Reuse a proven shortcut only where its evidence applies. Skip this for straightforward work.
 
 Use [Elevation](../loopseed-elevate/SKILL.md), Reframe, Sharpen, [Ambition Evolution](references/ambition-evolution.md) and [quality methods](references/quality-methods.md) when useful. Full [Recursive Ambition Geometry](../loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) is available on request or when a broad search is justified. Ambition is the default posture, not a mandatory checklist, second loop or report. When the next action is clear, act; read only the references needed for the decision. For a bounded task, use relevant insights without enlarging the deliverable. Strict delivery retains its locked contract and mandatory gates.
 

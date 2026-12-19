@@ -1,6 +1,6 @@
 # Game polish / 游戏体验打磨
 
-Pick the symptom closest to the player's report. When the cause is already known, skip the fork. When it is unclear, use a single trace or a reversible comparison to decide which change is worth making. Respect the project's style, rules and scope. Treat the examples as hypotheses. Borrow the distinction, never the incidental setup. Start with the reported conditions and the simplest matching control.
+Read the relevant section and the closing verification guidance when the symptom is clear. If several symptoms overlap, follow each plausible section. If unsure, scan all three. Start with the reported conditions and the simplest matching control. When the cause is known, skip the fork. Otherwise use a single trace or reversible comparison. Treat the examples as hypotheses and preserve the project's style, rules and scope.
 
 - [A character looks out of place / 位置异常](#placement)
 - [An impact seems to stall everything / 卡顿与顿帧](#motion)

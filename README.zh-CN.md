@@ -128,6 +128,10 @@ $loopseed 新玩家到了第一个岔路口就不想再走了。请给我一个�
 
 感谢 **[Meta Alchemist（@meta_alchemist）](https://x.com/meta_alchemist/status/2132415643630579765)** 撰写的 95 个游戏开发术语指南，启发了这次升级。[完整致谢与来源](ACKNOWLEDGEMENTS.md#game-development-vocabulary)
 
+### 同一个错误又出现了怎么办？
+
+LoopSeed 会[试着改变自己的做法](skills/loopseed/references/ambition-evolution.md#test-a-method-change)。比如，排查弟子睡歪了，只看位置一节就够。但弟子一上床画面就卡住，还得查时序。新方法要能处理这两种情况，才值得沿用。已有的项目笔记可以顺手记下这个例外。这里借鉴了 [Harness²](https://github.com/google-research/harness2)，无需安装服务或增加固定步骤。
+
 ## 在 Codex 里接着做
 
 运行中的 Codex Goal 可以承载跨轮工作。支持 Goal 命令时，可用 `/goal $loopseed <愿景>` 直接启动。需要跨会话时，模型在项目的 `.loopseed.md` 留下愿景、已经观察到的变化和仍值得探索的问题。下次打开时从实际作品接着判断。用户叫停或额度用尽时让出控制权。[状态和恢复约定](skills/loopseed/references/state-contract.md#vision)
