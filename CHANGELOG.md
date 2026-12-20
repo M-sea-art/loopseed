@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.1 — 2026-12-20
+
+- Check where an apparently successful change could miss the intended outcome. Use a real contrast to challenge the proposed method, including on resume and in advice. Keep direct edits direct. [Paired observations and limits](docs/reviews/decision-contrast.md).
+
 ## 0.11.0 — 2026-12-19
 
 - Let the active host propose and compose bounded configurations from measured contrasts. Keep ordinary replay by default. A verified prior can avoid model turns when it meets a declared target on fresh input. Reuse the existing store and preserve separate strict delivery checks.

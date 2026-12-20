@@ -376,6 +376,7 @@ class HookTests(unittest.TestCase):
                 self.assertIn("When continuing that vision", message)
                 self.assertIn("intrinsic ambition", message)
                 self.assertIn("verifiable next action", message)
+                self.assertIn("miss the user outcome", message)
                 self.assertIn("Act directly when clear", message)
                 self.assertIn("explore materially different mechanisms", message)
                 self.assertIn("select with evidence", message)

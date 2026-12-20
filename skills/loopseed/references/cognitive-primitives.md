@@ -10,7 +10,7 @@ The [starter catalog](cognitive-primitives-catalog.md) is a small bilingual disc
 
 Useful occasions: a vague aspiration ("make it feel alive"), unexplained friction, stagnation, repetitive solutions, a tradeoff accepted without question, or meaningful progress that makes new possibilities visible. The actual project, user intent and observed behavior come first; vocabulary is not the starting constraint.
 
-- Identify what the user is trying to achieve and what the real artifact reveals. Find a specific missing mechanism, distinction or quality. If the next action is already clear, skip this method.
+- Identify what the user is trying to achieve and what the real artifact reveals. Find a specific missing mechanism, distinction or quality. Skip discovery when the requested edit itself settles the goal.
 - Look for the smallest useful set of concepts, including neighboring disciplines where appropriate. Start with the catalog or real professional sources; verify unfamiliar terms and concrete claims against primary materials where available. Distinguish established meaning, analogous transfer and speculation; explain the failure point of an analogy. Do not invent a source or use jargon as decoration.
 - Translate each useful concept into the consequence the owner can understand: what becomes possible, why it matters now, and which decision or experiment changes. Combine complementary ideas; do not generate a list just to exhaust the catalog.
 - Synthesize a short, outcome-led ambition. An order-of-magnitude challenge, dramatic simplification or apparently incompatible pair of qualities can be a useful provocation. State what must not be lost. If using numbers, define a baseline, units and meaningful comparison before judging results. A challenge is not a forecast, achieved result or new acceptance gate.
@@ -20,15 +20,15 @@ Use the user's language; keep the original technical term when it makes future s
 
 ## From a suggested fix to a useful observation
 
-“Add more rooms” might express a wish for surprise. If the user requires more rooms, deliver them. If they want variety and the count is a suggestion, compare two routes under one seed first. Identical choices point to incentives. Different choices hidden behind indistinguishable entrances point to visual cues. Verify with a second seed before generalizing.
+An obvious fix can hide a weak test. Ask where the usual measure and the intended outcome can disagree. Use the nearest real case that separates them, even when the current tests pass.
 
-“Make this chart more impressive” might mean a reader cannot see the turning point. Check the decision the reader needs to make. If the trend is hidden, test a simpler comparison at the original scale. If the claim changes with the time window, address the evidence before styling. Preserve the data and avoid implying causality.
+“Make the dungeon worth replaying.” Stable doors and working traps can coexist with one dominant tactic. Replay both approaches from one save with equal rewards. Compare rushing and luring on each, then vary just the party's stamina. Does the better move switch for an observable reason? Disable the suspected interaction to check attribution. If tactics already differ, test whether players can anticipate that before committing. A replay cannot establish that people want another run.
 
-Use the smallest relevant method. If a direct edit already answers the request, make it. If no observation is possible, label the assumption and give the discriminating check within the requested scope.
+“Make this chart clearer.” Try the decision on either side of a reporting boundary. If a partial week reverses the trend, compare equal windows before restyling. If the conclusion holds but readers miss it, test visual emphasis instead. Without reader evidence, label the prediction.
 
 ## Find the first useful distinction / 按问题选方法
 
-Choose the row whose observation would change the work. Follow a neighboring link only if the first check leaves a specific question open. Skip the table when the next action is clear.
+Choose the row whose observation would change the work. Follow a neighboring link only if the first check leaves a specific question open. Skip the table if you already know what observation matters.
 
 | Symptom / 现象 | Where to start | What changes the decision |
 |---|---|---|

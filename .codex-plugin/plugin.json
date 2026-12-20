@@ -1,6 +1,6 @@
 {
   "name": "loopseed",
-  "version": "0.11.0",
+  "version": "0.11.1",
   "description": "Give a coding agent a vision. It discovers what to improve, builds and tests changes, and uses real feedback to decide what to pursue next.",
   "author": {
     "name": "M-sea-art",

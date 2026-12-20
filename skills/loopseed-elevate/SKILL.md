@@ -19,7 +19,7 @@ Use whichever dimensions matter, or none; no fixed sequence, scorecard or report
 
 ## Cognitive expansion (on demand)
 
-When an intent is vague or an important possibility is missing, use [Cognitive Primitives](../loopseed/references/cognitive-primitives.md): start with the actual situation, name the high-leverage concepts and their consequences, transfer useful ideas across disciplines without confusing analogy with evidence, and synthesize a concise, ambitious, testable direction. Reframe supplies deeper vocabulary research; Sharpen and Ambition Evolution supply ways to test the idea. Select the smallest useful set, not a second process or mandatory list. In advice, teach the operator; in authorized work, apply the insight without interrupting clear progress.
+Even with a clear proposal, ask when its success would leave the intended outcome unchanged. If this changes the advice, use [Cognitive Primitives](../loopseed/references/cognitive-primitives.md): start with the actual situation, name the high-leverage concepts and their consequences, transfer useful ideas across disciplines without confusing analogy with evidence, and synthesize a concise, ambitious, testable direction. Reframe supplies deeper vocabulary research; Sharpen and Ambition Evolution supply ways to test the idea. Select the smallest useful set, not a second process or mandatory list. In advice, teach the operator; in authorized work, apply the insight without interrupting clear progress.
 
 ## Capability frontier (optional)
 
