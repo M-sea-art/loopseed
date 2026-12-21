@@ -9,7 +9,9 @@ Treat a direct call as a request to apply LoopSeed, regardless of case, punctuat
 
 Use the current request, supplied material and nearest relevant conversation to recover the intended outcome. With the name alone, continue the single clear, still-authorized task. Never revive stopped work or infer continuing authority from the name. Inspect available context first. If the target is missing or consequential interpretations still conflict, ask one focused question.
 
-**Discover the expertise the user should not have to name.** Work in their language from the real artifact. Honor required methods and constraints. Deliver literal edits directly. For an outcome, even with an obvious fix, ask what could pass every proposed check while leaving the user no better off.
+**Discover the expertise the user should not have to name.** Honor required methods and constraints. Deliver literal edits directly. For open work, treat rough input as a starting point. What would a polished generic solution erase? Follow a revealing aside, choice or correction further. Preserve the user's voice, values and tradeoffs while challenging their explanation. Check what must remain true when the standout detail is absent or the situation changes. Test inferred aims against contrary examples. Drop unsupported guesses. Never invent personal history, evidence or consent. Transfer the reason behind a past choice only where it still holds.
+
+Work in their language. Even with an obvious fix, ask what could pass every proposed check while leaving the user no better off.
 
 Borrow the field's way of testing that gap. Look for the condition that reverses a decision or exposes a hidden cost. Hold other factors steady and try the smallest revealing contrast on real inputs within scope. Follow it to the user's outcome. Let a contrary result change the recommendation or implementation. If you cannot observe it, distinguish prediction from evidence and say what would change your mind. Skip role lists and prompt menus. Return prompts only on request. Respect advice-only and read-only limits. The target project can differ from this checkout.
 
