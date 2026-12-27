@@ -41,7 +41,7 @@ Try `loopseed fix the double payout` or `这段太硬了，LoOpSeEd`. Use the na
 |---|---|---|
 | A continuing project vision | `$loopseed Make the first round worth playing again.` | The agent chooses subsequent improvements within the authorization. An owner stop, exhausted allowance or genuine external blocker ends the run. |
 | A bounded change | `$loopseed Fix the hand disappearing after a saved game is loaded.` | The agent delivers after checking that the hand survives a real save and reload. |
-| Formal acceptance of a deliverable | `$loopseed one-shotted Deliver a playable slice with verified save, reload and restart.` | The strict runtime issues a receipt for the bound candidate after its required hard floors and quality bars pass independent verification. |
+| Formal acceptance of a deliverable | `$loopseed one-shotted Deliver a playable slice with verified save, reload and restart.` | The strict runtime issues a receipt once every required hard floor and quality bar has a recorded pass from its assigned verifier, bound to the exact candidate. [What the receipt proves](#what-a-verified-receipt-proves) |
 
 `$loopseed` can also return advice: ask it to discover professional directions, let you choose, or synthesize an ambition. No execution follows advice alone.
 
@@ -145,7 +145,14 @@ A running Codex Goal can carry a vision across turns. On a surface with the Goal
 
 ## Quality and delivery
 
-When an actual question calls for a reference, a fresh critic or a blind comparison, the agent can use that method. Choosing One-Shotted explicitly brings in its full delivery protocol, including first-hand evidence for the running product, commit and artifact binding, recovery, and independent verification. Existing active One-Shotted runs follow their recorded protocol. [Quality methods](skills/loopseed/references/quality-methods.md) · [One-Shotted guide](skills/loopseed/references/one-shotted-mode.md)
+When an actual question calls for a reference, a fresh critic or a blind comparison, the agent can use that method. Choosing One-Shotted explicitly brings in its full delivery protocol, including first-hand evidence for the running product, commit and artifact binding, recovery, and checks assigned to a verifier other than the implementation owner. Existing active One-Shotted runs follow their recorded protocol. [Quality methods](skills/loopseed/references/quality-methods.md) · [One-Shotted guide](skills/loopseed/references/one-shotted-mode.md)
+
+### What a VERIFIED receipt proves
+
+- **It proves** that each required gate has a recorded pass for the same commit and artifact. For a command gate, the recorded command ran and exited with code zero. For a human or visual gate, the evidence file exists and its hash is stored.
+- **It does not prove** that the check was a good test of the written criterion. A script that only prints `verified` also exits with code zero. Verifier names are declared by whoever runs the CLI. They must differ from the implementation owner, but nothing authenticates who is behind them.
+
+Before relying on a receipt, read the recorded commands and evidence, and confirm that each check fails on a version you know is broken.
 
 <details>
 <summary>Explore vision prompts, elevation and autonomous selection</summary>
@@ -190,6 +197,7 @@ python -m json.tool .codex-plugin/plugin.json >/dev/null
 find skills/loopseed/schemas skills/loopseed/templates -name '*.json' -print0 \
   | xargs -0 -n1 python -m json.tool >/dev/null
 python tools/verify_usage_guide_version.py
+python tools/verify_skill_version.py --base origin/main
 python -m compileall -q hooks skills/loopseed/scripts tests tools
 python -m unittest discover -s tests -v
 ```
