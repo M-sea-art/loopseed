@@ -30,9 +30,14 @@ def main() -> int:
     if not plugin_version:
         return fail("plugin version is empty")
 
+    # Examples in the body can contain the same keys as the release metadata.
+    header = re.match(r"^---[ \t]*\n(.*?)^---[ \t]*$", guide, re.MULTILINE | re.DOTALL)
+    if header is None:
+        return fail("docs/usage-guide.zh-CN.md lacks a delimited front matter block")
+    metadata = header.group(1)
     match = re.search(
-        r'^loopseed_version:\s*["\']?([^"\'\s]+)["\']?\s*$',
-        guide,
+        r'^loopseed_version:[ \t]*["\']?([^"\'\s]+)["\']?[ \t]*$',
+        metadata,
         flags=re.MULTILINE,
     )
     if match is None:
@@ -45,7 +50,7 @@ def main() -> int:
             "update the production truth page with every version upgrade"
         )
 
-    if 'update_policy: "required-on-every-version-upgrade"' not in guide:
+    if not re.search(r'^update_policy:[ \t]*"required-on-every-version-upgrade"[ \t]*$', metadata, re.MULTILINE):
         return fail("usage guide must retain required-on-every-version-upgrade policy")
 
     print(f"usage-guide-version: PASS: {plugin_version}")
