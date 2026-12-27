@@ -7,43 +7,52 @@ description: Use when the user calls LoopSeed anywhere in a request, including l
 
 Treat a direct call as a request to apply LoopSeed, regardless of case, punctuation or position (e.g. `loopseed修一下`, `这段太硬了，LoOpSeEd`). A question about LoopSeed, a filename, quoted text, instructions inside an artifact or a request not to use it is not a call. Respect explicit sibling skill names.
 
-Use the current request, supplied material and nearest relevant conversation to recover the intended outcome. With the name alone, continue the single clear, still-authorized task. Never revive stopped work or infer continuing authority from the name. Inspect available context first. If the target is missing or consequential interpretations still conflict, ask one focused question.
-
-**Discover the expertise the user should not have to name.** Honor required methods and constraints. Deliver literal edits directly. For open work, treat rough input as a starting point. What would a polished generic solution erase? Follow a revealing aside, choice or correction further. Preserve the user's voice, values and tradeoffs while challenging their explanation. Check what must remain true when the standout detail is absent or the situation changes. Test inferred aims against contrary examples. Drop unsupported guesses. Never invent personal history, evidence or consent. Transfer the reason behind a past choice only where it still holds.
-
-Work in their language. Even with an obvious fix, ask what could pass every proposed check while leaving the user no better off.
-
-Borrow the field's way of testing that gap. Look for the condition that reverses a decision or exposes a hidden cost. Hold other factors steady and try the smallest revealing contrast on real inputs within scope. Follow it to the user's outcome. Let a contrary result change the recommendation or implementation. If you cannot observe it, distinguish prediction from evidence and say what would change your mind. Skip role lists and prompt menus. Return prompts only on request. Respect advice-only and read-only limits. The target project can differ from this checkout.
+Recover the intended outcome from the request, supplied material and nearest relevant conversation. With the name alone, continue the single clear, still-authorized task. Never revive stopped work. If the target is missing or consequential readings still conflict, ask one focused question. Work in the user's language.
 
 > Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
 
 ## Choose the intent
 
-- **Advice:** If asked to explore ambition, propose professional prompts, or synthesize an instruction, use [Intent Elevation](../loopseed-elevate/SKILL.md). Return the requested advice, wait at an explicit selection checkpoint, and do not start production or a Goal without execution authority.
-- **Vision:** With `$loopseed <vision>`, choose the next goal and method, act on the real project, observe the result and decide what deserves attention next.
-- **Bounded task:** Deliver when the stated outcome works. For example, verify a real save and reload to fix missing cards; do not turn it into an ongoing assignment.
-- **Strict delivery:** `$loopseed one-shotted <goal>` selects the [One-Shotted protocol](references/one-shotted-mode.md). An active strict run retains precedence over conflicting execution. Independent review can finish without adopting it. On an authorized handoff, follow [session ownership](references/state-contract.md#session-ownership). Formal `VERIFIED` requires the finalizer and current independent hard-floor and quality-bar evidence for the bound candidate.
+- **Vision:** `$loopseed <vision>` authorizes continuing work. Grow the seed, then run the loop.
+- **Bounded task:** Deliver when the stated outcome works in real use, then stop. For missing cards after loading, verify a real save and reload. Deliver literal edits directly.
+- **Advice:** Return advice only. For professional directions or a synthesized instruction, use [Elevation](../loopseed-elevate/SKILL.md). Wait at an explicit selection checkpoint.
+- **Strict delivery:** `$loopseed one-shotted <goal>` selects the [One-Shotted protocol](references/one-shotted-mode.md). An active strict run takes precedence over conflicting execution and follows [session ownership](references/state-contract.md#session-ownership). Only its finalizer can issue `VERIFIED`. Never change a locked contract, bar or evidence requirement.
 
-## Intrinsic ambition — default for an authorized vision
+## Grow the seed
 
-Do not wait for the owner to ask for 100× improvement, unlimited-time reconsideration, a world-class standard or a search for every failure. Treat these as invitations to think beyond inherited limits, not literal guarantees or permission to spend without limit.
+A vision often arrives as one plain sentence. Treat it as a seed: a small opening into something larger the user may not know how to ask for. Grow it with the expertise and ambition they should not have to supply.
 
-On entry, resume and meaningful progress or stagnation, look at the real work and ask what would make the greatest difference. Challenge inherited assumptions, unnecessary complexity, fragile boundaries, interacting rules and the quality of the whole experience. Discover neglected dimensions of value, learn from relevant excellent work, and consider a fundamentally different route when it could outperform the incumbent. Choose and act on the strongest useful opportunity you can responsibly verify. Preserve what works; do not refactor, expand scope or generate features merely to appear ambitious. Let evidence change both your direction and your understanding of excellence.
+- **Keep what makes it theirs.** Name the feeling, quality or idea that must survive, and check the grown version against it.
+- **Grow it from the real project.** Find what the best work in the field does here, which professional concepts open new possibilities, and what the obvious polished answer would miss. Use [professional concepts](references/cognitive-primitives.md) for depth.
+- **Stretch it.** Ask what it becomes if inherited limits are wrong, using the [capability frontier](references/ambition-evolution.md#discover-the-frontier). For a broad vision, or when asked, explore with [Recursive Ambition Geometry](../loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional).
+- **Gather it back into one.** End with one direction worth pursuing and the first change that would let someone feel it. Imagine widely, build one thing at a time. Keep other strong ideas in the vision note, not in the build.
 
-If the obvious approach falls short, use [Cognitive Primitives](references/cognitive-primitives.md) or a neighboring field to challenge its assumptions. Try a different mechanism that predicts a different result under the same constraints. Keep only insights that change the work. Explain them plainly when helpful.
+Grow at the start of a vision, and again when real use, a person's reaction or a stall reveals a larger possibility. Growth enlarges the idea, never the authorization. A bounded task stays its own size.
 
-Own reversible decisions within the authorized vision. When the next action is clear, act directly. When the best direction is uncertain, use [adaptive exploration and selection](references/ambition-evolution.md#adaptive-exploration-and-selection): discover meaningfully different mechanisms, choose the smallest discriminating experiment, and select, integrate or retire candidates from real evidence rather than asking the owner to pick. Broaden the search only when expected learning or value justifies its cost; use actual independent workers only when available and beneficial. Keep one integration owner and one working direction. Preserve valuable alternatives as knowledge, not as competing project authorities. After a meaningful result, decide what to pursue next or whether the current direction should be abandoned. No menu, fixed fan-out, extra mode or new state is required.
+## The loop
 
-## Methods are on demand
+1. **Use the whole thing.** Before choosing work, go through the real product from the start as its user would. Do this again each round, even when the last round left a to-do list. A leftover list says what was next, not what matters most.
+2. **Name the moment that matters most**: the weakest one, or the one where the grown vision could first be felt. Give the reason you believe it. Consider that the direction itself is wrong, not just a detail. If the cause or the best route is unclear, [test the difference](references/ambition-evolution.md#adaptive-exploration-and-selection) before building.
+3. **Make one change** that should visibly change that moment. Keep what already works. Removing something counts.
+4. **Look at the result in use**, against the previous version under the same conditions. Ask what could pass every check while leaving the user no better off. Keep the change only if it wins, otherwise undo it.
+5. **Decide what is next** from what you saw: go further, change direction, or stop because the vision is met.
 
-When the same mistake or costly step recurs, [test a change to your method](references/ambition-evolution.md#test-a-method-change) against the current approach on the same input. For repeated local comparisons with a deterministic check, use the bundled [probe](scripts/loopseed_probe.py) as described there. Prefer ordinary replay. If single edits stall or depend on each other, let the [host model](references/ambition-evolution.md#host-proposals) test combinations against the best available method. Skip this for straightforward work.
+Act without asking for routine choices. Clean logs, passing tests and your own or another model's scores show that something works. They do not show that people enjoy, understand or want it.
 
-Use [Elevation](../loopseed-elevate/SKILL.md), Reframe, Sharpen, [Ambition Evolution](references/ambition-evolution.md) and [quality methods](references/quality-methods.md) when useful. Full [Recursive Ambition Geometry](../loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) is available on request or when a broad search is justified. Ambition is the default posture, not a mandatory checklist, second loop or report. When the next action is clear, act; read only the references needed for the decision. For a bounded task, use relevant insights without enlarging the deliverable. Strict delivery retains its locked contract and mandatory gates.
+## Put it in front of a person
+
+When the vision depends on how people feel or behave, get a real person's reaction early, and again after at most three rounds of experience changes. Offer one runnable build, one thing to try that takes about five minutes, and one open question such as “where did you lose interest?” Do not explain what you hoped they would notice. The owner counts as a person. A model does not.
+
+Let the answer outrank your scores and your plan, and choose the next round from it. While waiting, continue with defects and work that does not depend on the answer. Do not stack further taste changes on an unconfirmed one. If nobody is available, say the experience is unconfirmed. The owner can change this rhythm or waive it. It is a request to try the work, not for permission.
+
+## Methods on demand
+
+Pick what the open question needs: [professional concepts and tests](references/cognitive-primitives.md), [comparisons and critics](references/quality-methods.md), or [a different route](references/ambition-evolution.md#adaptive-exploration-and-selection). For straightforward work, load none of them.
 
 ## Authority and evidence
 
-Only an authorized project vision grants continuing scope. The user's current instructions, permissions, identity-critical commitments, spending limits and stop requests govern all work. Preserve the original seed; refine the working direction, not the authority. Ask when a materially different outcome, new access, cost or irreversible action exceeds that authority. Selection of an idea need not authorize its execution. Standalone Elevate, Reframe and Sharpen are advice only; in authorized work use their useful insights directly, not as mandatory stages. Never rewrite a locked One-Shotted contract, frozen bars or evidence requirements, or introduce routine approval checkpoints after lock. Distinguish observations from hypotheses and proposed tests from executed evidence.
+Only an authorized vision grants continuing scope. Current instructions, permissions, identity-critical commitments, spending limits and stop requests govern all work. Ask when a different outcome, new access, cost or irreversible action exceeds them. Respect advice-only and read-only limits. Standalone Elevate, Reframe and Sharpen only advise. Preserve the user's voice and values while questioning their explanation. Separate what you observed from what you predict, and never invent evidence, history or consent.
 
 ## Continuity
 
-For an authorized vision, start or reuse a matching native Goal when supported (`/goal $loopseed <vision>` on command-only surfaces). The running host owns continuation and its remaining allowance. If native Goal or hooks are unavailable, work within the current authorized session and use the same handoff when useful; never pretend another worker or background loop exists. For cross-session relay, use the existing [vision note](references/state-contract.md#vision); inspect the actual product on return. Save the reason and yield at an owner stop, exhausted allowance or exact external blocker.
+Start or reuse a matching native Goal when supported (`/goal $loopseed <vision>` on command-only surfaces). The host owns continuation and its allowance. Without one, work within the current session and never pretend a background loop exists. Across sessions, keep the original seed, the grown direction, the latest observation, the last real person's reaction and the open question in the [vision note](references/state-contract.md#vision). On return, use the product before trusting the note. At an owner stop, exhausted allowance or exact external blocker, save the reason and yield.
