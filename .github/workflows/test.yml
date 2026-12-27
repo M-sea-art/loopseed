@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -23,6 +25,12 @@ jobs:
             | xargs -0 -n1 python -m json.tool > /dev/null
       - name: Validate production usage guide version
         run: python tools/verify_usage_guide_version.py
+      - name: Require a new version when skills change
+        if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+        env:
+          # A pull request checks out a merge commit whose first parent is the base branch.
+          BASE: ${{ github.event_name == 'pull_request' && 'HEAD^1' || github.event.before }}
+        run: python tools/verify_skill_version.py --base "$BASE"
       - name: Compile Python
         run: python -m compileall -q hooks skills/loopseed/scripts tests tools
       - name: Run tests

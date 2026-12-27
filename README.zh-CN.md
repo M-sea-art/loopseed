@@ -41,7 +41,7 @@ $loopseed 让玩家打完第一局，就想再开一局。
 |---|---|---|
 | 给项目一个长期愿景 | `$loopseed 让玩家打完第一局，就想再开一局。` | 模型在授权内继续寻找值得做的事。用户叫停、额度耗尽或出现确切外部阻塞时，保存进度并说明原因。 |
 | 完成一个具体任务 | `$loopseed 修好读档后丢失手牌。` | 实际存档、读档，确认恢复手牌后交付。 |
-| 正式验收成品 | `$loopseed one-shotted 交付可玩的切片，并独立验收存档、读档和重开。` | 对绑定版本的硬门槛和质量标杆完成独立验证，由严格模式生成验收记录。 |
+| 正式验收成品 | `$loopseed one-shotted 交付可玩的切片，并独立验收存档、读档和重开。` | 每项必需的硬门槛和质量标杆，都由指定的验收者对同一绑定版本记录通过后，严格模式才生成验收回执。[回执能证明什么](#verified-回执能证明什么) |
 
 `$loopseed` 也能只提供建议，例如：根据项目全局自拟十条专业指令供我选择，再综合为一条雄心指令。选择或综合本身不授权执行。
 
@@ -142,7 +142,14 @@ LoopSeed 会[试着改变自己的做法](skills/loopseed/references/ambition-ev
 
 ## 质量方法与严格交付
 
-实际问题需要时，模型可以选择参考标杆、独立评审或盲测。显式选择 One-Shotted 后，按完整协议检查运行中的成品、绑定代码与产物，并独立验证。已有严格任务按原协议恢复。[质量方法](skills/loopseed/references/quality-methods.md) · [中文使用指南](docs/usage-guide.zh-CN.md) · [One-Shotted 协议](skills/loopseed/references/one-shotted-mode.md)
+实际问题需要时，模型可以选择参考标杆、独立评审或盲测。显式选择 One-Shotted 后，按完整协议检查运行中的成品、绑定代码与产物，并把验收指派给实现负责人以外的验收者。已有严格任务按原协议恢复。[质量方法](skills/loopseed/references/quality-methods.md) · [中文使用指南](docs/usage-guide.zh-CN.md) · [One-Shotted 协议](skills/loopseed/references/one-shotted-mode.md)
+
+### VERIFIED 回执能证明什么
+
+- **能证明：** 每个必需关口都有通过记录，且对应同一个提交和同一份产物。命令类关口，记录中的命令确实运行过，退出码为 0。人工或视觉类关口，证据文件存在，并保存了哈希。
+- **不能证明：** 检查真的测到了写下的验收标准。只打印 `verified` 的脚本，退出码同样是 0。验收者名字由运行 CLI 的一方填写，必须与实现负责人不同，但系统不认证背后是谁。
+
+采信回执前，先看记录里的命令和证据，再确认每项检查遇到已知的坏版本时会失败。
 
 <details>
 <summary>深入了解愿景、升维与自主探索</summary>
@@ -187,6 +194,7 @@ python -m json.tool .codex-plugin/plugin.json >/dev/null
 find skills/loopseed/schemas skills/loopseed/templates -name '*.json' -print0 \
   | xargs -0 -n1 python -m json.tool >/dev/null
 python tools/verify_usage_guide_version.py
+python tools/verify_skill_version.py --base origin/main
 python -m compileall -q hooks skills/loopseed/scripts tests tools
 python -m unittest discover -s tests -v
 ```
