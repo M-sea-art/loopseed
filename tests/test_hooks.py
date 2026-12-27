@@ -374,12 +374,10 @@ class HookTests(unittest.TestCase):
                 message = context["hookSpecificOutput"]["additionalContext"]
                 self.assertIn(".loopseed.md", message)
                 self.assertIn("When continuing that vision", message)
-                self.assertIn("intrinsic ambition", message)
+                self.assertIn("use the current product", message)
                 self.assertIn("verifiable next action", message)
+                self.assertIn("real person's reaction", message)
                 self.assertIn("miss the user outcome", message)
-                self.assertIn("Act directly when clear", message)
-                self.assertIn("explore materially different mechanisms", message)
-                self.assertIn("select with evidence", message)
                 self.assertIn("owner stop or exhausted budget", message)
             self.assertIsNone(run_hook("stop_continue.py", nested, session_id="bounded-task"))
 
@@ -400,7 +398,7 @@ class HookTests(unittest.TestCase):
             write_vision(root, after="RUN-old")
             context = run_hook("session_start.py", root)["hookSpecificOutput"]["additionalContext"]
             self.assertIn("One-Shotted", context)
-            self.assertNotIn("intrinsic ambition", context)
+            self.assertNotIn("real person's reaction", context)
             self.assertNotIn("explore materially different mechanisms", context)
             self.assertIn("REPAIR", run_hook("stop_continue.py", root)["reason"])
 

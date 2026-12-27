@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.12.0 — 2026-12-27
+
+- Focus the core on one loop: use the whole product, find the weakest moment, make one change, compare it in use and decide what is next.
+- Ask a real person to try the work early, and again after at most three rounds of experience changes. Their answer chooses the next round. Model scores and passing checks cannot stand in for it.
+- Remove the method probe, host proposals and their replay tools. Their own comparisons showed [mixed results](https://github.com/M-sea-art/loopseed/blob/62c71fd/docs/reviews/method-replay.md) and [no measured gain in correctness](https://github.com/M-sea-art/loopseed/blob/62c71fd/docs/reviews/host-replay.md). The short written method for recurring mistakes stays. Existing `.loopseed/methods.json` files are no longer read and can be deleted.
+- Remove Recursive Ambition Geometry and the capability-frontier exercises. Elevate, Reframe and Sharpen remain available for advice.
+- Strict delivery is unchanged. The effect of this version on real projects has not been measured yet.
+
 ## 0.11.1 — 2026-12-20
 
 - Check where an apparently successful change could miss the intended outcome. Use a real contrast to challenge the proposed method, including on resume and in advice. Keep direct edits direct. [Paired observations and limits](docs/reviews/decision-contrast.md).
@@ -7,11 +15,11 @@
 ## 0.11.0 — 2026-12-19
 
 - Let the active host propose and compose bounded configurations from measured contrasts. Keep ordinary replay by default. A verified prior can avoid model turns when it meets a declared target on fresh input. Reuse the existing store and preserve separate strict delivery checks.
-- [Historical patch and regression comparisons](docs/reviews/host-replay.md) report both wins and losses.
+- [Historical patch and regression comparisons](https://github.com/M-sea-art/loopseed/blob/62c71fd/docs/reviews/host-replay.md) report both wins and losses.
 
 ## 0.10.0 — 2026-12-19
 
-- Add an optional standard-library [method probe](skills/loopseed/scripts/loopseed_probe.py) with bounded evaluation, baseline retention, recombination and project-scoped recall. No new service or hook. [Ten-task comparison and limitations](docs/reviews/method-replay.md).
+- Add an optional standard-library [method probe](https://github.com/M-sea-art/loopseed/blob/62c71fd/skills/loopseed/scripts/loopseed_probe.py) with bounded evaluation, baseline retention, recombination and project-scoped recall. No new service or hook. [Ten-task comparison and limitations](https://github.com/M-sea-art/loopseed/blob/62c71fd/docs/reviews/method-replay.md).
 
 - Adapt [Harness²](https://github.com/google-research/harness2) for recurring mistakes. Replay reversible method changes, check combined results and keep scoped lessons in existing notes. The prose workflow still works without the optional helper.
 

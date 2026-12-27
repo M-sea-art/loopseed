@@ -18,6 +18,16 @@ LoopSeed 是一套让编程智能体围绕长期愿景自主推进项目的技�
 $loopseed 让玩家打完第一局，就想再开一局。
 ```
 
+## 循环怎么走
+
+1. **完整用一遍**：像使用者那样，从头体验作品。
+2. **找到最弱的一刻**：它最妨碍愿景实现，也可能说明方向本身错了。
+3. **只做一处改动**：放回实际使用中，和上一版比较。没有更好就撤回。
+4. **请真人试**：尽早请一位真人试五分钟左右，之后体验改动最多三轮就再试一次。
+5. **由结果决定下一步**。
+
+测试通过、模型打高分，只能说明东西能用。值不值得再来一次，只有人能回答。多久请你试一次，可以调整，也可以关掉。
+
 ## 同一句话，两种返航
 
 两次独立的 Codex 会话从同一份潜水游戏出发，都收到了上面这句话。原版里，玩家把收获带回港口，下一趟出海却没什么变化。
@@ -130,11 +140,7 @@ $loopseed 新玩家到了第一个岔路口就不想再走了。请给我一个�
 
 ### 同一个错误又出现了怎么办？
 
-LoopSeed 会[试着改变自己的做法](skills/loopseed/references/ambition-evolution.md#test-a-method-change)。比如，排查弟子睡歪了，只看位置一节就够。但弟子一上床画面就卡住，还得查时序。新方法要能处理这两种情况，才值得沿用。已有的项目笔记可以顺手记下这个例外。这里借鉴了 [Harness²](https://github.com/google-research/harness2)，无需安装服务或增加固定步骤。
-
-有可重复的本地检查时，[内置 Python 函数](skills/loopseed/scripts/loopseed_probe.py)会先测原方法，再复测上次有效的组合。组合失效就拆开试，默认不写文件。[十项回放实测](docs/reviews/method-replay.md)列出了收益和退步。
-
-单个改动解决不了问题时，[当前模型](skills/loopseed/references/ambition-evolution.md#host-proposals)可以根据实测结果提出组合、调整方案。旧方法更好就保留。[真实开发对照](docs/reviews/host-replay.md)记录了普通算法胜出的案例。
+LoopSeed 会[试着改变自己的做法](skills/loopseed/references/ambition-evolution.md#test-a-method-change)。比如，排查弟子睡歪了，只看位置一节就够。但弟子一上床画面就卡住，还得查时序。新方法要能处理这两种情况，才值得沿用。已有的项目笔记可以顺手记下这个例外。这里借鉴了 [Harness²](https://github.com/google-research/harness2)。
 
 ## 在 Codex 里接着做
 
@@ -151,28 +157,9 @@ LoopSeed 会[试着改变自己的做法](skills/loopseed/references/ambition-ev
 
 采信回执前，先看记录里的命令和证据，再确认每项检查遇到已知的坏版本时会失败。
 
-<details>
-<summary>深入了解愿景、升维与自主探索</summary>
+## 只要建议
 
-> 在授权范围内，把这个作品当作你负责的项目，主动发现并实现最值得追求的体验，让作品的实际表现和使用者的反馈帮助你重新审视任何既有判断，包括我和你自己的判断，并决定下一步往哪里走。
-
-## 一个入口，按需调用专业能力
-
-核心技能识别意图并在授权内行动；[Elevate 升维](skills/loopseed-elevate/SKILL.md) 按需融合 [Reframe](skills/loopseed-reframe/SKILL.md)、[Sharpen](skills/loopseed-sharpen/SKILL.md) 与创意发散，发现更值得追求的方向。原有独立调用（`$loopseed-elevate`、`$loopseed-reframe`、`$loopseed-sharpen`）仍然只提供建议，不新增执行引擎。[来源与致谢](ACKNOWLEDGEMENTS.md#pstack)
-
-深度创作时，可输入 `$loopseed 运用递归雄心几何，持续追求<愿景>。` [递归雄心几何](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) 以核心品质为中心，发现互补维度并借助不同专家角度探索，将点状创意连接成路径、跨维关系与整体成果，综合为一条方向，在实质性进展后重审可能性，同时用真实证据校准模型对卓越的理解。完整十乘十探索按需启用，不产生第二套执行循环。
-
-## 内生雄心：默认生长，不必反复提示
-
-一个已授权的愿景，天然包含挑战旧上限、化繁为简、主动反证、重审方案和提高品质标准的雄心。不必再逐轮输入“100倍”“无限时间”“顶级品质”。模型自主寻找最有价值、能够验证的机会，并在创造中改善自身的工作方式。雄心默认存在，方法按需选择；具体任务保持边界。这是探索方向，而非数值提升、全宿主兼容或无授权后台运行的保证。
-
-[Ambition Evolution · 雄心进化](skills/loopseed/references/ambition-evolution.md) 让模型在值得探索时挑战人类与自身的旧能力估计，寻找真正的瓶颈，用可检查的实验发现更大或结构不同的可能性。探索规模随验证能力和实际资源调整；实验不等于永久功能，失败可以沉淀为可重试的知识。仍然是原来的一个愿景循环，不增加指令、执行引擎或验收协议。
-
-## 自主创造与选择：不必等待人类逐轮决定
-
-已授权的愿景默认委托日常创意和技术路线判断。下一步明确时直接行动；方向不确定时，发现机制真正不同的候选，选择最小但能区分优劣的实验，比较真实结果，自主整合胜者或淘汰失败路线。[自适应探索与选择](skills/loopseed/references/ambition-evolution.md#adaptive-exploration-and-selection) 串联认知原语、升维、宿主实际支持的独立工作者、已有质量 Ratchet 和经验沉淀。保留不同机制的有用经验，而非制造多个竞争目标或一堆永久功能。不新增蜂群引擎、状态、权限，不绕过严格验收。
-
-</details>
+想要更好的方向、更准的词汇或更清楚的需求，可用 [Elevate 升维](skills/loopseed-elevate/SKILL.md)、[Reframe](skills/loopseed-reframe/SKILL.md) 或 [Sharpen](skills/loopseed-sharpen/SKILL.md)（`$loopseed-elevate`、`$loopseed-reframe`、`$loopseed-sharpen`）。它们只给建议，不会动手。[来源与致谢](ACKNOWLEDGEMENTS.md#pstack)
 
 ## 更详细说明
 

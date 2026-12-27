@@ -18,6 +18,16 @@ LoopSeed gives coding agents the skills to pursue a long-term vision. Describe t
 $loopseed Make players want to play again after their first round.
 ```
 
+## How the loop works
+
+1. **Use the whole product** from the start, as its user would.
+2. **Find the weakest moment** for the vision. That may mean the direction is wrong.
+3. **Make one change** and compare it with the previous version in use. Undo it if it loses.
+4. **Ask a real person** to spend about five minutes with it, early on and again after at most three rounds of experience changes.
+5. **Let what happened decide** what to do next.
+
+Passing tests and model scores can show that something works. Only people can show that it is worth coming back to. You can change how often you are asked, or turn it off.
+
 ## One prompt, two voyages
 
 Two fresh Codex sessions started with the same diving game and the same prompt (translated above from Chinese). In the original, bringing a catch home changed little about the next voyage.
@@ -133,11 +143,7 @@ Thanks to **[Meta Alchemist (@meta_alchemist)](https://x.com/meta_alchemist/stat
 
 ### When the same mistake returns
 
-LoopSeed can [test a change to its own approach](skills/loopseed/references/ambition-evolution.md#test-a-method-change). Suppose reading one section saves time on a misplaced character but misses a freeze during the same action. Replay both cases before keeping the shortcut. An existing project note can carry the exception forward. This adapts [Harness²](https://github.com/google-research/harness2) without adding a service or a required step.
-
-For repeatable local checks, the optional [Python helper](skills/loopseed/scripts/loopseed_probe.py) replays the baseline, retests earlier combinations and splits a failed shortcut. It writes only with explicit opt-in. [Ten replay tasks](docs/reviews/method-replay.md) show both gains and regressions.
-
-When individual edits stall, the [host model](skills/loopseed/references/ambition-evolution.md#host-proposals) can propose combinations and revise them after a local trial. Keep the simpler method if it wins. [Historical developer tasks](docs/reviews/host-replay.md) include a case where ordinary replay did better.
+LoopSeed can [test a change to its own approach](skills/loopseed/references/ambition-evolution.md#test-a-method-change). Suppose reading one section saves time on a misplaced character but misses a freeze during the same action. Replay both cases before keeping the shortcut. An existing project note can carry the exception forward. Inspired by [Harness²](https://github.com/google-research/harness2).
 
 ## Continuing in Codex
 
@@ -154,28 +160,9 @@ When an actual question calls for a reference, a fresh critic or a blind compari
 
 Before relying on a receipt, read the recorded commands and evidence, and confirm that each check fails on a version you know is broken.
 
-<details>
-<summary>Explore vision prompts, elevation and autonomous selection</summary>
+## Advice only
 
-> Within the authority you have been given, take responsibility for this project. Discover and realize the experience most worth pursuing. Let the work itself and the people who use it change your mind about any design judgment, including yours and the user's, and decide where to go next.
-
-## One entry point, optional expertise
-
-The core selects the intent and acts within authority; [Elevation](skills/loopseed-elevate/SKILL.md) discovers better directions using [Reframe](skills/loopseed-reframe/SKILL.md), [Sharpen](skills/loopseed-sharpen/SKILL.md) and creative divergence as needed. The existing standalone commands (`$loopseed-elevate`, `$loopseed-reframe`, `$loopseed-sharpen`) remain advice-only. No additional engine. [Attribution](ACKNOWLEDGEMENTS.md#pstack)
-
-For a deeper creative search, try `$loopseed Use recursive ambition geometry to pursue <vision>.` [Recursive Ambition Geometry](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional) explores complementary quality dimensions through expert angles, connects ideas into coherent paths and integrated outcomes, and revisits one synthesized direction after meaningful progress. The full requested 10×10 exploration is optional for ordinary work; actual evidence improves the agent's quality judgment, not just the artifact. It adds no second execution loop.
-
-## Intrinsic ambition by default
-
-An authorized vision already carries the ambition to challenge limits, simplify, seek hidden failures, reconsider the design and raise the quality standard. You do not need to keep asking for 100× improvement, unlimited-time thinking or world-class results. The agent chooses the strongest useful, verifiable opportunity and improves its way of working as it goes. Methods stay on demand; a bounded task remains bounded. This is an ambition, not a guarantee of a numerical gain, universal host support or unattended execution without authorization.
-
-[Ambition Evolution](skills/loopseed/references/ambition-evolution.md) helps an agent challenge inherited estimates, discover bottlenecks, and test larger or structurally different possibilities when useful. Expand only as far as meaningful verification and the actual allowance permit. Treat disposable experiments as learning, not permanent commitments; preserve reusable evidence of failures and revisit it when relevant conditions change. These are optional methods inside the same vision loop, not another command or acceptance protocol.
-
-## Autonomous creative selection
-
-An authorized vision delegates routine decisions to the agent. When the next action is clear, it acts. When the direction is uncertain, it discovers materially different mechanisms, chooses the smallest useful experiments, compares real outcomes and integrates a winner or retires a failed route without waiting for a menu selection. [Adaptive exploration and selection](skills/loopseed/references/ambition-evolution.md#adaptive-exploration-and-selection) connects Cognitive Primitives, Elevation, native independent workers (when available), the existing quality Ratchet and learning from outcomes. It can preserve distinct valuable alternatives as knowledge without turning them into competing goals or maintained features. It does not install a swarm runtime, create new state, change permissions or bypass strict acceptance.
-
-</details>
+Use [Elevate](skills/loopseed-elevate/SKILL.md), [Reframe](skills/loopseed-reframe/SKILL.md) or [Sharpen](skills/loopseed-sharpen/SKILL.md) (`$loopseed-elevate`, `$loopseed-reframe`, `$loopseed-sharpen`) for a stronger direction, better vocabulary or a sharper request. They never start work. [Attribution](ACKNOWLEDGEMENTS.md#pstack)
 
 ## More detail
 

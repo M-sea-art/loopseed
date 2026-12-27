@@ -12,13 +12,13 @@ Only after authorization to take over that exact active run, inspect its state a
 
 ## Vision
 
-Use `.loopseed.md` at the project root for a vision that should survive the current session. Save it early enough that an interruption leaves useful context. Keep the user's actual authorization, the latest direct observation and what is still worth finding out in ordinary prose. When useful, include the core quality, current accepted working direction and the latest evidence that changed (or reaffirmed) the working quality judgment, separately from the original authorization. Keep it compact; replace stale notes rather than accumulating expert menus, prompt histories or a second state authority. On resume, inspect new reality before rebuilding any geometry. For example:
+Use `.loopseed.md` at the project root for a vision that should survive the current session. Save it early enough that an interruption leaves useful context. Keep the user's actual authorization, the latest direct observation and what is still worth finding out in ordinary prose. When useful, include the core quality, current accepted working direction and the latest evidence that changed (or reaffirmed) the working quality judgment, separately from the original authorization. Keep it compact; replace stale notes rather than accumulating a diary or a second state authority. Record the last real person's reaction and how many rounds of experience changes have followed it. On resume, use the product before trusting the note. For example:
 
 ````markdown
 # LoopSeed
 
 ```loopseed-state
-version=0.11.1
+version=0.12.0
 mode=vision
 status=ACTIVE
 ```
@@ -26,6 +26,9 @@ status=ACTIVE
 Let a first-time player find a reason to return. In the current build, banking a catch
 ends the voyage and restarting repeats the same three draws. Does knowing the risks
 earlier make the choice to return to port more interesting?
+
+Last person to try it: the owner, 2026-12-20, stopped after one voyage (“nothing to go back
+for”). One round of changes since.
 ````
 
 If an explicit new vision follows a terminal One-Shotted run, copy that run's `run_id` from `.loopseed/one-shotted/state.json` into the fence as `after_one_shotted=<run_id>`. An active strict run retains ownership. Naming the finished run distinguishes new authorization from a stale note.

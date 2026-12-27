@@ -26,12 +26,11 @@ def main() -> None:
             return
         message = (
             "An authorized LoopSeed vision was saved in the project-root .loopseed.md. "
-            "When continuing that vision, read the latest observation and open question and inspect the "
-            "current product. Apply LoopSeed's intrinsic ambition: independently challenge inherited limits, "
-            "reassess the highest-leverage opportunity and choose a verifiable next action without waiting "
-            "for routine direction. Check where passing tests could still miss the user outcome. "
-            "Act directly when clear; when uncertain, explore materially different mechanisms, "
-            "select with evidence, and integrate or retire candidates within the existing vision. "
+            "When continuing that vision, use the current product from the start as its user would before "
+            "trusting the note, then choose the change that matters most as a verifiable next action without "
+            "waiting for routine direction. Check where passing tests could still miss the user outcome. "
+            "After at most three rounds of experience changes without a real person's reaction, "
+            "offer a short build to try and let the answer choose the next round, unless the owner waived this. "
             "Use the current user's instructions and remaining host Goal allowance. "
             "An owner stop or exhausted budget takes precedence."
         )
