@@ -259,7 +259,9 @@ def read_jsonl(path: Path) -> tuple[list[dict[str, Any]], list[str]]:
     if not path.exists():
         return values, [f"Missing required file: {path}"]
     try:
-        lines = path.read_text(encoding="utf-8").splitlines()
+        # JSONL records are separated by LF (CRLF is normalized by read_text).
+        # splitlines() also splits valid Unicode characters inside JSON strings.
+        lines = path.read_text(encoding="utf-8").split("\n")
     except (OSError, UnicodeError) as exc:
         return values, [f"Cannot read {path}: {exc}"]
     for line_number, raw in enumerate(lines, start=1):
