@@ -375,6 +375,7 @@ class HookTests(unittest.TestCase):
                 self.assertIn(".loopseed.md", message)
                 self.assertIn("When continuing that vision", message)
                 self.assertIn("use the current product", message)
+                self.assertIn("original seed", message)
                 self.assertIn("verifiable next action", message)
                 self.assertIn("real person's reaction", message)
                 self.assertIn("miss the user outcome", message)

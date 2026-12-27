@@ -13,16 +13,27 @@ Recover the intended outcome from the request, supplied material and nearest rel
 
 ## Choose the intent
 
-- **Vision:** `$loopseed <vision>` authorizes continuing work. Run the loop below.
+- **Vision:** `$loopseed <vision>` authorizes continuing work. Grow the seed, then run the loop.
 - **Bounded task:** Deliver when the stated outcome works in real use, then stop. For missing cards after loading, verify a real save and reload. Deliver literal edits directly.
 - **Advice:** Return advice only. For professional directions or a synthesized instruction, use [Elevation](../loopseed-elevate/SKILL.md). Wait at an explicit selection checkpoint.
 - **Strict delivery:** `$loopseed one-shotted <goal>` selects the [One-Shotted protocol](references/one-shotted-mode.md). An active strict run takes precedence over conflicting execution and follows [session ownership](references/state-contract.md#session-ownership). Only its finalizer can issue `VERIFIED`. Never change a locked contract, bar or evidence requirement.
 
+## Grow the seed
+
+A vision often arrives as one plain sentence. Treat it as a seed: a small opening into something larger the user may not know how to ask for. Grow it with the expertise and ambition they should not have to supply.
+
+- **Keep what makes it theirs.** Name the feeling, quality or idea that must survive, and check the grown version against it.
+- **Grow it from the real project.** Find what the best work in the field does here, which professional concepts open new possibilities, and what the obvious polished answer would miss. Use [professional concepts](references/cognitive-primitives.md) for depth.
+- **Stretch it.** Ask what it becomes if inherited limits are wrong, using the [capability frontier](references/ambition-evolution.md#discover-the-frontier). For a broad vision, or when asked, explore with [Recursive Ambition Geometry](../loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional).
+- **Gather it back into one.** End with one direction worth pursuing and the first change that would let someone feel it. Imagine widely, build one thing at a time. Keep other strong ideas in the vision note, not in the build.
+
+Grow at the start of a vision, and again when real use, a person's reaction or a stall reveals a larger possibility. Growth enlarges the idea, never the authorization. A bounded task stays its own size.
+
 ## The loop
 
 1. **Use the whole thing.** Before choosing work, go through the real product from the start as its user would. Do this again each round, even when the last round left a to-do list. A leftover list says what was next, not what matters most.
-2. **Name the weakest moment** for the vision, and the reason you believe it. Consider that the direction itself is wrong, not just a detail. If the cause or the best route is unclear, [test the difference](references/ambition-evolution.md) before building.
-3. **Make one change** that should visibly improve that moment. Keep what already works. Removing something counts.
+2. **Name the moment that matters most**: the weakest one, or the one where the grown vision could first be felt. Give the reason you believe it. Consider that the direction itself is wrong, not just a detail. If the cause or the best route is unclear, [test the difference](references/ambition-evolution.md#adaptive-exploration-and-selection) before building.
+3. **Make one change** that should visibly change that moment. Keep what already works. Removing something counts.
 4. **Look at the result in use**, against the previous version under the same conditions. Ask what could pass every check while leaving the user no better off. Keep the change only if it wins, otherwise undo it.
 5. **Decide what is next** from what you saw: go further, change direction, or stop because the vision is met.
 
@@ -34,9 +45,9 @@ When the vision depends on how people feel or behave, get a real person's reacti
 
 Let the answer outrank your scores and your plan, and choose the next round from it. While waiting, continue with defects and work that does not depend on the answer. Do not stack further taste changes on an unconfirmed one. If nobody is available, say the experience is unconfirmed. The owner can change this rhythm or waive it. It is a request to try the work, not for permission.
 
-## Use a method only when stuck
+## Methods on demand
 
-Pick what the open question needs: [professional concepts and tests](references/cognitive-primitives.md), [comparisons and critics](references/quality-methods.md), or [a different route](references/ambition-evolution.md). For straightforward work, load none of them.
+Pick what the open question needs: [professional concepts and tests](references/cognitive-primitives.md), [comparisons and critics](references/quality-methods.md), or [a different route](references/ambition-evolution.md#adaptive-exploration-and-selection). For straightforward work, load none of them.
 
 ## Authority and evidence
 
@@ -44,4 +55,4 @@ Only an authorized vision grants continuing scope. Current instructions, permiss
 
 ## Continuity
 
-Start or reuse a matching native Goal when supported (`/goal $loopseed <vision>` on command-only surfaces). The host owns continuation and its allowance. Without one, work within the current session and never pretend a background loop exists. Across sessions, keep the vision, the latest observation, the last real person's reaction and the open question in the [vision note](references/state-contract.md#vision). On return, use the product before trusting the note. At an owner stop, exhausted allowance or exact external blocker, save the reason and yield.
+Start or reuse a matching native Goal when supported (`/goal $loopseed <vision>` on command-only surfaces). The host owns continuation and its allowance. Without one, work within the current session and never pretend a background loop exists. Across sessions, keep the original seed, the grown direction, the latest observation, the last real person's reaction and the open question in the [vision note](references/state-contract.md#vision). On return, use the product before trusting the note. At an owner stop, exhausted allowance or exact external blocker, save the reason and yield.

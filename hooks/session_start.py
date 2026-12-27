@@ -27,8 +27,9 @@ def main() -> None:
         message = (
             "An authorized LoopSeed vision was saved in the project-root .loopseed.md. "
             "When continuing that vision, use the current product from the start as its user would before "
-            "trusting the note, then choose the change that matters most as a verifiable next action without "
-            "waiting for routine direction. Check where passing tests could still miss the user outcome. "
+            "trusting the note. Check the direction against the original seed and grow it if real use "
+            "reveals a larger possibility. Then choose the change that matters most as a verifiable next "
+            "action without waiting for routine direction. Check where passing tests could still miss the user outcome. "
             "After at most three rounds of experience changes without a real person's reaction, "
             "offer a short build to try and let the answer choose the next round, unless the owner waived this. "
             "Use the current user's instructions and remaining host Goal allowance. "

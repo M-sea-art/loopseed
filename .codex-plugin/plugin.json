@@ -23,6 +23,7 @@
     "verification",
     "production-runtime",
     "skill",
+    "ambition-geometry",
     "creative-synthesis",
     "cognitive-evolution",
     "agent-skills"
@@ -42,7 +43,7 @@
     "websiteURL": "https://github.com/M-sea-art/loopseed",
     "defaultPrompt": [
       "$loopseed 让玩家打完第一局，就想再开一局。",
-      "$loopseed 修好读档后丢失手牌。",
+      "$loopseed 运用递归雄心几何，持续探索并实现项目的核心品质。",
       "$loopseed one-shotted Deliver a playable slice with independently verified acceptance."
     ]
   }

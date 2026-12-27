@@ -18,10 +18,14 @@ LoopSeed gives coding agents the skills to pursue a long-term vision. Describe t
 $loopseed Make players want to play again after their first round.
 ```
 
-## How the loop works
+## A seed, then a loop
+
+**Seed.** One plain sentence is enough. The agent grows it with professional knowledge and ambition you don't have to supply: what the best work does, what lies past the obvious answer, and what becomes possible if old limits are wrong. It keeps what makes the idea yours and gathers the rest into one direction. For a wide search, ask for [Recursive Ambition Geometry](skills/loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional).
+
+**Loop.** It imagines widely and builds one thing at a time.
 
 1. **Use the whole product** from the start, as its user would.
-2. **Find the weakest moment** for the vision. That may mean the direction is wrong.
+2. **Find the moment that matters most** for the vision. That may mean the direction is wrong.
 3. **Make one change** and compare it with the previous version in use. Undo it if it loses.
 4. **Ask a real person** to spend about five minutes with it, early on and again after at most three rounds of experience changes.
 5. **Let what happened decide** what to do next.

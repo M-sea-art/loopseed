@@ -2,10 +2,10 @@
 
 ## 0.12.0 — 2026-12-27
 
-- Focus the core on one loop: use the whole product, find the weakest moment, make one change, compare it in use and decide what is next.
+- Make the name the method. Grow the seed: expand a plain sentence with expertise and ambition, then gather it into one direction. Run the loop: use the whole product, find the moment that matters most, make one change, compare it in use and decide what is next.
+- Bring Recursive Ambition Geometry and the capability frontier into that first step. Their guidance is unchanged.
 - Ask a real person to try the work early, and again after at most three rounds of experience changes. Their answer chooses the next round. Model scores and passing checks cannot stand in for it.
 - Remove the method probe, host proposals and their replay tools. Their own comparisons showed [mixed results](https://github.com/M-sea-art/loopseed/blob/62c71fd/docs/reviews/method-replay.md) and [no measured gain in correctness](https://github.com/M-sea-art/loopseed/blob/62c71fd/docs/reviews/host-replay.md). The short written method for recurring mistakes stays. Existing `.loopseed/methods.json` files are no longer read and can be deleted.
-- Remove Recursive Ambition Geometry and the capability-frontier exercises. Elevate, Reframe and Sharpen remain available for advice.
 - Strict delivery is unchanged. The effect of this version on real projects has not been measured yet.
 
 ## 0.11.1 — 2026-12-20
