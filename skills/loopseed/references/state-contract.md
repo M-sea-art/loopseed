@@ -12,13 +12,15 @@ Only after authorization to take over that exact active run, inspect its state a
 
 ## Vision
 
-Use `.loopseed.md` at the project root for a vision that should survive the current session. Save it early enough that an interruption leaves useful context. Keep the user's actual authorization, the latest direct observation and what is still worth finding out in ordinary prose. When useful, include the core quality, current accepted working direction and the latest evidence that changed (or reaffirmed) the working quality judgment, separately from the original authorization. Keep it compact; replace stale notes rather than accumulating a diary or a second state authority. Keep the original seed in the user's words beside the grown direction. Record the last real person's reaction and how many rounds of experience changes have followed it. On resume, use the product before trusting the note. For example:
+Use `.loopseed.md` at the project root for a vision that should survive the current session. Save it early enough that an interruption leaves useful context. Keep the user's actual authorization, the latest direct observation and what is still worth finding out in ordinary prose. When useful, include the core quality, current accepted working direction and the latest evidence that changed (or reaffirmed) the working quality judgment, separately from the original authorization. Keep it compact; replace stale notes rather than accumulating a diary or a second state authority. Keep the original seed in the user's words beside the grown direction. Record the last real person's reaction and how many rounds of experience changes have followed it. On resume, use the product before trusting the note. Where a method changed a decision, keep the [tested lesson](ambition-evolution.md#test-a-method-change) in ordinary prose outside the fence. Revise or remove it on contrary evidence. Only use notes from the authorized project. The status CLI reads metadata only.
+
+For example:
 
 ````markdown
 # LoopSeed
 
 ```loopseed-state
-version=0.12.1
+version=0.12.2
 mode=vision
 status=ACTIVE
 ```

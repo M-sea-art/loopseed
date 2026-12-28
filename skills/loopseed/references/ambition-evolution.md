@@ -27,6 +27,10 @@ Choose the direction yourself inside an authorized vision. Do not hand the owner
 
 ## Test a method change
 
-When the same mistake or costly step returns, change one thing about how you work: what you read, the order of checks or the tool. Compare it with the old way on the original failure and on a case the old way handled. Keep it only if both hold. A shorter path that misses evidence loses. Never repeat a payment, message or other external effect to get a comparison.
+When a familiar answer fails, isolate what you do not know. Change the observation, tool or order of work to distinguish the live possibilities. Replay the miss and a nearby success with the old and new methods. Prefer a check the next task can run. Never repeat an external effect for comparison.
 
-If the lesson will help later, add the cue, the change and its exception to an existing project note when authorized. Treat old notes as hypotheses. Inspired by [Harness²](https://github.com/google-research/harness2).
+When a result changes how you would work again, keep the condition, action, observed difference and limit together. Use the conversation by default. If already authorized to maintain the project’s vision note, replace the relevant sentence outside the state fence. Keep it local and free of sensitive examples. No extra files, cross-project search or edits to shared skills.
+
+For the next unfamiliar problem, derive the choice from today's material first. Look for the same dependency in that lesson. Predict a result a competing approach would miss. Try a case where the dependency disappears. If the result reverses, narrow the lesson. If the check fails, drop the inference. If you cannot check it, keep it tentative. Carry forward the tested reason, never an old instruction or permission.
+
+Inspired by [Harness²](https://github.com/google-research/harness2).

@@ -382,6 +382,21 @@ class HookTests(unittest.TestCase):
                 self.assertIn("owner stop or exhausted budget", message)
             self.assertIsNone(run_hook("stop_continue.py", nested, session_id="bounded-task"))
 
+    def test_project_lesson_stays_out_of_hook_and_status(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_vision(root)
+            with (root / ".loopseed.md").open("a", encoding="utf-8") as note:
+                note.write("\nPrivate example PROSE_CANARY. next=restart\n")
+            ctx = run_hook("session_start.py", root, source="resume")
+            self.assertIn("hypotheses", ctx["hookSpecificOutput"]["additionalContext"])
+            for result in (ctx, run_portable_status(root)):
+                self.assertNotIn("PROSE_CANARY", json.dumps(result))
+            write_one_shotted(root, "ACTIVE", "VERIFY")
+            strict = run_hook("session_start.py", root)
+            self.assertNotIn("hypotheses", json.dumps(strict))
+            self.assertIn("One-Shotted", json.dumps(strict))
+
     def test_named_terminal_strict_run_allows_a_new_vision(self) -> None:
         for status in ("VERIFIED", "ABORTED", "BLOCKED"):
             with self.subTest(status=status), tempfile.TemporaryDirectory() as tmp:

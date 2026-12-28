@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.2 — 2026-12-28
+
+- Identify what could reverse a decision and build a check from the actual task. Revisit a prior method only where the same dependency still holds.
+- Use the existing conversation or authorized vision note for a tested lesson and its limit. The vision reminder carries no note text. No new store, hook, gate or model training.
+
 ## 0.12.1 — 2026-12-28
 
 - Apply a practitioner’s perspective to open questions, including advice. Trace what the person can know and do at the decision point. Test a premise shared by failed fixes. Inspired by [Lauren Tan’s PStack](ACKNOWLEDGEMENTS.md#pstack).
