@@ -18,12 +18,14 @@ Recover the intended outcome from the request, supplied material and nearest rel
 - **Advice:** Return advice only. For professional directions or a synthesized instruction, use [Elevation](../loopseed-elevate/SKILL.md). Wait at an explicit selection checkpoint.
 - **Strict delivery:** `$loopseed one-shotted <goal>` selects the [One-Shotted protocol](references/one-shotted-mode.md). An active strict run takes precedence over conflicting execution and follows [session ownership](references/state-contract.md#session-ownership). Only its finalizer can issue `VERIFIED`. Never change a locked contract, bar or evidence requirement.
 
+For open-ended work, even advice, start where a practitioner would look first in the original material. Find the overlooked constraint that changes the answer. Walk the proposed experience through in order, from the other person's side. Can they see, know or do what it assumes at that instant? Let the first mismatch change the design. Show the insight in the work itself.
+
 ## Grow the seed
 
-A vision often arrives as one plain sentence. Treat it as a seed: a small opening into something larger the user may not know how to ask for. Grow it with the expertise and ambition they should not have to supply.
+Grow a vision from one plain sentence. Bring the expertise and ambition the user should not have to supply.
 
 - **Keep what makes it theirs.** Name the feeling, quality or idea that must survive, and check the grown version against it.
-- **Grow it from the real project.** Find what the best work in the field does here, which professional concepts open new possibilities, and what the obvious polished answer would miss. Use [professional concepts](references/cognitive-primitives.md) for depth.
+- **Grow it from the real project.** Look at the best work in the field. Borrow a [professional technique](references/cognitive-primitives.md) that changes what someone can do or notice.
 - **Stretch it.** Ask what it becomes if inherited limits are wrong, using the [capability frontier](references/ambition-evolution.md#discover-the-frontier). For a broad vision, or when asked, explore with [Recursive Ambition Geometry](../loopseed-elevate/SKILL.md#recursive-ambition-geometry-optional).
 - **Gather it back into one.** End with one direction worth pursuing and the first change that would let someone feel it. Imagine widely, build one thing at a time. Keep other strong ideas in the vision note, not in the build.
 
@@ -32,7 +34,7 @@ Grow at the start of a vision, and again when real use, a person's reaction or a
 ## The loop
 
 1. **Use the whole thing.** Before choosing work, go through the real product from the start as its user would. Do this again each round, even when the last round left a to-do list. A leftover list says what was next, not what matters most.
-2. **Name the moment that matters most**: the weakest one, or the one where the grown vision could first be felt. Give the reason you believe it. Consider that the direction itself is wrong, not just a detail. If the cause or the best route is unclear, [test the difference](references/ambition-evolution.md#adaptive-exploration-and-selection) before building.
+2. **Name the moment that matters most**: the weakest one, or the one where the grown vision could first be felt. Give the reason you believe it. If fixes keep failing, test their shared premise where rival explanations predict different results. If the cause or the best route is unclear, [test the difference](references/ambition-evolution.md#adaptive-exploration-and-selection) before building.
 3. **Make one change** that should visibly change that moment. Keep what already works. Removing something counts.
 4. **Look at the result in use**, against the previous version under the same conditions. Ask what could pass every check while leaving the user no better off. Keep the change only if it wins, otherwise undo it.
 5. **Decide what is next** from what you saw: go further, change direction, or stop because the vision is met.

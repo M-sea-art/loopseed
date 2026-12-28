@@ -1,6 +1,6 @@
-# LOOPSEED One-Shot Gauntlet Kernel v0.12.0
+# LOOPSEED One-Shot Gauntlet Kernel v0.12.1
 
-version: "0.12.0"
+version: "0.12.1"
 
 critic:
   purpose: prevent_drift_substitution_premature_completion_and_unexamined_quality_gaps

@@ -1,10 +1,12 @@
 ---
-loopseed_version: "0.12.0"
-last_updated: "2026-12-27"
+loopseed_version: "0.12.1"
+last_updated: "2026-12-28"
 update_policy: "required-on-every-version-upgrade"
 ---
 
 # LoopSeed 使用指南
+
+开放式建议和执行任务都从原始材料里找会改变判断的细节。例如，玩家需要在岔口选路，就沿实际操作顺序检查，做决定时究竟能看见哪些线索。若线索过了岔口才出现，先调整它出现的位置。简单的逐字修改仍直接完成。
 
 默认技能入口接收愿景或具体任务。你可以直接输入一句话，也可以在插件或技能按钮里选择默认示例。
 

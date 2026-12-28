@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.1 — 2026-12-28
+
+- Apply a practitioner’s perspective to open questions, including advice. Trace what the person can know and do at the decision point. Test a premise shared by failed fixes. Inspired by [Lauren Tan’s PStack](ACKNOWLEDGEMENTS.md#pstack).
+- Keep the existing vision loop, literal edits, human feedback and strict gates. No new mode, hook or state.
+
 ## 0.12.0 — 2026-12-27
 
 - Make the name the method. Grow the seed: expand a plain sentence with expertise and ambition, then gather it into one direction. Run the loop: use the whole product, find the moment that matters most, make one change, compare it in use and decide what is next.
